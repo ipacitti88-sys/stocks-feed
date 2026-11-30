@@ -1,4 +1,4 @@
-# Stock feed — 2026-11-30T14:01-07:00
+# Stock feed — 2026-11-30T14:06-07:00
 
 Tracking 730 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-11-27. Intraday data as of: 2026-11-30T21:00:00+00:00 (Yahoo, ~15 min delayed).
 
@@ -30,8 +30,10 @@ Market: S&P/TSX Composite 34,839.87 on 2026-11-27 (day +1.2%, month -3.9%, year 
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
+- QNC.V (QUANTUM EMOTION CORP): +25.2% today at 1.59, last 30m +0.3%, volume pace 3.29x, rising since 2026-11-30T21:00:00+00:00
 - WPG.V (WEST POINT GOLD CORP): +17.5% today at 0.74, last 30m +10.4%, volume pace 1.56x, rising since 2026-11-30T21:00:00+00:00
-- CGNT.V (COPPER GIANT RESOURCES CORP): +9.7% today at 0.735, last 30m +2.1%, volume pace 2.19x, rising since 2026-11-30T20:55:00+00:00
+- CVV.V (CANALASKA URANIUM LTD): +17.4% today at 0.27, last 30m +3.9%, volume pace 2.62x, rising since 2026-11-30T21:00:00+00:00
+- CGNT.V (COPPER GIANT RESOURCES CORP): +10.4% today at 0.74, last 30m +2.8%, volume pace 2.2x, rising since 2026-11-30T20:55:00+00:00
 - AMX.V (AMEX GOLD MINING INC): +7.1% today at 3.45, last 30m +0.9%, volume pace 1.92x, rising since 2026-11-30T20:50:00+00:00
 - NURS.V (HYDREIGHT TECHNOLOGIES INC): +3.2% today at 2.91, last 30m +0.3%, volume pace 2.46x, rising since 2026-11-30T20:55:00+00:00
 
@@ -51,12 +53,12 @@ Market: S&P/TSX Composite 34,839.87 on 2026-11-27 (day +1.2%, month -3.9%, year 
 ## TSX Venture: top gainers in latest intraday pass
 
 - ROS.V (ROSCAN GOLD CORPORATION): +59.1% at 0.175, volume pace 9.45x
-- ADE.V (ADEX MINING INC.): +45.8% at 0.175, volume pace 1.35x
+- ADE.V (ADEX MINING INC.): +45.8% at 0.175, volume pace 1.32x
 - USCU.V (US COPPER CORP): +36.4% at 0.075, volume pace 1.19x
 - OCI.V (ORECAP INVEST CORP): +35.0% at 0.135, volume pace 0.14x
-- BAG.V (BLENDE SILVER CORP): +24.1% at 0.18, volume pace 1.58x
-- QNC.V (QUANTUM EMOTION CORP): +23.6% at 1.57, volume pace 3.26x
+- QNC.V (QUANTUM EMOTION CORP): +25.2% at 1.59, volume pace 3.29x
 - FTUR.V (FUTURE FUELS INC): +22.7% at 0.135, volume pace 0.0x
+- BAG.V (BLENDE SILVER CORP): +20.7% at 0.175, volume pace 0.62x
 - ASTR.V (ASTRA EXPLORATION INC): +18.2% at 0.26, volume pace 1.93x
 - EOG.V (ECO ATLANTIC OIL AND GAS LTD): +18.2% at 0.78, volume pace 2.6x
 - WPG.V (WEST POINT GOLD CORP): +17.5% at 0.74, volume pace 1.56x
@@ -84,7 +86,7 @@ Market: S&P/TSX Composite 34,839.87 on 2026-11-27 (day +1.2%, month -3.9%, year 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
 - AIDX.TO (HEALWELL AI INC): +22.4% today at 0.465, last 30m +1.1%, volume pace 3.89x, rising since 2026-11-30T21:00:00+00:00
-- LAM.TO (LARAMIDE RESOURCES LTD.): +5.1% today at 0.41, last 30m +0.6%, volume pace 2.25x, rising since 2026-11-30T20:55:00+00:00
+- LAM.TO (LARAMIDE RESOURCES LTD.): +5.1% today at 0.41, last 30m +0.6%, volume pace 2.27x, rising since 2026-11-30T20:55:00+00:00
 
 ## TSX: top by relative volume at last close
 
@@ -102,12 +104,12 @@ Market: S&P/TSX Composite 34,839.87 on 2026-11-27 (day +1.2%, month -3.9%, year 
 ## TSX: top gainers in latest intraday pass
 
 - AIDX.TO (HEALWELL AI INC): +22.4% at 0.465, volume pace 3.89x
-- ARN.TO (ASARIAN ENERGY LIMITED): +11.4% at 0.39, volume pace 2.31x
-- TAL.TO (PETROTAL CORP): +9.0% at 0.545, volume pace 1.1x
-- OM.TO (OSISKO METALS INCORPORATED): +8.5% at 1.15, volume pace 0.67x
-- HSLV.TO (HIGHLANDER SILVER CORP): +8.5% at 5.38, volume pace 3.23x
+- TAL.TO (PETROTAL CORP): +10.0% at 0.55, volume pace 1.12x
+- OM.TO (OSISKO METALS INCORPORATED): +9.4% at 1.16, volume pace 0.74x
+- ARN.TO (ASARIAN ENERGY LIMITED): +8.6% at 0.38, volume pace 2.05x
+- HSLV.TO (HIGHLANDER SILVER CORP): +8.3% at 5.37, volume pace 3.27x
 - S.TO (SHERRITT INTL RV): +7.9% at 0.205, volume pace 0.35x
-- HIVE.TO (HIVE DIGITAL TECHNOLOGIES LTD): +7.8% at 2.08, volume pace 0.71x
+- NOU.TO (NOUVEAU MONDE GRAPHITE INC): +7.5% at 1.14, volume pace 1.48x
 - CAML.TO (CENTRAL ASIA METALS PLC): +7.4% at 2.18, volume pace 0.03x
-- ITH.TO (INTERNATIONAL TOWER HILL MINES ): +7.1% at 2.045, volume pace 0.5x
-- AMC.TO (ARIZONA METALS CORP): +6.7% at 0.16, volume pace 0.64x
+- ITH.TO (INTERNATIONAL TOWER HILL MINES ): +7.3% at 2.05, volume pace 0.53x
+- HIVE.TO (HIVE DIGITAL TECHNOLOGIES LTD): +7.2% at 2.07, volume pace 0.72x
