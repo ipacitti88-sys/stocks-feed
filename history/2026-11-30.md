@@ -1,9 +1,9 @@
-# Stock feed — 2026-11-30T09:01-07:00
+# Stock feed — 2026-11-30T09:31-07:00
 
-Tracking 730 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-11-27. Intraday data as of: 2026-11-30T16:05:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 730 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-11-27. Intraday data as of: 2026-11-30T16:35:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 737.25 on 2026-11-27 (day +2.3%, month -10.8%, year -19.7%, downtrend); live -0.2% at 16:05
-Market: S&P/TSX Composite 34,839.87 on 2026-11-27 (day +1.2%, month -3.9%, year +11.7%, uptrend); live -0.1% at 16:05
+Market: S&P/TSX Venture Composite 737.25 on 2026-11-27 (day +2.3%, month -10.8%, year -19.7%, downtrend); live -0.2% at 16:35
+Market: S&P/TSX Composite 34,839.87 on 2026-11-27 (day +1.2%, month -3.9%, year +11.7%, uptrend); live -0.1% at 16:35
 
 # TSX Venture
 
@@ -30,11 +30,12 @@ Market: S&P/TSX Composite 34,839.87 on 2026-11-27 (day +1.2%, month -3.9%, year 
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- QNC.V (QUANTUM EMOTION CORP): +24.4% today at 1.58, last 30m +4.6%, volume pace 5.26x, rising since 2026-11-30T15:15:00+00:00
-- EOG.V (ECO ATLANTIC OIL AND GAS LTD): +21.2% today at 0.8, last 30m +3.9%, volume pace 5.59x, rising since 2026-11-30T15:25:00+00:00
-- FAN.V (FIRST ATLANTIC NICKEL AND COBAL): +8.0% today at 0.475, last 30m +2.1%, volume pace 2.04x, rising since 2026-11-30T15:00:00+00:00
-- HHH.V (HELIUS MINERALS LIMITED): +5.2% today at 3.42, last 30m +5.2%, volume pace 1.86x, rising since 2026-11-30T15:20:00+00:00
-- TUNG.V (AMERICAN TUNGSTEN CORP): +3.6% today at 0.86, last 30m +1.2%, volume pace 2.3x, rising since 2026-11-30T15:45:00+00:00
+- DMGI.V (DMG BLOCKCHAIN SOLUTIONS INC): +7.6% today at 0.355, last 30m +2.9%, volume pace 5.35x, rising since 2026-11-30T15:50:00+00:00
+- V.V (VERDERA ENERGY CORP): +6.7% today at 0.24, last 30m +2.1%, volume pace 1.5x, rising since 2026-11-30T16:30:00+00:00
+- WPG.V (WEST POINT GOLD CORP): +4.8% today at 0.66, last 30m +3.1%, volume pace 2.31x, rising since 2026-11-30T16:15:00+00:00
+- EXN.V (EXCELLON RESOURCES INC): +4.5% today at 0.23, last 30m +2.2%, volume pace 2.77x, rising since 2026-11-30T16:35:00+00:00
+- TUNG.V (AMERICAN TUNGSTEN CORP): +3.6% today at 0.86, last 30m +1.2%, volume pace 2.37x, rising since 2026-11-30T15:45:00+00:00
+- NURS.V (HYDREIGHT TECHNOLOGIES INC): +3.2% today at 2.91, last 30m +3.9%, volume pace 4.98x, rising since 2026-11-30T16:30:00+00:00
 
 ## TSX Venture: top by relative volume at last close
 
@@ -51,16 +52,16 @@ Market: S&P/TSX Composite 34,839.87 on 2026-11-27 (day +1.2%, month -3.9%, year 
 
 ## TSX Venture: top gainers in latest intraday pass
 
-- ROS.V (ROSCAN GOLD CORPORATION): +40.9% at 0.155, volume pace 22.3x
-- ADE.V (ADEX MINING INC.): +33.3% at 0.16, volume pace 2.74x
-- QNC.V (QUANTUM EMOTION CORP): +24.4% at 1.58, volume pace 5.26x
+- ROS.V (ROSCAN GOLD CORPORATION): +45.5% at 0.16, volume pace 13.01x
+- ADE.V (ADEX MINING INC.): +33.3% at 0.16, volume pace 1.92x
 - FTUR.V (FUTURE FUELS INC): +22.7% at 0.135, volume pace 0.0x
-- EOG.V (ECO ATLANTIC OIL AND GAS LTD): +21.2% at 0.8, volume pace 5.59x
-- VALX.V (Valiente Resources Inc.): +20.6% at 4.22, volume pace 0.39x
-- BAG.V (BLENDE SILVER CORP): +17.2% at 0.17, volume pace 4.67x
-- JUNO.V (Juno Industries Ltd.): +15.6% at 0.74, volume pace 0.8x
-- RVG.V (REVIVAL GOLD INC): +15.0% at 0.69, volume pace 6.22x
-- ONE.V (01 Quantum): +14.1% at 0.365, volume pace 15.85x
+- VALX.V (Valiente Resources Inc.): +20.3% at 4.21, volume pace 0.3x
+- QNC.V (QUANTUM EMOTION CORP): +19.7% at 1.52, volume pace 4.83x
+- ONE.V (01 Quantum): +18.8% at 0.38, volume pace 10.8x
+- BAG.V (BLENDE SILVER CORP): +17.2% at 0.17, volume pace 1.39x
+- EOG.V (ECO ATLANTIC OIL AND GAS LTD): +16.7% at 0.77, volume pace 4.22x
+- JUNO.V (Juno Industries Ltd.): +15.6% at 0.74, volume pace 1.33x
+- NBVA.V (NUBEVA TECHNOLOGIES LTD): +14.3% at 0.2, volume pace 0.79x
 
 # TSX
 
@@ -84,7 +85,9 @@ Market: S&P/TSX Composite 34,839.87 on 2026-11-27 (day +1.2%, month -3.9%, year 
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- BNKR.TO (BUNKER HILL MINING CORP): +8.7% today at 2.0, last 30m +0.5%, volume pace 2.99x, rising since 2026-11-30T16:00:00+00:00
+- AIDX.TO (HEALWELL AI INC): +19.7% today at 0.455, last 30m +18.2%, volume pace 9.96x, rising since 2026-11-30T16:05:00+00:00
+- TAL.TO (PETROTAL CORP): +10.0% today at 0.55, last 30m +1.9%, volume pace 2.66x, rising since 2026-11-30T16:30:00+00:00
+- HSLV.TO (HIGHLANDER SILVER CORP): +7.5% today at 5.33, last 30m +0.4%, volume pace 7.25x, rising since 2026-11-30T16:30:00+00:00
 
 ## TSX: top by relative volume at last close
 
@@ -101,13 +104,13 @@ Market: S&P/TSX Composite 34,839.87 on 2026-11-27 (day +1.2%, month -3.9%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- DND.TO (DYE AND DURHAM LIMITED): +10.1% at 1.42, volume pace 1.73x
-- SAM.TO (STARCORE INTERNATIONAL MINES LT): +8.8% at 0.31, volume pace 3.73x
-- BNKR.TO (BUNKER HILL MINING CORP): +8.7% at 2.0, volume pace 2.99x
-- OM.TO (OSISKO METALS INCORPORATED): +8.5% at 1.15, volume pace 0.92x
-- CWEB.TO (CHARLOTTES WEB HOLDINGS INC): +8.1% at 0.4, volume pace 1.56x
-- TAL.TO (PETROTAL CORP): +8.0% at 0.54, volume pace 3.25x
-- HIVE.TO (HIVE DIGITAL TECHNOLOGIES LTD): +7.8% at 2.08, volume pace 0.67x
-- NOU.TO (NOUVEAU MONDE GRAPHITE INC): +7.5% at 1.14, volume pace 1.0x
-- FURY.TO (FURY GOLD MINES LIMITED): +7.3% at 0.59, volume pace 0.03x
-- HSLV.TO (HIGHLANDER SILVER CORP): +7.3% at 5.32, volume pace 4.34x
+- AIDX.TO (HEALWELL AI INC): +19.7% at 0.455, volume pace 9.96x
+- ANRG.TO (ANAERGIA INC): +10.8% at 1.75, volume pace 0.45x
+- HIVE.TO (HIVE DIGITAL TECHNOLOGIES LTD): +10.4% at 2.13, volume pace 0.99x
+- DND.TO (DYE AND DURHAM LIMITED): +10.1% at 1.42, volume pace 1.34x
+- TAL.TO (PETROTAL CORP): +10.0% at 0.55, volume pace 2.66x
+- BNKR.TO (BUNKER HILL MINING CORP): +8.7% at 2.0, volume pace 5.49x
+- CWEB.TO (CHARLOTTES WEB HOLDINGS INC): +8.1% at 0.4, volume pace 0.59x
+- OM.TO (OSISKO METALS INCORPORATED): +8.0% at 1.145, volume pace 0.83x
+- KEEL.TO (KEEL INFRASTRUCTURE CORP): +7.6% at 2.205, volume pace 1.33x
+- HSLV.TO (HIGHLANDER SILVER CORP): +7.5% at 5.33, volume pace 7.25x
