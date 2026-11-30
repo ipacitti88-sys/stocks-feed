@@ -1,9 +1,9 @@
-# Stock feed — 2026-11-30T10:01-07:00
+# Stock feed — 2026-11-30T10:31-07:00
 
-Tracking 730 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-11-27. Intraday data as of: 2026-11-30T17:05:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 730 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-11-27. Intraday data as of: 2026-11-30T17:35:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 737.25 on 2026-11-27 (day +2.3%, month -10.8%, year -19.7%, downtrend); live -0.1% at 17:05
-Market: S&P/TSX Composite 34,839.87 on 2026-11-27 (day +1.2%, month -3.9%, year +11.7%, uptrend); live +0.1% at 17:05
+Market: S&P/TSX Venture Composite 737.25 on 2026-11-27 (day +2.3%, month -10.8%, year -19.7%, downtrend); live +0.1% at 17:35
+Market: S&P/TSX Composite 34,839.87 on 2026-11-27 (day +1.2%, month -3.9%, year +11.7%, uptrend); live +0.1% at 17:35
 
 # TSX Venture
 
@@ -30,11 +30,12 @@ Market: S&P/TSX Composite 34,839.87 on 2026-11-27 (day +1.2%, month -3.9%, year 
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- EOG.V (ECO ATLANTIC OIL AND GAS LTD): +19.7% today at 0.79, last 30m +2.6%, volume pace 5.33x, rising since 2026-11-30T16:40:00+00:00
-- RVG.V (REVIVAL GOLD INC): +15.0% today at 0.69, last 30m +1.5%, volume pace 4.58x, rising since 2026-11-30T17:00:00+00:00
-- NAU.V (NEVGOLD CORP): +9.4% today at 0.58, last 30m +1.8%, volume pace 3.13x, rising since 2026-11-30T16:55:00+00:00
-- CBR.V (CABRAL GOLD INC): +4.0% today at 1.29, last 30m +0.8%, volume pace 2.87x, rising since 2026-11-30T16:40:00+00:00
-- TUNG.V (AMERICAN TUNGSTEN CORP): +3.6% today at 0.86, last 30m +1.2%, volume pace 2.37x, rising since 2026-11-30T15:45:00+00:00
+- QNC.V (QUANTUM EMOTION CORP): +23.2% today at 1.565, last 30m +3.6%, volume pace 4.19x, rising since 2026-11-30T17:10:00+00:00
+- DMGI.V (DMG BLOCKCHAIN SOLUTIONS INC): +9.1% today at 0.36, last 30m +1.4%, volume pace 3.78x, rising since 2026-11-30T17:10:00+00:00
+- CGNT.V (COPPER GIANT RESOURCES CORP): +7.5% today at 0.72, last 30m +2.9%, volume pace 3.61x, rising since 2026-11-30T17:10:00+00:00
+- BRM.V (BIOREM INC.): +5.4% today at 4.49, last 30m +0.9%, volume pace 1.69x, rising since 2026-11-30T17:20:00+00:00
+- RDU.V (RADIUS GOLD INC.): +4.0% today at 0.26, last 30m +4.0%, volume pace 1.63x, rising since 2026-11-30T17:00:00+00:00
+- ARK.V (ARRAS MINERALS CORP): +4.0% today at 0.79, last 30m +2.6%, volume pace 1.93x, rising since 2026-11-30T17:20:00+00:00
 
 ## TSX Venture: top by relative volume at last close
 
@@ -51,16 +52,16 @@ Market: S&P/TSX Composite 34,839.87 on 2026-11-27 (day +1.2%, month -3.9%, year 
 
 ## TSX Venture: top gainers in latest intraday pass
 
-- ROS.V (ROSCAN GOLD CORPORATION): +59.1% at 0.175, volume pace 17.64x
-- ADE.V (ADEX MINING INC.): +33.3% at 0.16, volume pace 1.7x
+- ROS.V (ROSCAN GOLD CORPORATION): +63.6% at 0.18, volume pace 16.42x
+- OCI.V (ORECAP INVEST CORP): +35.0% at 0.135, volume pace 0.0x
+- ADE.V (ADEX MINING INC.): +33.3% at 0.16, volume pace 1.71x
 - NSU.V (NORTH SHORE URANIUM LTD): +30.4% at 0.15, volume pace 0.0x
-- BAG.V (BLENDE SILVER CORP): +24.1% at 0.18, volume pace 1.53x
+- BAG.V (BLENDE SILVER CORP): +24.1% at 0.18, volume pace 1.58x
+- QNC.V (QUANTUM EMOTION CORP): +23.2% at 1.565, volume pace 4.19x
 - FTUR.V (FUTURE FUELS INC): +22.7% at 0.135, volume pace 0.0x
-- VALX.V (Valiente Resources Inc.): +21.7% at 4.26, volume pace 0.27x
-- EOG.V (ECO ATLANTIC OIL AND GAS LTD): +19.7% at 0.79, volume pace 5.33x
-- ONE.V (01 Quantum): +18.8% at 0.38, volume pace 9.42x
-- QNC.V (QUANTUM EMOTION CORP): +15.8% at 1.47, volume pace 4.65x
-- JUNO.V (Juno Industries Ltd.): +15.6% at 0.74, volume pace 1.34x
+- VALX.V (Valiente Resources Inc.): +22.3% at 4.28, volume pace 0.23x
+- EOG.V (ECO ATLANTIC OIL AND GAS LTD): +19.7% at 0.79, volume pace 4.75x
+- ONE.V (01 Quantum): +15.6% at 0.37, volume pace 8.16x
 
 # TSX
 
@@ -84,9 +85,7 @@ Market: S&P/TSX Composite 34,839.87 on 2026-11-27 (day +1.2%, month -3.9%, year 
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- AIDX.TO (HEALWELL AI INC): +23.7% today at 0.47, last 30m +3.3%, volume pace 8.49x, rising since 2026-11-30T16:05:00+00:00
-- HSLV.TO (HIGHLANDER SILVER CORP): +9.3% today at 5.42, last 30m +1.6%, volume pace 5.78x, rising since 2026-11-30T16:30:00+00:00
-- ANRG.TO (ANAERGIA INC): +8.9% today at 1.72, last 30m +12.4%, volume pace 1.76x, rising since 2026-11-30T16:45:00+00:00
+- none
 
 ## TSX: top by relative volume at last close
 
@@ -103,13 +102,13 @@ Market: S&P/TSX Composite 34,839.87 on 2026-11-27 (day +1.2%, month -3.9%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- AIDX.TO (HEALWELL AI INC): +23.7% at 0.47, volume pace 8.49x
-- SVA.TO (SERNOVA BIOTHERAPEUTICS INC): +11.1% at 0.1, volume pace 2.31x
-- HIVE.TO (HIVE DIGITAL TECHNOLOGIES LTD): +10.1% at 2.125, volume pace 0.89x
-- DND.TO (DYE AND DURHAM LIMITED): +10.1% at 1.42, volume pace 1.23x
-- TAL.TO (PETROTAL CORP): +10.0% at 0.55, volume pace 2.17x
-- HSLV.TO (HIGHLANDER SILVER CORP): +9.3% at 5.42, volume pace 5.78x
-- ANRG.TO (ANAERGIA INC): +8.9% at 1.72, volume pace 1.76x
-- BNKR.TO (BUNKER HILL MINING CORP): +8.7% at 2.0, volume pace 4.55x
-- CWEB.TO (CHARLOTTES WEB HOLDINGS INC): +8.1% at 0.4, volume pace 0.88x
-- ELVA.TO (ELECTROVAYA INC): +7.8% at 5.79, volume pace 1.35x
+- AIDX.TO (HEALWELL AI INC): +19.7% at 0.455, volume pace 7.53x
+- SVA.TO (SERNOVA BIOTHERAPEUTICS INC): +11.1% at 0.1, volume pace 2.35x
+- CWEB.TO (CHARLOTTES WEB HOLDINGS INC): +10.8% at 0.41, volume pace 0.59x
+- TAL.TO (PETROTAL CORP): +10.0% at 0.55, volume pace 1.82x
+- NEXT.TO (NEXTSOURCE MATERIALS INC): +10.0% at 0.165, volume pace 0.42x
+- HIVE.TO (HIVE DIGITAL TECHNOLOGIES LTD): +9.8% at 2.12, volume pace 0.87x
+- HSLV.TO (HIGHLANDER SILVER CORP): +8.9% at 5.4, volume pace 5.18x
+- DND.TO (DYE AND DURHAM LIMITED): +8.5% at 1.4, volume pace 1.02x
+- OM.TO (OSISKO METALS INCORPORATED): +8.5% at 1.15, volume pace 0.64x
+- S.TO (SHERRITT INTL RV): +7.9% at 0.205, volume pace 0.4x
