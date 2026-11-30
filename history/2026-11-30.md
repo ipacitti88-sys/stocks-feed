@@ -1,9 +1,9 @@
-# Stock feed — 2026-11-30T11:31-07:00
+# Stock feed — 2026-11-30T12:01-07:00
 
-Tracking 730 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-11-27. Intraday data as of: 2026-11-30T18:35:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 730 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-11-27. Intraday data as of: 2026-11-30T19:05:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 737.25 on 2026-11-27 (day +2.3%, month -10.8%, year -19.7%, downtrend); live +0.1% at 18:35
-Market: S&P/TSX Composite 34,839.87 on 2026-11-27 (day +1.2%, month -3.9%, year +11.7%, uptrend); live +0.2% at 18:35
+Market: S&P/TSX Venture Composite 737.25 on 2026-11-27 (day +2.3%, month -10.8%, year -19.7%, downtrend); live -0.1% at 19:05
+Market: S&P/TSX Composite 34,839.87 on 2026-11-27 (day +1.2%, month -3.9%, year +11.7%, uptrend); live +0.1% at 19:05
 
 # TSX Venture
 
@@ -30,11 +30,9 @@ Market: S&P/TSX Composite 34,839.87 on 2026-11-27 (day +1.2%, month -3.9%, year 
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- CVV.V (CANALASKA URANIUM LTD): +13.0% today at 0.26, last 30m +2.0%, volume pace 2.86x, rising since 2026-11-30T18:05:00+00:00
-- BRM.V (BIOREM INC.): +11.5% today at 4.75, last 30m +5.8%, volume pace 2.15x, rising since 2026-11-30T17:20:00+00:00
-- NAU.V (NEVGOLD CORP): +11.3% today at 0.59, last 30m +3.5%, volume pace 2.15x, rising since 2026-11-30T18:15:00+00:00
-- WPG.V (WEST POINT GOLD CORP): +6.3% today at 0.67, last 30m +1.5%, volume pace 1.58x, rising since 2026-11-30T17:45:00+00:00
-- ZDC.V (ZEDCOR INC): +3.3% today at 4.08, last 30m +0.7%, volume pace 1.77x, rising since 2026-11-30T18:30:00+00:00
+- QNC.V (QUANTUM EMOTION CORP): +29.9% today at 1.65, last 30m +1.9%, volume pace 3.48x, rising since 2026-11-30T18:50:00+00:00
+- RDU.V (RADIUS GOLD INC.): +20.0% today at 0.3, last 30m +1.7%, volume pace 2.82x, rising since 2026-11-30T18:45:00+00:00
+- ZDC.V (ZEDCOR INC): +3.8% today at 4.1, last 30m +0.5%, volume pace 1.62x, rising since 2026-11-30T19:00:00+00:00
 
 ## TSX Venture: top by relative volume at last close
 
@@ -51,15 +49,15 @@ Market: S&P/TSX Composite 34,839.87 on 2026-11-27 (day +1.2%, month -3.9%, year 
 
 ## TSX Venture: top gainers in latest intraday pass
 
-- ROS.V (ROSCAN GOLD CORPORATION): +59.1% at 0.175, volume pace 13.26x
+- ROS.V (ROSCAN GOLD CORPORATION): +54.5% at 0.17, volume pace 11.42x
 - OCI.V (ORECAP INVEST CORP): +35.0% at 0.135, volume pace 0.14x
-- ADE.V (ADEX MINING INC.): +33.3% at 0.16, volume pace 1.71x
-- QNC.V (QUANTUM EMOTION CORP): +27.6% at 1.62, volume pace 3.78x
+- ADE.V (ADEX MINING INC.): +33.3% at 0.16, volume pace 0.86x
+- QNC.V (QUANTUM EMOTION CORP): +29.9% at 1.65, volume pace 3.48x
 - BAG.V (BLENDE SILVER CORP): +24.1% at 0.18, volume pace 1.58x
 - FTUR.V (FUTURE FUELS INC): +22.7% at 0.135, volume pace 0.0x
-- VALX.V (Valiente Resources Inc.): +20.0% at 4.2, volume pace 0.25x
+- VALX.V (Valiente Resources Inc.): +22.6% at 4.29, volume pace 0.24x
+- RDU.V (RADIUS GOLD INC.): +20.0% at 0.3, volume pace 2.82x
 - EOG.V (ECO ATLANTIC OIL AND GAS LTD): +19.7% at 0.79, volume pace 4.38x
-- RDU.V (RADIUS GOLD INC.): +18.0% at 0.295, volume pace 2.65x
 - NSU.V (NORTH SHORE URANIUM LTD): +17.4% at 0.135, volume pace 0.1x
 
 # TSX
@@ -84,7 +82,8 @@ Market: S&P/TSX Composite 34,839.87 on 2026-11-27 (day +1.2%, month -3.9%, year 
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- AIDX.TO (HEALWELL AI INC): +22.4% today at 0.465, last 30m +1.1%, volume pace 5.65x, rising since 2026-11-30T18:20:00+00:00
+- HSLV.TO (HIGHLANDER SILVER CORP): +10.3% today at 5.47, last 30m +0.2%, volume pace 3.69x, rising since 2026-11-30T19:05:00+00:00
+- BNKR.TO (BUNKER HILL MINING CORP): +7.6% today at 1.98, last 30m +0.5%, volume pace 3.27x, rising since 2026-11-30T18:45:00+00:00
 
 ## TSX: top by relative volume at last close
 
@@ -101,13 +100,13 @@ Market: S&P/TSX Composite 34,839.87 on 2026-11-27 (day +1.2%, month -3.9%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- AIDX.TO (HEALWELL AI INC): +22.4% at 0.465, volume pace 5.65x
-- CWEB.TO (CHARLOTTES WEB HOLDINGS INC): +13.5% at 0.42, volume pace 1.86x
-- TAL.TO (PETROTAL CORP): +10.0% at 0.55, volume pace 1.65x
-- HSLV.TO (HIGHLANDER SILVER CORP): +9.7% at 5.44, volume pace 4.07x
-- BNKR.TO (BUNKER HILL MINING CORP): +8.2% at 1.99, volume pace 3.55x
+- AIDX.TO (HEALWELL AI INC): +20.4% at 0.4575, volume pace 5.13x
+- CWEB.TO (CHARLOTTES WEB HOLDINGS INC): +13.5% at 0.42, volume pace 2.16x
+- HSLV.TO (HIGHLANDER SILVER CORP): +10.3% at 5.47, volume pace 3.69x
+- TAL.TO (PETROTAL CORP): +8.0% at 0.54, volume pace 1.48x
 - S.TO (SHERRITT INTL RV): +7.9% at 0.205, volume pace 0.52x
-- FURY.TO (FURY GOLD MINES LIMITED): +7.3% at 0.59, volume pace 0.35x
-- ARN.TO (ASARIAN ENERGY LIMITED): +7.1% at 0.375, volume pace 2.67x
-- ELVA.TO (ELECTROVAYA INC): +7.1% at 5.75, volume pace 1.19x
-- HIVE.TO (HIVE DIGITAL TECHNOLOGIES LTD): +6.7% at 2.06, volume pace 0.76x
+- BNKR.TO (BUNKER HILL MINING CORP): +7.6% at 1.98, volume pace 3.27x
+- CAML.TO (CENTRAL ASIA METALS PLC): +7.4% at 2.18, volume pace 0.02x
+- ARN.TO (ASARIAN ENERGY LIMITED): +7.1% at 0.375, volume pace 2.51x
+- ITH.TO (INTERNATIONAL TOWER HILL MINES ): +6.8% at 2.04, volume pace 0.42x
+- NEXT.TO (NEXTSOURCE MATERIALS INC): +6.7% at 0.16, volume pace 0.71x
