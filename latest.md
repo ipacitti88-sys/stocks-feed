@@ -1,37 +1,34 @@
-# Stock feed — 2026-12-01T14:06-07:00
+# Stock feed — 2026-12-01T15:28-07:00
 
-Tracking 732 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-11-30. Intraday data as of: 2026-12-01T21:00:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 733 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-01. Intraday data as of: 2026-12-01T21:00:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 736.96 on 2026-11-30 (day -0.0%, month -8.3%, year -20.1%, downtrend); live +1.9% at 21:00
-Market: S&P/TSX Composite 34,950.81 on 2026-11-30 (day +0.3%, month -1.9%, year +12.0%, uptrend); live +0.1% at 21:00
+Market: S&P/TSX Venture Composite 749.77 on 2026-12-01 (day +1.7%, month -6.4%, year -20.0%, downtrend)
+Market: S&P/TSX Composite 34,991.76 on 2026-12-01 (day +0.1%, month -2.3%, year +11.5%, uptrend)
 
 # TSX Venture
 
 ## TSX Venture: breakouts at last close (C$0.50+: new 60-day high after a quiet 20-day range, volume 2x+)
 
-- none
+- BRM.V (BIOREM INC.): close 4.93, volume 2.9x
 
 ## TSX Venture: washouts at last close (down 20%+ over 5 days, then an up day on above-normal volume; hold ~20 days)
 
-- none
+- AUMB.V (1911 GOLD CORPORATION): close 0.325, 5d -24.4%, day +6.6%, rel vol 1.1x
 
 ## TSX Venture: washout watch (down 15%+ over 5 days, not fired yet; ready = already down 20%+)
 
-- AUMB.V (1911 GOLD CORPORATION): close 0.305, 5d -30.7%, ready, C$481k a day
-- IDEX.V (IDEX METALS CORP): close 0.145, 5d -23.7%, ready, C$85k a day
-- MFG.V (MAYFAIR GOLD CORP): close 2.55, 5d -17.5%, C$207k a day
+- none
 
 ## TSX Venture: flagged at last close (2+ of: above 50-day avg, volume spike >2x, new 52-week high)
 
-- SDI.V (STAMPEDE DRILLING INC): 2/3, close 0.25, rel vol 6.8x, 20d +8.7%, -3.8% vs 52w high
-- EOG.V (ECO ATLANTIC OIL AND GAS LTD): 2/3, close 0.8, rel vol 4.64x, 20d -1.2%, -36.0% vs 52w high
-- LTC.V (LOTUS CREEK EXPLORATION INC): 2/3, close 4.25, rel vol 2.64x, 20d -5.8%, -11.1% vs 52w high
-- RDU.V (RADIUS GOLD INC.): 2/3, close 0.275, rel vol 2.47x, 20d +5.8%, -8.3% vs 52w high
-- WI.V (THE WESTERN INVESTMENT CO OF CD): 2/3, close 1.42, rel vol 2.02x, 20d +21.4%, -3.4% vs 52w high
-- OML.V (OMNI-LITE INDUSTRIES CANADA INC): 2/3, close 3.5, rel vol 1.69x, 20d +17.1%, +0.0% vs 52w high
-- VIMY.V (Vimy Pharmaceuticals Inc.): 2/3, close 3.1, rel vol 1.24x, 20d -, +0.0% vs 52w high
-- TIG.V (TRIUMPH GOLD CORP): 2/3, close 0.91, rel vol 0.64x, 20d +11.0%, +0.0% vs 52w high
-- VALX.V (Valiente Resources Inc.): 2/3, close 3.84, rel vol 0.54x, 20d -, +0.0% vs 52w high
+- BRM.V (BIOREM INC.): 3/3, close 4.93, rel vol 2.92x, 20d +31.5%, +0.0% vs 52w high
+- NURS.V (HYDREIGHT TECHNOLOGIES INC): 2/3, close 3.66, rel vol 9.26x, 20d +21.2%, -29.6% vs 52w high
+- RML.V (RUSORO MINING LTD): 2/3, close 1.16, rel vol 6.97x, 20d +5.5%, -12.8% vs 52w high
+- LIO.V (LION ONE METALS LIMITED): 2/3, close 0.165, rel vol 5.58x, 20d +26.9%, -56.6% vs 52w high
+- EOG.V (ECO ATLANTIC OIL AND GAS LTD): 2/3, close 0.82, rel vol 3.78x, 20d +5.1%, -34.4% vs 52w high
+- RECO.V (RECONNAISSANCE ENERGY AFRICA LT): 2/3, close 0.62, rel vol 2.78x, 20d +19.2%, -53.0% vs 52w high
+- OML.V (OMNI-LITE INDUSTRIES CANADA INC): 2/3, close 3.53, rel vol 0.63x, 20d +22.6%, +0.0% vs 52w high
+- VALX.V (Valiente Resources Inc.): 2/3, close 3.96, rel vol 0.46x, 20d -, +0.0% vs 52w high
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
@@ -48,16 +45,16 @@ Market: S&P/TSX Composite 34,950.81 on 2026-11-30 (day +0.3%, month -1.9%, year 
 
 ## TSX Venture: top by relative volume at last close
 
-- SDI.V (STAMPEDE DRILLING INC): rel vol 6.8x, close 0.25, 20d +8.7%
-- DMX.V (DISTRICT METALS CORP): rel vol 6.69x, close 0.305, 20d -17.6%
-- EOG.V (ECO ATLANTIC OIL AND GAS LTD): rel vol 4.64x, close 0.8, 20d -1.2%
-- QNC.V (QUANTUM EMOTION CORP): rel vol 3.35x, close 1.59, 20d +19.5%
-- HME.V (HEMISPHERE ENERGY CORPORATION): rel vol 2.84x, close 2.21, 20d -3.5%
-- RVG.V (REVIVAL GOLD INC): rel vol 2.84x, close 0.69, 20d +5.3%
-- SKP.V (STRIKEPOINT GOLD INC): rel vol 2.77x, close 1.22, 20d -18.7%
-- CVV.V (CANALASKA URANIUM LTD): rel vol 2.76x, close 0.27, 20d +8.0%
-- LTC.V (LOTUS CREEK EXPLORATION INC): rel vol 2.64x, close 4.25, 20d -5.8%
-- NURS.V (HYDREIGHT TECHNOLOGIES INC): rel vol 2.56x, close 2.91, 20d -7.3%
+- SKP.V (STRIKEPOINT GOLD INC): rel vol 15.96x, close 1.27, 20d -15.3%
+- NURS.V (HYDREIGHT TECHNOLOGIES INC): rel vol 9.26x, close 3.66, 20d +21.2%
+- RML.V (RUSORO MINING LTD): rel vol 6.97x, close 1.16, 20d +5.5%
+- AUXX.V (GOLD X2 MINING INC): rel vol 6.46x, close 4.16, 20d -18.1%
+- LIO.V (LION ONE METALS LIMITED): rel vol 5.58x, close 0.165, 20d +26.9%
+- ZDC.V (ZEDCOR INC): rel vol 5.58x, close 4.46, 20d -14.1%
+- BYN.V (BANYAN GOLD CORP): rel vol 4.16x, close 1.2, 20d -18.9%
+- EOG.V (ECO ATLANTIC OIL AND GAS LTD): rel vol 3.78x, close 0.82, 20d +5.1%
+- PML.V (PANORO MINERALS LTD): rel vol 3.75x, close 0.82, 20d -36.9%
+- BRM.V (BIOREM INC.): rel vol 2.92x, close 4.93, 20d +31.5%
 
 ## TSX Venture: top gainers in latest intraday pass
 
@@ -88,10 +85,10 @@ Market: S&P/TSX Composite 34,950.81 on 2026-11-30 (day +0.3%, month -1.9%, year 
 
 ## TSX: flagged at last close (2+ of: above 50-day avg, volume spike >2x, new 52-week high)
 
-- SVI.TO (STORAGEVAULT CANADA INC): 2/3, close 4.2, rel vol 2.09x, 20d +1.7%, -21.3% vs 52w high
-- MDP.TO (MEDEXUS PHARMACEUTICALS INC): 2/3, close 6.85, rel vol 1.08x, 20d +41.5%, +0.0% vs 52w high
-- XLY.TO (AUXLY CANNABIS GROUP INC): 2/3, close 3.98, rel vol 0.65x, 20d +5.9%, +0.0% vs 52w high
-- THNC.TO (THINKIFIC LABS INC): 2/3, close 2.51, rel vol 0.45x, 20d +20.1%, +0.0% vs 52w high
+- GEO.TO (GEODRILL LIMITED): 2/3, close 3.12, rel vol 8.61x, 20d +9.1%, -25.4% vs 52w high
+- MDP.TO (MEDEXUS PHARMACEUTICALS INC): 2/3, close 7.02, rel vol 1.58x, 20d +41.2%, +0.0% vs 52w high
+- XLY.TO (AUXLY CANNABIS GROUP INC): 2/3, close 4.02, rel vol 0.91x, 20d +9.2%, +0.0% vs 52w high
+- THNC.TO (THINKIFIC LABS INC): 2/3, close 2.59, rel vol 0.3x, 20d +25.7%, +0.0% vs 52w high
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
@@ -104,16 +101,16 @@ Market: S&P/TSX Composite 34,950.81 on 2026-11-30 (day +0.3%, month -1.9%, year 
 
 ## TSX: top by relative volume at last close
 
-- NDM.TO (NORTHERN DYNASTY MINERALS LTD.): rel vol 13.63x, close 0.66, 20d -32.0%
-- BLDP.TO (BALLARD POWER SYSTEMS INC): rel vol 10.13x, close 1.57, 20d -25.6%
-- HMMC.TO (HEMLO MINING CORP): rel vol 7.23x, close 4.18, 20d -12.2%
-- BRE.TO (BRIDGEMARQ REAL ESTATE SERVICES): rel vol 5.36x, close 1.95, 20d -17.0%
-- ORE.TO (OREZONE GOLD CORPORATION): rel vol 5.04x, close 2.37, 20d -10.2%
-- RIO.TO (RIO2 LIMITED): rel vol 4.48x, close 2.44, 20d -5.4%
-- LOVE.TO (CANNARA BIOTECH INC): rel vol 4.41x, close 1.92, 20d -5.0%
-- AIDX.TO (HEALWELL AI INC): rel vol 4.24x, close 0.48, 20d -25.0%
-- CLCH.TO (CLINCH RESOURCES LTD): rel vol 3.9x, close 0.97, 20d -14.2%
-- HSLV.TO (HIGHLANDER SILVER CORP): rel vol 3.61x, close 5.36, 20d -8.2%
+- GEO.TO (GEODRILL LIMITED): rel vol 8.61x, close 3.12, 20d +9.1%
+- AIDX.TO (HEALWELL AI INC): rel vol 3.26x, close 0.48, 20d -27.3%
+- MOLY.TO (GREENLAND RESOURCES INC): rel vol 3.16x, close 1.14, 20d -18.0%
+- FFM.TO (FIREFLY METALS LTD): rel vol 2.54x, close 1.4, 20d +6.9%
+- VGZ.TO (VISTA GOLD CORP): rel vol 2.51x, close 3.39, 20d -0.3%
+- XNDU.TO (XANADU QUANTUM TECHNOLOGIES LIM): rel vol 2.06x, close 3.64, 20d -3.7%
+- GASX.TO (NG ENERGY INTERNATIONAL CORP): rel vol 1.94x, close 0.96, 20d +1.1%
+- CRDL.TO (CARDIOL THERAPEUTICS INC): rel vol 1.77x, close 1.32, 20d -12.0%
+- NDM.TO (NORTHERN DYNASTY MINERALS LTD.): rel vol 1.72x, close 0.8, 20d -17.5%
+- MDP.TO (MEDEXUS PHARMACEUTICALS INC): rel vol 1.58x, close 7.02, 20d +41.2%
 
 ## TSX: top gainers in latest intraday pass
 
