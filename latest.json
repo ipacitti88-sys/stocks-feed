@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T10:31-07:00",
+ "generated": "2026-12-01T11:01-07:00",
  "last_close_day": "2026-11-30",
  "tracked": 732,
  "tracked_by_market": {
@@ -505,95 +505,106 @@
    "added": "2026-11-18"
   }
  ],
- "live_as_of": "2026-12-01T17:35:00+00:00",
+ "live_as_of": "2026-12-01T18:05:00+00:00",
  "rising": [
+  {
+   "ticker": "LIO.V",
+   "name": "LION ONE METALS LIMITED",
+   "as_of": "2026-12-01T17:50:00+00:00",
+   "last": 0.16,
+   "pct_day": 39.13,
+   "pct_30m": 3.23,
+   "volume_pace": 4.79,
+   "rising": true,
+   "rising_since": "2026-12-01T17:50:00+00:00"
+  },
   {
    "ticker": "NURS.V",
    "name": "HYDREIGHT TECHNOLOGIES INC",
-   "as_of": "2026-12-01T17:30:00+00:00",
-   "last": 3.67,
-   "pct_day": 26.12,
-   "pct_30m": 1.38,
-   "volume_pace": 17.51,
+   "as_of": "2026-12-01T18:00:00+00:00",
+   "last": 3.7,
+   "pct_day": 27.15,
+   "pct_30m": 0.82,
+   "volume_pace": 15.89,
    "rising": true,
-   "rising_since": "2026-12-01T17:30:00+00:00"
-  },
-  {
-   "ticker": "KEEL.TO",
-   "name": "KEEL INFRASTRUCTURE CORP",
-   "as_of": "2026-12-01T17:35:00+00:00",
-   "last": 2.54,
-   "pct_day": 15.98,
-   "pct_30m": 0.79,
-   "volume_pace": 1.89,
-   "rising": true,
-   "rising_since": "2026-12-01T16:35:00+00:00"
+   "rising_since": "2026-12-01T17:50:00+00:00"
   },
   {
    "ticker": "AUXX.V",
    "name": "GOLD X2 MINING INC",
-   "as_of": "2026-12-01T17:30:00+00:00",
-   "last": 4.24,
-   "pct_day": 14.59,
-   "pct_30m": 1.92,
-   "volume_pace": 18.8,
+   "as_of": "2026-12-01T18:00:00+00:00",
+   "last": 4.33,
+   "pct_day": 17.03,
+   "pct_30m": 2.12,
+   "volume_pace": 17.32,
    "rising": true,
    "rising_since": "2026-12-01T17:10:00+00:00"
   },
   {
    "ticker": "XNDU.TO",
    "name": "XANADU QUANTUM TECHNOLOGIES LIM",
-   "as_of": "2026-12-01T17:35:00+00:00",
-   "last": 3.52,
-   "pct_day": 12.82,
-   "pct_30m": 1.73,
-   "volume_pace": 4.22,
+   "as_of": "2026-12-01T18:05:00+00:00",
+   "last": 3.51,
+   "pct_day": 12.5,
+   "pct_30m": 0.57,
+   "volume_pace": 3.96,
    "rising": true,
    "rising_since": "2026-12-01T17:35:00+00:00"
   },
   {
+   "ticker": "CVV.V",
+   "name": "CANALASKA URANIUM LTD",
+   "as_of": "2026-12-01T17:45:00+00:00",
+   "last": 0.3,
+   "pct_day": 11.11,
+   "pct_30m": 7.14,
+   "volume_pace": 1.67,
+   "rising": true,
+   "rising_since": "2026-12-01T17:15:00+00:00"
+  },
+  {
    "ticker": "AEC.V",
    "name": "ANFIELD ENERGY INC",
-   "as_of": "2026-12-01T17:10:00+00:00",
-   "last": 3.64,
-   "pct_day": 8.98,
-   "pct_30m": 1.11,
-   "volume_pace": 1.78,
+   "as_of": "2026-12-01T17:40:00+00:00",
+   "last": 3.65,
+   "pct_day": 9.28,
+   "pct_30m": 0.27,
+   "volume_pace": 1.52,
    "rising": true,
    "rising_since": "2026-12-01T15:45:00+00:00"
   },
   {
-   "ticker": "BUFF.V",
-   "name": "BUFFALO POTASH CORPORATION",
-   "as_of": "2026-12-01T17:00:00+00:00",
-   "last": 0.91,
-   "pct_day": 8.33,
-   "pct_30m": 2.25,
-   "volume_pace": 2.05,
-   "rising": true,
-   "rising_since": "2026-12-01T17:00:00+00:00"
-  },
-  {
-   "ticker": "MACK.V",
-   "name": "MACKAY GOLD AND SILVER CORP",
-   "as_of": "2026-12-01T15:30:00+00:00",
-   "last": 2.59,
-   "pct_day": 7.02,
-   "pct_30m": 1.97,
-   "volume_pace": 8.06,
-   "rising": true,
-   "rising_since": "2026-12-01T14:50:00+00:00"
-  },
-  {
    "ticker": "TLO.TO",
    "name": "TALON METALS CORP.",
-   "as_of": "2026-12-01T17:30:00+00:00",
-   "last": 6.28,
-   "pct_day": 6.26,
-   "pct_30m": 0.32,
-   "volume_pace": 1.8,
+   "as_of": "2026-12-01T18:00:00+00:00",
+   "last": 6.35,
+   "pct_day": 7.45,
+   "pct_30m": 1.11,
+   "volume_pace": 1.63,
    "rising": true,
    "rising_since": "2026-12-01T17:20:00+00:00"
+  },
+  {
+   "ticker": "BRE.TO",
+   "name": "BRIDGEMARQ REAL ESTATE SERVICES",
+   "as_of": "2026-12-01T17:35:00+00:00",
+   "last": 2.09,
+   "pct_day": 7.18,
+   "pct_30m": 0.48,
+   "volume_pace": 2.61,
+   "rising": true,
+   "rising_since": "2026-12-01T17:35:00+00:00"
+  },
+  {
+   "ticker": "CAM.V",
+   "name": "CASCADIA MINERALS LTD",
+   "as_of": "2026-12-01T17:25:00+00:00",
+   "last": 0.405,
+   "pct_day": 6.58,
+   "pct_30m": 1.25,
+   "volume_pace": 1.52,
+   "rising": true,
+   "rising_since": "2026-12-01T17:25:00+00:00"
   },
   {
    "ticker": "ROK.V",
@@ -607,50 +618,50 @@
    "rising_since": "2026-12-01T17:05:00+00:00"
   },
   {
-   "ticker": "ETG.TO",
-   "name": "ENTREE RESOURCES LTD",
-   "as_of": "2026-12-01T17:00:00+00:00",
-   "last": 2.35,
-   "pct_day": 4.91,
-   "pct_30m": 1.73,
-   "volume_pace": 2.57,
+   "ticker": "ZDC.V",
+   "name": "ZEDCOR INC",
+   "as_of": "2026-12-01T17:55:00+00:00",
+   "last": 4.3,
+   "pct_day": 4.37,
+   "pct_30m": 0.94,
+   "volume_pace": 2.0,
    "rising": true,
-   "rising_since": "2026-12-01T17:00:00+00:00"
+   "rising_since": "2026-12-01T17:45:00+00:00"
   },
   {
-   "ticker": "CVV.V",
-   "name": "CANALASKA URANIUM LTD",
-   "as_of": "2026-12-01T17:30:00+00:00",
-   "last": 0.28,
-   "pct_day": 3.7,
-   "pct_30m": 1.82,
-   "volume_pace": 1.77,
+   "ticker": "GSI.V",
+   "name": "GATEKEEPER SYSTEMS INC",
+   "as_of": "2026-12-01T18:00:00+00:00",
+   "last": 1.61,
+   "pct_day": 3.87,
+   "pct_30m": 1.26,
+   "volume_pace": 2.59,
    "rising": true,
-   "rising_since": "2026-12-01T17:15:00+00:00"
+   "rising_since": "2026-12-01T17:40:00+00:00"
   }
  ],
  "top_gainers_today": [
   {
    "ticker": "LIO.V",
    "name": "LION ONE METALS LIMITED",
-   "as_of": "2026-12-01T17:30:00+00:00",
-   "last": 0.155,
-   "pct_day": 34.78,
-   "pct_30m": 0.0,
-   "volume_pace": 5.3,
-   "rising": false,
-   "rising_since": null
+   "as_of": "2026-12-01T17:50:00+00:00",
+   "last": 0.16,
+   "pct_day": 39.13,
+   "pct_30m": 3.23,
+   "volume_pace": 4.79,
+   "rising": true,
+   "rising_since": "2026-12-01T17:50:00+00:00"
   },
   {
    "ticker": "NURS.V",
    "name": "HYDREIGHT TECHNOLOGIES INC",
-   "as_of": "2026-12-01T17:30:00+00:00",
-   "last": 3.67,
-   "pct_day": 26.12,
-   "pct_30m": 1.38,
-   "volume_pace": 17.51,
+   "as_of": "2026-12-01T18:00:00+00:00",
+   "last": 3.7,
+   "pct_day": 27.15,
+   "pct_30m": 0.82,
+   "volume_pace": 15.89,
    "rising": true,
-   "rising_since": "2026-12-01T17:30:00+00:00"
+   "rising_since": "2026-12-01T17:50:00+00:00"
   },
   {
    "ticker": "HMR.V",
@@ -688,11 +699,11 @@
   {
    "ticker": "ARU.V",
    "name": "AURANIA RESOURCES LTD",
-   "as_of": "2026-12-01T17:05:00+00:00",
+   "as_of": "2026-12-01T18:00:00+00:00",
    "last": 0.22,
    "pct_day": 18.92,
-   "pct_30m": 15.79,
-   "volume_pace": 2.9,
+   "pct_30m": 0.0,
+   "volume_pace": 2.14,
    "rising": false,
    "rising_since": null
   },
@@ -703,9 +714,20 @@
    "last": 0.135,
    "pct_day": 17.39,
    "pct_30m": 0.0,
-   "volume_pace": 3.74,
+   "volume_pace": 3.83,
    "rising": false,
    "rising_since": null
+  },
+  {
+   "ticker": "AUXX.V",
+   "name": "GOLD X2 MINING INC",
+   "as_of": "2026-12-01T18:00:00+00:00",
+   "last": 4.33,
+   "pct_day": 17.03,
+   "pct_30m": 2.12,
+   "volume_pace": 17.32,
+   "rising": true,
+   "rising_since": "2026-12-01T17:10:00+00:00"
   },
   {
    "ticker": "FYL.V",
@@ -721,55 +743,44 @@
   {
    "ticker": "APGO.V",
    "name": "APOLLO SILVER CORP",
-   "as_of": "2026-12-01T17:25:00+00:00",
+   "as_of": "2026-12-01T18:00:00+00:00",
    "last": 1.79,
    "pct_day": 14.74,
-   "pct_30m": 1.13,
-   "volume_pace": 0.93,
+   "pct_30m": 0.0,
+   "volume_pace": 0.81,
    "rising": false,
    "rising_since": null
   },
   {
-   "ticker": "AUXX.V",
-   "name": "GOLD X2 MINING INC",
-   "as_of": "2026-12-01T17:30:00+00:00",
-   "last": 4.24,
-   "pct_day": 14.59,
-   "pct_30m": 1.92,
-   "volume_pace": 18.8,
-   "rising": true,
-   "rising_since": "2026-12-01T17:10:00+00:00"
-  },
-  {
    "ticker": "NDM.TO",
    "name": "NORTHERN DYNASTY MINERALS LTD.",
-   "as_of": "2026-12-01T17:30:00+00:00",
-   "last": 0.79,
-   "pct_day": 19.7,
-   "pct_30m": 2.6,
-   "volume_pace": 0.77,
+   "as_of": "2026-12-01T18:00:00+00:00",
+   "last": 0.775,
+   "pct_day": 17.42,
+   "pct_30m": -1.9,
+   "volume_pace": 0.74,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "KEEL.TO",
    "name": "KEEL INFRASTRUCTURE CORP",
-   "as_of": "2026-12-01T17:35:00+00:00",
-   "last": 2.54,
-   "pct_day": 15.98,
-   "pct_30m": 0.79,
-   "volume_pace": 1.89,
-   "rising": true,
-   "rising_since": "2026-12-01T16:35:00+00:00"
+   "as_of": "2026-12-01T18:05:00+00:00",
+   "last": 2.47,
+   "pct_day": 12.79,
+   "pct_30m": -1.98,
+   "volume_pace": 1.7,
+   "rising": false,
+   "rising_since": null
   },
   {
    "ticker": "XNDU.TO",
    "name": "XANADU QUANTUM TECHNOLOGIES LIM",
-   "as_of": "2026-12-01T17:35:00+00:00",
-   "last": 3.52,
-   "pct_day": 12.82,
-   "pct_30m": 1.73,
-   "volume_pace": 4.22,
+   "as_of": "2026-12-01T18:05:00+00:00",
+   "last": 3.51,
+   "pct_day": 12.5,
+   "pct_30m": 0.57,
+   "volume_pace": 3.96,
    "rising": true,
    "rising_since": "2026-12-01T17:35:00+00:00"
   },
@@ -785,68 +796,68 @@
    "rising_since": null
   },
   {
-   "ticker": "CWEB.TO",
-   "name": "CHARLOTTES WEB HOLDINGS INC",
-   "as_of": "2026-12-01T17:35:00+00:00",
-   "last": 0.415,
-   "pct_day": 10.67,
-   "pct_30m": 0.0,
-   "volume_pace": 0.28,
+   "ticker": "SVA.TO",
+   "name": "SERNOVA BIOTHERAPEUTICS INC",
+   "as_of": "2026-12-01T17:45:00+00:00",
+   "last": 0.1,
+   "pct_day": 11.11,
+   "pct_30m": 11.11,
+   "volume_pace": 0.14,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "S.TO",
    "name": "SHERRITT INTL RV",
-   "as_of": "2026-12-01T17:25:00+00:00",
+   "as_of": "2026-12-01T18:00:00+00:00",
    "last": 0.22,
    "pct_day": 10.0,
-   "pct_30m": -4.35,
-   "volume_pace": 2.38,
+   "pct_30m": 0.0,
+   "volume_pace": 2.06,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "CWEB.TO",
+   "name": "CHARLOTTES WEB HOLDINGS INC",
+   "as_of": "2026-12-01T18:05:00+00:00",
+   "last": 0.41,
+   "pct_day": 9.33,
+   "pct_30m": 2.5,
+   "volume_pace": 0.31,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "LGO.TO",
    "name": "LARGO INC",
-   "as_of": "2026-12-01T16:50:00+00:00",
+   "as_of": "2026-12-01T17:50:00+00:00",
    "last": 0.355,
    "pct_day": 9.23,
-   "pct_30m": 1.43,
-   "volume_pace": 0.58,
+   "pct_30m": 0.0,
+   "volume_pace": 0.43,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "SYZ.TO",
+   "name": "SYLOGIST LTD",
+   "as_of": "2026-12-01T18:05:00+00:00",
+   "last": 3.08,
+   "pct_day": 8.83,
+   "pct_30m": 0.98,
+   "volume_pace": 1.78,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "GCU.TO",
    "name": "GUNNISON COPPER CORP",
-   "as_of": "2026-12-01T17:25:00+00:00",
-   "last": 0.3275,
-   "pct_day": 9.17,
-   "pct_30m": 0.77,
-   "volume_pace": 0.61,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "HIVE.TO",
-   "name": "HIVE DIGITAL TECHNOLOGIES LTD",
-   "as_of": "2026-12-01T17:30:00+00:00",
-   "last": 2.25,
-   "pct_day": 8.7,
-   "pct_30m": 0.45,
-   "volume_pace": 1.23,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "BLDP.TO",
-   "name": "BALLARD POWER SYSTEMS INC",
-   "as_of": "2026-12-01T17:30:00+00:00",
-   "last": 1.705,
-   "pct_day": 8.6,
-   "pct_30m": 0.29,
-   "volume_pace": 0.55,
+   "as_of": "2026-12-01T18:05:00+00:00",
+   "last": 0.325,
+   "pct_day": 8.33,
+   "pct_30m": -0.76,
+   "volume_pace": 0.84,
    "rising": false,
    "rising_since": null
   }
@@ -1448,9 +1459,9 @@
    "ma200": 933.86,
    "above_ma200": false,
    "live": {
-    "as_of": "2026-12-01T17:35:00+00:00",
-    "last": 748.57,
-    "pct_day": 1.58
+    "as_of": "2026-12-01T18:05:00+00:00",
+    "last": 747.88,
+    "pct_day": 1.48
    }
   },
   "^GSPTSE": {
@@ -2049,9 +2060,9 @@
    "ma200": 34834.76,
    "above_ma200": true,
    "live": {
-    "as_of": "2026-12-01T17:35:00+00:00",
-    "last": 35089.78,
-    "pct_day": 0.4
+    "as_of": "2026-12-01T18:05:00+00:00",
+    "last": 35057.1,
+    "pct_day": 0.3
    }
   }
  },
