@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-01T12:31-07:00
+# Stock feed — 2026-12-01T13:01-07:00
 
-Tracking 732 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-11-30. Intraday data as of: 2026-12-01T19:35:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 732 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-11-30. Intraday data as of: 2026-12-01T20:05:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 736.96 on 2026-11-30 (day -0.0%, month -8.3%, year -20.1%, downtrend); live +1.8% at 19:35
-Market: S&P/TSX Composite 34,950.81 on 2026-11-30 (day +0.3%, month -1.9%, year +12.0%, uptrend); live +0.2% at 19:35
+Market: S&P/TSX Venture Composite 736.96 on 2026-11-30 (day -0.0%, month -8.3%, year -20.1%, downtrend); live +1.9% at 20:05
+Market: S&P/TSX Composite 34,950.81 on 2026-11-30 (day +0.3%, month -1.9%, year +12.0%, uptrend); live +0.1% at 20:05
 
 # TSX Venture
 
@@ -35,10 +35,12 @@ Market: S&P/TSX Composite 34,950.81 on 2026-11-30 (day +0.3%, month -1.9%, year 
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- ZDC.V (ZEDCOR INC): +7.5% today at 4.43, last 30m +0.8%, volume pace 5.29x, rising since 2026-12-01T19:10:00+00:00
-- MACK.V (MACKAY GOLD AND SILVER CORP): +7.4% today at 2.6, last 30m +1.2%, volume pace 1.81x, rising since 2026-12-01T19:25:00+00:00
-- RECO.V (RECONNAISSANCE ENERGY AFRICA LT): +4.4% today at 0.59, last 30m +0.8%, volume pace 2.64x, rising since 2026-12-01T18:40:00+00:00
-- SKP.V (STRIKEPOINT GOLD INC): +4.1% today at 1.27, last 30m +1.6%, volume pace 20.33x, rising since 2026-12-01T19:20:00+00:00
+- LIO.V (LION ONE METALS LIMITED): +39.1% today at 0.16, last 30m +3.2%, volume pace 3.93x, rising since 2026-12-01T19:55:00+00:00
+- AUXX.V (GOLD X2 MINING INC): +12.4% today at 4.16, last 30m +0.2%, volume pace 11.94x, rising since 2026-12-01T19:55:00+00:00
+- MACK.V (MACKAY GOLD AND SILVER CORP): +8.7% today at 2.63, last 30m +1.1%, volume pace 1.77x, rising since 2026-12-01T19:25:00+00:00
+- RECO.V (RECONNAISSANCE ENERGY AFRICA LT): +6.2% today at 0.6, last 30m +1.7%, volume pace 2.66x, rising since 2026-12-01T18:40:00+00:00
+- BRM.V (BIOREM INC.): +5.3% today at 4.95, last 30m +3.1%, volume pace 2.87x, rising since 2026-12-01T19:55:00+00:00
+- EOG.V (ECO ATLANTIC OIL AND GAS LTD): +3.8% today at 0.83, last 30m +0.6%, volume pace 3.96x, rising since 2026-12-01T20:00:00+00:00
 
 ## TSX Venture: top by relative volume at last close
 
@@ -55,16 +57,16 @@ Market: S&P/TSX Composite 34,950.81 on 2026-11-30 (day +0.3%, month -1.9%, year 
 
 ## TSX Venture: top gainers in latest intraday pass
 
-- LIO.V (LION ONE METALS LIMITED): +34.8% at 0.155, volume pace 4.04x
-- NURS.V (HYDREIGHT TECHNOLOGIES INC): +28.9% at 3.75, volume pace 11.89x
+- LIO.V (LION ONE METALS LIMITED): +39.1% at 0.16, volume pace 3.93x
+- NURS.V (HYDREIGHT TECHNOLOGIES INC): +27.1% at 3.7, volume pace 11.19x
+- USCU.V (US COPPER CORP): +26.7% at 0.095, volume pace 1.77x
 - DBAY.V (Elton Resources Corp.): +25.0% at 0.175, volume pace 2.64x
 - HMR.V (HOMERUN RESOURCES INC): +24.1% at 0.36, volume pace 7.81x
 - FTUR.V (FUTURE FUELS INC): +22.7% at 0.135, volume pace 0.0x
-- ARU.V (AURANIA RESOURCES LTD): +21.6% at 0.225, volume pace 1.53x
-- USCU.V (US COPPER CORP): +20.0% at 0.09, volume pace 1.74x
+- ARU.V (AURANIA RESOURCES LTD): +21.6% at 0.225, volume pace 1.6x
 - MMM.V (MINCO CAPITAL CORP): +20.0% at 0.12, volume pace 1.13x
 - UTWO.V (U92 ENERGY CORP): +20.0% at 0.18, volume pace 2.39x
-- SAGE.V (SAGE POTASH CORP): +18.2% at 0.065, volume pace 1.18x
+- UGD.V (UNIGOLD INC.): +19.2% at 0.155, volume pace 0.49x
 
 # TSX
 
@@ -89,7 +91,11 @@ Market: S&P/TSX Composite 34,950.81 on 2026-11-30 (day +0.3%, month -1.9%, year 
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- none
+- NDM.TO (NORTHERN DYNASTY MINERALS LTD.): +24.2% today at 0.82, last 30m +3.8%, volume pace 1.91x, rising since 2026-12-01T19:50:00+00:00
+- XNDU.TO (XANADU QUANTUM TECHNOLOGIES LIM): +18.3% today at 3.69, last 30m +1.1%, volume pace 3.11x, rising since 2026-12-01T19:50:00+00:00
+- CRON.TO (CRONOS GROUP INC): +3.7% today at 4.76, last 30m +0.4%, volume pace 1.82x, rising since 2026-12-01T20:00:00+00:00
+- ELVA.TO (ELECTROVAYA INC): +3.5% today at 5.83, last 30m +1.2%, volume pace 2.4x, rising since 2026-12-01T20:00:00+00:00
+- MDP.TO (MEDEXUS PHARMACEUTICALS INC): +3.2% today at 7.07, last 30m +0.9%, volume pace 1.76x, rising since 2026-12-01T20:00:00+00:00
 
 ## TSX: top by relative volume at last close
 
@@ -106,13 +112,13 @@ Market: S&P/TSX Composite 34,950.81 on 2026-11-30 (day +0.3%, month -1.9%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- NDM.TO (NORTHERN DYNASTY MINERALS LTD.): +19.7% at 0.79, volume pace 1.5x
-- XNDU.TO (XANADU QUANTUM TECHNOLOGIES LIM): +16.2% at 3.625, volume pace 3.26x
-- KEEL.TO (KEEL INFRASTRUCTURE CORP): +13.2% at 2.48, volume pace 1.36x
-- SVA.TO (SERNOVA BIOTHERAPEUTICS INC): +11.1% at 0.1, volume pace 0.14x
-- S.TO (SHERRITT INTL RV): +10.0% at 0.22, volume pace 1.76x
-- GCU.TO (GUNNISON COPPER CORP): +10.0% at 0.33, volume pace 0.69x
-- BLDP.TO (BALLARD POWER SYSTEMS INC): +9.6% at 1.72, volume pace 0.46x
+- NDM.TO (NORTHERN DYNASTY MINERALS LTD.): +24.2% at 0.82, volume pace 1.91x
+- XNDU.TO (XANADU QUANTUM TECHNOLOGIES LIM): +18.3% at 3.69, volume pace 3.11x
+- KEEL.TO (KEEL INFRASTRUCTURE CORP): +11.9% at 2.45, volume pace 1.26x
+- SVA.TO (SERNOVA BIOTHERAPEUTICS INC): +11.1% at 0.1, volume pace 0.26x
+- BLDP.TO (BALLARD POWER SYSTEMS INC): +10.2% at 1.73, volume pace 0.5x
+- S.TO (SHERRITT INTL RV): +10.0% at 0.22, volume pace 1.88x
+- SYZ.TO (SYLOGIST LTD): +9.5% at 3.1, volume pace 1.68x
 - MDNA.TO (MEDICENNA THERAPEUTICS CORP): +9.5% at 0.23, volume pace 0.33x
 - LGO.TO (LARGO INC): +9.2% at 0.355, volume pace 0.48x
-- SYZ.TO (SYLOGIST LTD): +8.8% at 3.08, volume pace 1.82x
+- GCU.TO (GUNNISON COPPER CORP): +9.2% at 0.3275, volume pace 0.69x
