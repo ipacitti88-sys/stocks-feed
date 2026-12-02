@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T10:31-07:00",
+ "generated": "2026-12-02T11:01-07:00",
  "last_close_day": "2026-12-01",
  "tracked": 733,
  "tracked_by_market": {
@@ -490,29 +490,95 @@
    "added": "2026-10-15"
   }
  ],
- "live_as_of": "2026-12-02T17:35:00+00:00",
+ "live_as_of": "2026-12-02T18:05:00+00:00",
  "rising": [
   {
    "ticker": "WATT.V",
    "name": "Energen Canada Inc.",
-   "as_of": "2026-12-02T17:05:00+00:00",
-   "last": 0.73,
-   "pct_day": 12.31,
-   "pct_30m": 15.87,
-   "volume_pace": 2.29,
+   "as_of": "2026-12-02T17:55:00+00:00",
+   "last": 0.75,
+   "pct_day": 15.38,
+   "pct_30m": 2.74,
+   "volume_pace": 1.76,
    "rising": true,
    "rising_since": "2026-12-02T17:05:00+00:00"
   },
   {
-   "ticker": "CMG.TO",
-   "name": "COMPUTER MODELLING GROUP LTD",
-   "as_of": "2026-12-02T17:30:00+00:00",
-   "last": 4.55,
-   "pct_day": 6.56,
-   "pct_30m": 0.44,
-   "volume_pace": 2.55,
+   "ticker": "BYN.V",
+   "name": "BANYAN GOLD CORP",
+   "as_of": "2026-12-02T18:00:00+00:00",
+   "last": 1.36,
+   "pct_day": 13.33,
+   "pct_30m": 2.26,
+   "volume_pace": 1.83,
    "rising": true,
-   "rising_since": "2026-12-02T17:30:00+00:00"
+   "rising_since": "2026-12-02T17:40:00+00:00"
+  },
+  {
+   "ticker": "RDU.V",
+   "name": "RADIUS GOLD INC.",
+   "as_of": "2026-12-02T17:35:00+00:00",
+   "last": 0.315,
+   "pct_day": 8.62,
+   "pct_30m": 1.61,
+   "volume_pace": 2.92,
+   "rising": true,
+   "rising_since": "2026-12-02T17:35:00+00:00"
+  },
+  {
+   "ticker": "BRE.TO",
+   "name": "BRIDGEMARQ REAL ESTATE SERVICES",
+   "as_of": "2026-12-02T17:45:00+00:00",
+   "last": 2.3,
+   "pct_day": 7.48,
+   "pct_30m": 0.88,
+   "volume_pace": 1.58,
+   "rising": true,
+   "rising_since": "2026-12-02T17:35:00+00:00"
+  },
+  {
+   "ticker": "TLRY.TO",
+   "name": "TILRAY BRANDS INC",
+   "as_of": "2026-12-02T18:05:00+00:00",
+   "last": 3.09,
+   "pct_day": 7.29,
+   "pct_30m": 0.32,
+   "volume_pace": 1.82,
+   "rising": true,
+   "rising_since": "2026-12-02T18:05:00+00:00"
+  },
+  {
+   "ticker": "NURS.V",
+   "name": "HYDREIGHT TECHNOLOGIES INC",
+   "as_of": "2026-12-02T18:00:00+00:00",
+   "last": 3.9,
+   "pct_day": 6.56,
+   "pct_30m": 3.45,
+   "volume_pace": 5.8,
+   "rising": true,
+   "rising_since": "2026-12-02T17:45:00+00:00"
+  },
+  {
+   "ticker": "XNDU.TO",
+   "name": "XANADU QUANTUM TECHNOLOGIES LIM",
+   "as_of": "2026-12-02T18:05:00+00:00",
+   "last": 3.86,
+   "pct_day": 6.04,
+   "pct_30m": 1.85,
+   "volume_pace": 1.75,
+   "rising": true,
+   "rising_since": "2026-12-02T17:45:00+00:00"
+  },
+  {
+   "ticker": "AUMB.V",
+   "name": "1911 GOLD CORPORATION",
+   "as_of": "2026-12-02T17:50:00+00:00",
+   "last": 0.3425,
+   "pct_day": 5.38,
+   "pct_30m": 1.48,
+   "volume_pace": 2.03,
+   "rising": true,
+   "rising_since": "2026-12-02T17:35:00+00:00"
   },
   {
    "ticker": "NSE.V",
@@ -526,29 +592,73 @@
    "rising_since": "2026-12-02T17:05:00+00:00"
   },
   {
-   "ticker": "LGD.TO",
-   "name": "LIBERTY GOLD CORP",
-   "as_of": "2026-12-02T17:30:00+00:00",
-   "last": 1.905,
-   "pct_day": 4.67,
-   "pct_30m": 0.26,
-   "volume_pace": 1.58,
+   "ticker": "LAR.TO",
+   "name": "LITHIUM ARGENTINA AG",
+   "as_of": "2026-12-02T18:05:00+00:00",
+   "last": 5.35,
+   "pct_day": 5.11,
+   "pct_30m": 0.75,
+   "volume_pace": 1.61,
    "rising": true,
-   "rising_since": "2026-12-02T17:15:00+00:00"
+   "rising_since": "2026-12-02T17:35:00+00:00"
   },
   {
-   "ticker": "VGZ.TO",
-   "name": "VISTA GOLD CORP",
-   "as_of": "2026-12-02T17:30:00+00:00",
-   "last": 3.51,
-   "pct_day": 3.54,
-   "pct_30m": 0.29,
-   "volume_pace": 3.2,
+   "ticker": "LTC.V",
+   "name": "LOTUS CREEK EXPLORATION INC",
+   "as_of": "2026-12-02T18:00:00+00:00",
+   "last": 4.5,
+   "pct_day": 4.65,
+   "pct_30m": 2.51,
+   "volume_pace": 2.54,
    "rising": true,
-   "rising_since": "2026-12-02T17:30:00+00:00"
+   "rising_since": "2026-12-02T17:45:00+00:00"
+  },
+  {
+   "ticker": "CADY.TO",
+   "name": "CADILLAC MINES CORPORATION",
+   "as_of": "2026-12-02T18:00:00+00:00",
+   "last": 3.99,
+   "pct_day": 3.91,
+   "pct_30m": 1.01,
+   "volume_pace": 6.24,
+   "rising": true,
+   "rising_since": "2026-12-02T17:50:00+00:00"
+  },
+  {
+   "ticker": "PRL.TO",
+   "name": "PROPEL HOLDINGS INC",
+   "as_of": "2026-12-02T18:05:00+00:00",
+   "last": 27.34,
+   "pct_day": 3.36,
+   "pct_30m": 1.26,
+   "volume_pace": 1.74,
+   "rising": true,
+   "rising_since": "2026-12-02T18:05:00+00:00"
   }
  ],
  "top_gainers_today": [
+  {
+   "ticker": "DMCU.V",
+   "name": "DOMESTIC METALS CORP",
+   "as_of": "2026-12-02T17:55:00+00:00",
+   "last": 0.1,
+   "pct_day": 42.86,
+   "pct_30m": 25.0,
+   "volume_pace": 0.08,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "ASE.V",
+   "name": "ASANTE GOLD CORPORATION",
+   "as_of": "2026-12-02T18:00:00+00:00",
+   "last": 0.24,
+   "pct_day": 26.32,
+   "pct_30m": 6.67,
+   "volume_pace": 0.72,
+   "rising": false,
+   "rising_since": null
+  },
   {
    "ticker": "TMET.V",
    "name": "TORR METALS INC",
@@ -561,48 +671,59 @@
    "rising_since": null
   },
   {
+   "ticker": "EXG.V",
+   "name": "EXGEN RESOURCES INC",
+   "as_of": "2026-12-02T18:00:00+00:00",
+   "last": 0.08,
+   "pct_day": 23.08,
+   "pct_30m": 14.29,
+   "volume_pace": 0.0,
+   "rising": false,
+   "rising_since": null
+  },
+  {
    "ticker": "TTS.V",
    "name": "TINTINA MINES LTD",
-   "as_of": "2026-12-02T17:30:00+00:00",
-   "last": 1.57,
-   "pct_day": 20.77,
-   "pct_30m": -3.09,
-   "volume_pace": 3.06,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "BTT.V",
-   "name": "BITTERROOT RESOURCES LTD",
-   "as_of": "2026-12-02T16:20:00+00:00",
-   "last": 0.095,
-   "pct_day": 18.75,
-   "pct_30m": 5.56,
-   "volume_pace": 0.73,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "ASE.V",
-   "name": "ASANTE GOLD CORPORATION",
-   "as_of": "2026-12-02T17:30:00+00:00",
-   "last": 0.225,
-   "pct_day": 18.42,
-   "pct_30m": 0.0,
-   "volume_pace": 0.75,
+   "as_of": "2026-12-02T18:05:00+00:00",
+   "last": 1.59,
+   "pct_day": 22.31,
+   "pct_30m": -0.62,
+   "volume_pace": 2.63,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "ARU.V",
    "name": "AURANIA RESOURCES LTD",
-   "as_of": "2026-12-02T17:20:00+00:00",
-   "last": 0.26,
-   "pct_day": 15.56,
-   "pct_30m": 6.12,
-   "volume_pace": 0.86,
+   "as_of": "2026-12-02T18:00:00+00:00",
+   "last": 0.27,
+   "pct_day": 20.0,
+   "pct_30m": 3.85,
+   "volume_pace": 0.83,
    "rising": false,
    "rising_since": null
+  },
+  {
+   "ticker": "BTT.V",
+   "name": "BITTERROOT RESOURCES LTD",
+   "as_of": "2026-12-02T17:55:00+00:00",
+   "last": 0.095,
+   "pct_day": 18.75,
+   "pct_30m": 0.0,
+   "volume_pace": 0.39,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "WATT.V",
+   "name": "Energen Canada Inc.",
+   "as_of": "2026-12-02T17:55:00+00:00",
+   "last": 0.75,
+   "pct_day": 15.38,
+   "pct_30m": 2.74,
+   "volume_pace": 1.76,
+   "rising": true,
+   "rising_since": "2026-12-02T17:05:00+00:00"
   },
   {
    "ticker": "NAIA.V",
@@ -616,158 +737,125 @@
    "rising_since": null
   },
   {
-   "ticker": "DMCU.V",
-   "name": "DOMESTIC METALS CORP",
-   "as_of": "2026-12-02T14:45:00+00:00",
-   "last": 0.08,
-   "pct_day": 14.29,
-   "pct_30m": 6.67,
-   "volume_pace": 0.53,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "WATT.V",
-   "name": "Energen Canada Inc.",
-   "as_of": "2026-12-02T17:05:00+00:00",
-   "last": 0.73,
-   "pct_day": 12.31,
-   "pct_30m": 15.87,
-   "volume_pace": 2.29,
-   "rising": true,
-   "rising_since": "2026-12-02T17:05:00+00:00"
-  },
-  {
-   "ticker": "LXM.V",
-   "name": "LUX METALS CORP",
-   "as_of": "2026-12-02T16:20:00+00:00",
-   "last": 0.14,
-   "pct_day": 12.0,
-   "pct_30m": -6.67,
-   "volume_pace": 1.85,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "NSU.V",
-   "name": "NORTH SHORE URANIUM LTD",
-   "as_of": "2026-12-02T17:00:00+00:00",
-   "last": 0.14,
-   "pct_day": 12.0,
-   "pct_30m": 0.0,
-   "volume_pace": 0.81,
+   "ticker": "SNAG.V",
+   "name": "SILVER NORTH RESOURCES LTD",
+   "as_of": "2026-12-02T18:00:00+00:00",
+   "last": 0.21,
+   "pct_day": 13.51,
+   "pct_30m": 10.53,
+   "volume_pace": 0.74,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "ELEF.TO",
    "name": "SILVER ELEPHANT MINING CORPORAT",
-   "as_of": "2026-12-02T17:30:00+00:00",
-   "last": 0.28,
-   "pct_day": 12.0,
-   "pct_30m": 1.82,
-   "volume_pace": 0.45,
+   "as_of": "2026-12-02T17:55:00+00:00",
+   "last": 0.285,
+   "pct_day": 14.0,
+   "pct_30m": 5.56,
+   "volume_pace": 0.48,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "NOU.TO",
    "name": "NOUVEAU MONDE GRAPHITE INC",
-   "as_of": "2026-12-02T17:35:00+00:00",
-   "last": 1.185,
-   "pct_day": 9.72,
-   "pct_30m": 2.16,
-   "volume_pace": 1.42,
+   "as_of": "2026-12-02T18:05:00+00:00",
+   "last": 1.205,
+   "pct_day": 11.57,
+   "pct_30m": 1.26,
+   "volume_pace": 1.41,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "BLDP.TO",
+   "name": "BALLARD POWER SYSTEMS INC",
+   "as_of": "2026-12-02T18:00:00+00:00",
+   "last": 1.86,
+   "pct_day": 7.51,
+   "pct_30m": 2.76,
+   "volume_pace": 0.72,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "BRE.TO",
    "name": "BRIDGEMARQ REAL ESTATE SERVICES",
-   "as_of": "2026-12-02T17:30:00+00:00",
-   "last": 2.34,
-   "pct_day": 9.35,
-   "pct_30m": 2.63,
-   "volume_pace": 1.08,
+   "as_of": "2026-12-02T17:45:00+00:00",
+   "last": 2.3,
+   "pct_day": 7.48,
+   "pct_30m": 0.88,
+   "volume_pace": 1.58,
+   "rising": true,
+   "rising_since": "2026-12-02T17:35:00+00:00"
+  },
+  {
+   "ticker": "TLRY.TO",
+   "name": "TILRAY BRANDS INC",
+   "as_of": "2026-12-02T18:05:00+00:00",
+   "last": 3.09,
+   "pct_day": 7.29,
+   "pct_30m": 0.32,
+   "volume_pace": 1.82,
+   "rising": true,
+   "rising_since": "2026-12-02T18:05:00+00:00"
+  },
+  {
+   "ticker": "FT.TO",
+   "name": "FORTUNE MNRL J",
+   "as_of": "2026-12-02T18:00:00+00:00",
+   "last": 0.075,
+   "pct_day": 7.14,
+   "pct_30m": 3.45,
+   "volume_pace": 0.1,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "WELL.TO",
    "name": "WELL HEALTH TECHNOLOGIES CORP",
-   "as_of": "2026-12-02T17:35:00+00:00",
-   "last": 3.62,
-   "pct_day": 7.74,
-   "pct_30m": 0.7,
-   "volume_pace": 1.13,
+   "as_of": "2026-12-02T18:05:00+00:00",
+   "last": 3.59,
+   "pct_day": 6.85,
+   "pct_30m": -0.83,
+   "volume_pace": 1.17,
    "rising": false,
    "rising_since": null
   },
   {
-   "ticker": "TLRY.TO",
-   "name": "TILRAY BRANDS INC",
-   "as_of": "2026-12-02T17:30:00+00:00",
-   "last": 3.09,
-   "pct_day": 7.29,
-   "pct_30m": -0.64,
-   "volume_pace": 2.1,
+   "ticker": "NEXT.TO",
+   "name": "NEXTSOURCE MATERIALS INC",
+   "as_of": "2026-12-02T17:45:00+00:00",
+   "last": 0.165,
+   "pct_day": 6.45,
+   "pct_30m": 0.0,
+   "volume_pace": 2.19,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "CMG.TO",
    "name": "COMPUTER MODELLING GROUP LTD",
-   "as_of": "2026-12-02T17:30:00+00:00",
-   "last": 4.55,
-   "pct_day": 6.56,
-   "pct_30m": 0.44,
-   "volume_pace": 2.55,
-   "rising": true,
-   "rising_since": "2026-12-02T17:30:00+00:00"
-  },
-  {
-   "ticker": "NEXT.TO",
-   "name": "NEXTSOURCE MATERIALS INC",
-   "as_of": "2026-12-02T16:45:00+00:00",
-   "last": 0.165,
-   "pct_day": 6.45,
-   "pct_30m": 0.0,
-   "volume_pace": 2.93,
+   "as_of": "2026-12-02T18:00:00+00:00",
+   "last": 4.53,
+   "pct_day": 6.09,
+   "pct_30m": -0.44,
+   "volume_pace": 2.33,
    "rising": false,
    "rising_since": null
   },
   {
-   "ticker": "NCF.TO",
-   "name": "NORTHCLIFF RESOURCES LTD",
-   "as_of": "2026-12-02T16:55:00+00:00",
-   "last": 0.275,
-   "pct_day": 5.77,
+   "ticker": "XNDU.TO",
+   "name": "XANADU QUANTUM TECHNOLOGIES LIM",
+   "as_of": "2026-12-02T18:05:00+00:00",
+   "last": 3.86,
+   "pct_day": 6.04,
    "pct_30m": 1.85,
-   "volume_pace": 2.24,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "ELR.TO",
-   "name": "EASTERN PLATINUM LIMITED",
-   "as_of": "2026-12-02T17:00:00+00:00",
-   "last": 0.19,
-   "pct_day": 5.56,
-   "pct_30m": 0.0,
-   "volume_pace": 0.42,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "ALYA.TO",
-   "name": "ALITHYA GROUP INC",
-   "as_of": "2026-12-02T15:40:00+00:00",
-   "last": 1.0,
-   "pct_day": 5.26,
-   "pct_30m": 11.11,
-   "volume_pace": 4.07,
-   "rising": false,
-   "rising_since": null
+   "volume_pace": 1.75,
+   "rising": true,
+   "rising_since": "2026-12-02T17:45:00+00:00"
   }
  ],
  "benchmarks": {
@@ -1367,9 +1455,9 @@
    "ma200": 932.65,
    "above_ma200": false,
    "live": {
-    "as_of": "2026-12-02T17:35:00+00:00",
-    "last": 754.63,
-    "pct_day": 0.65
+    "as_of": "2026-12-02T18:05:00+00:00",
+    "last": 758.3,
+    "pct_day": 1.14
    }
   },
   "^GSPTSE": {
@@ -1968,9 +2056,9 @@
    "ma200": 34844.35,
    "above_ma200": true,
    "live": {
-    "as_of": "2026-12-02T17:35:00+00:00",
-    "last": 35323.64,
-    "pct_day": 0.95
+    "as_of": "2026-12-02T18:05:00+00:00",
+    "last": 35374.94,
+    "pct_day": 1.1
    }
   }
  },
