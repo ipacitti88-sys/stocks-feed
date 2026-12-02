@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T14:01-07:00",
+ "generated": "2026-12-02T14:06-07:00",
  "last_close_day": "2026-12-01",
  "tracked": 733,
  "tracked_by_market": {
@@ -507,23 +507,12 @@
    "ticker": "QNC.V",
    "name": "QUANTUM EMOTION CORP",
    "as_of": "2026-12-02T21:00:00+00:00",
-   "last": 2.02,
-   "pct_day": 22.42,
-   "pct_30m": 6.88,
+   "last": 2.01,
+   "pct_day": 21.82,
+   "pct_30m": 6.35,
    "volume_pace": 2.83,
    "rising": true,
    "rising_since": "2026-12-02T20:10:00+00:00"
-  },
-  {
-   "ticker": "BYN.V",
-   "name": "BANYAN GOLD CORP",
-   "as_of": "2026-12-02T21:00:00+00:00",
-   "last": 1.4,
-   "pct_day": 16.67,
-   "pct_30m": 2.19,
-   "volume_pace": 2.07,
-   "rising": true,
-   "rising_since": "2026-12-02T20:55:00+00:00"
   },
   {
    "ticker": "CUU.V",
@@ -537,6 +526,28 @@
    "rising_since": "2026-12-02T19:20:00+00:00"
   },
   {
+   "ticker": "BYN.V",
+   "name": "BANYAN GOLD CORP",
+   "as_of": "2026-12-02T21:00:00+00:00",
+   "last": 1.38,
+   "pct_day": 15.0,
+   "pct_30m": 0.73,
+   "volume_pace": 2.07,
+   "rising": true,
+   "rising_since": "2026-12-02T20:55:00+00:00"
+  },
+  {
+   "ticker": "SLI.V",
+   "name": "STANDARD LITHIUM LTD",
+   "as_of": "2026-12-02T21:00:00+00:00",
+   "last": 1.74,
+   "pct_day": 12.26,
+   "pct_30m": 2.96,
+   "volume_pace": 3.48,
+   "rising": true,
+   "rising_since": "2026-12-02T20:30:00+00:00"
+  },
+  {
    "ticker": "RDU.V",
    "name": "RADIUS GOLD INC.",
    "as_of": "2026-12-02T20:35:00+00:00",
@@ -546,17 +557,6 @@
    "volume_pace": 1.99,
    "rising": true,
    "rising_since": "2026-12-02T20:35:00+00:00"
-  },
-  {
-   "ticker": "SLI.V",
-   "name": "STANDARD LITHIUM LTD",
-   "as_of": "2026-12-02T21:00:00+00:00",
-   "last": 1.7,
-   "pct_day": 9.68,
-   "pct_30m": 0.59,
-   "volume_pace": 3.48,
-   "rising": true,
-   "rising_since": "2026-12-02T20:30:00+00:00"
   },
   {
    "ticker": "LTC.V",
@@ -630,9 +630,9 @@
    "ticker": "ASE.V",
    "name": "ASANTE GOLD CORPORATION",
    "as_of": "2026-12-02T21:00:00+00:00",
-   "last": 0.2475,
-   "pct_day": 30.26,
-   "pct_30m": 1.02,
+   "last": 0.245,
+   "pct_day": 28.95,
+   "pct_30m": 0.0,
    "volume_pace": 1.02,
    "rising": false,
    "rising_since": null
@@ -693,17 +693,6 @@
    "rising_since": null
   },
   {
-   "ticker": "QNC.V",
-   "name": "QUANTUM EMOTION CORP",
-   "as_of": "2026-12-02T21:00:00+00:00",
-   "last": 2.02,
-   "pct_day": 22.42,
-   "pct_30m": 6.88,
-   "volume_pace": 2.83,
-   "rising": true,
-   "rising_since": "2026-12-02T20:10:00+00:00"
-  },
-  {
    "ticker": "ONE.V",
    "name": "01 Quantum",
    "as_of": "2026-12-02T20:50:00+00:00",
@@ -713,6 +702,17 @@
    "volume_pace": 3.98,
    "rising": false,
    "rising_since": null
+  },
+  {
+   "ticker": "QNC.V",
+   "name": "QUANTUM EMOTION CORP",
+   "as_of": "2026-12-02T21:00:00+00:00",
+   "last": 2.01,
+   "pct_day": 21.82,
+   "pct_30m": 6.35,
+   "volume_pace": 2.83,
+   "rising": true,
+   "rising_since": "2026-12-02T20:10:00+00:00"
   },
   {
    "ticker": "CNVI.V",
