@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-02T11:31-07:00
+# Stock feed — 2026-12-02T12:01-07:00
 
-Tracking 733 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-01. Intraday data as of: 2026-12-02T18:35:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 733 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-01. Intraday data as of: 2026-12-02T19:05:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 749.77 on 2026-12-01 (day +1.7%, month -6.4%, year -20.0%, downtrend); live +0.9% at 18:35
-Market: S&P/TSX Composite 34,991.76 on 2026-12-01 (day +0.1%, month -2.3%, year +11.5%, uptrend); live +1.1% at 18:35
+Market: S&P/TSX Venture Composite 749.77 on 2026-12-01 (day +1.7%, month -6.4%, year -20.0%, downtrend); live +1.0% at 19:05
+Market: S&P/TSX Composite 34,991.76 on 2026-12-01 (day +0.1%, month -2.3%, year +11.5%, uptrend); live +1.1% at 19:05
 
 # TSX Venture
 
@@ -32,11 +32,13 @@ Market: S&P/TSX Composite 34,991.76 on 2026-12-01 (day +0.1%, month -2.3%, year 
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- NURS.V (HYDREIGHT TECHNOLOGIES INC): +9.3% today at 4.0, last 30m +1.5%, volume pace 6.51x, rising since 2026-12-02T17:45:00+00:00
-- ARK.V (ARRAS MINERALS CORP): +8.1% today at 0.93, last 30m +5.7%, volume pace 4.59x, rising since 2026-12-02T18:05:00+00:00
-- AUMB.V (1911 GOLD CORPORATION): +6.2% today at 0.345, last 30m +0.7%, volume pace 1.76x, rising since 2026-12-02T17:35:00+00:00
-- NSE.V (NEW STRATUS ENERGY INC): +5.3% today at 0.6, last 30m +1.7%, volume pace 2.28x, rising since 2026-12-02T17:05:00+00:00
-- LTC.V (LOTUS CREEK EXPLORATION INC): +4.7% today at 4.5, last 30m +2.5%, volume pace 2.67x, rising since 2026-12-02T17:45:00+00:00
+- TTS.V (TINTINA MINES LTD): +23.1% today at 1.6, last 30m +0.6%, volume pace 2.12x, rising since 2026-12-02T19:00:00+00:00
+- BYN.V (BANYAN GOLD CORP): +12.5% today at 1.35, last 30m +1.5%, volume pace 1.89x, rising since 2026-12-02T18:50:00+00:00
+- NURS.V (HYDREIGHT TECHNOLOGIES INC): +12.0% today at 4.1, last 30m +2.5%, volume pace 7.48x, rising since 2026-12-02T18:40:00+00:00
+- ARK.V (ARRAS MINERALS CORP): +10.5% today at 0.95, last 30m +2.1%, volume pace 4.29x, rising since 2026-12-02T18:05:00+00:00
+- RDU.V (RADIUS GOLD INC.): +10.3% today at 0.32, last 30m +1.6%, volume pace 2.2x, rising since 2026-12-02T18:55:00+00:00
+- QNC.V (QUANTUM EMOTION CORP): +8.5% today at 1.79, last 30m +9.2%, volume pace 2.21x, rising since 2026-12-02T19:05:00+00:00
+- MMET.V (MIATA METALS CORP): +3.1% today at 0.66, last 30m +3.1%, volume pace 2.6x, rising since 2026-12-02T18:40:00+00:00
 
 ## TSX Venture: top by relative volume at last close
 
@@ -53,16 +55,16 @@ Market: S&P/TSX Composite 34,991.76 on 2026-12-01 (day +0.1%, month -2.3%, year 
 
 ## TSX Venture: top gainers in latest intraday pass
 
-- DMCU.V (DOMESTIC METALS CORP): +42.9% at 0.1, volume pace 0.34x
+- DMCU.V (DOMESTIC METALS CORP): +42.9% at 0.1, volume pace 0.25x
+- ASE.V (ASANTE GOLD CORPORATION): +25.0% at 0.2375, volume pace 1.18x
+- BTT.V (BITTERROOT RESOURCES LTD): +25.0% at 0.1, volume pace 0.59x
 - TMET.V (TORR METALS INC): +25.0% at 0.1, volume pace 0.0x
-- ASE.V (ASANTE GOLD CORPORATION): +23.7% at 0.235, volume pace 1.35x
-- EXG.V (EXGEN RESOURCES INC): +23.1% at 0.08, volume pace 0.1x
-- TTS.V (TINTINA MINES LTD): +22.3% at 1.59, volume pace 2.66x
-- ARU.V (AURANIA RESOURCES LTD): +20.0% at 0.27, volume pace 0.93x
-- BTT.V (BITTERROOT RESOURCES LTD): +18.8% at 0.095, volume pace 0.76x
+- EXG.V (EXGEN RESOURCES INC): +23.1% at 0.08, volume pace 0.25x
+- TTS.V (TINTINA MINES LTD): +23.1% at 1.6, volume pace 2.12x
+- ARU.V (AURANIA RESOURCES LTD): +20.0% at 0.27, volume pace 0.85x
+- SNAG.V (SILVER NORTH RESOURCES LTD): +18.9% at 0.22, volume pace 2.43x
+- AMCO.V (AMERICORE RESOURCES CORP): +17.6% at 0.2, volume pace 0.03x
 - CD.V (CANTEX MINE DEVELOPMENT CORP): +17.4% at 0.27, volume pace 0.0x
-- SNAG.V (SILVER NORTH RESOURCES LTD): +16.2% at 0.215, volume pace 2.61x
-- GPH.V (GRAPHITE ONE INC): +15.4% at 0.6, volume pace 1.33x
 
 # TSX
 
@@ -87,9 +89,8 @@ Market: S&P/TSX Composite 34,991.76 on 2026-12-01 (day +0.1%, month -2.3%, year 
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- MDP.TO (MEDEXUS PHARMACEUTICALS INC): +4.3% today at 7.32, last 30m +0.3%, volume pace 2.35x, rising since 2026-12-02T18:10:00+00:00
-- CADY.TO (CADILLAC MINES CORPORATION): +3.9% today at 3.99, last 30m +0.2%, volume pace 5.79x, rising since 2026-12-02T17:50:00+00:00
-- PRL.TO (PROPEL HOLDINGS INC): +3.7% today at 27.44, last 30m +1.0%, volume pace 1.67x, rising since 2026-12-02T18:20:00+00:00
+- XNDU.TO (XANADU QUANTUM TECHNOLOGIES LIM): +6.0% today at 3.86, last 30m +0.5%, volume pace 1.64x, rising since 2026-12-02T18:45:00+00:00
+- PRL.TO (PROPEL HOLDINGS INC): +4.0% today at 27.5, last 30m +0.2%, volume pace 1.64x, rising since 2026-12-02T19:00:00+00:00
 
 ## TSX: top by relative volume at last close
 
@@ -106,13 +107,13 @@ Market: S&P/TSX Composite 34,991.76 on 2026-12-01 (day +0.1%, month -2.3%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- ELEF.TO (SILVER ELEPHANT MINING CORPORAT): +12.0% at 0.28, volume pace 0.45x
-- NOU.TO (NOUVEAU MONDE GRAPHITE INC): +11.6% at 1.205, volume pace 1.33x
-- BRE.TO (BRIDGEMARQ REAL ESTATE SERVICES): +7.9% at 2.31, volume pace 1.33x
-- FT.TO (FORTUNE MNRL J): +7.1% at 0.075, volume pace 0.11x
-- WELL.TO (WELL HEALTH TECHNOLOGIES CORP): +6.8% at 3.59, volume pace 1.1x
-- TRX.TO (TRX GOLD CORPORATION): +6.7% at 1.11, volume pace 0.67x
-- NEXT.TO (NEXTSOURCE MATERIALS INC): +6.5% at 0.165, volume pace 1.95x
-- TLRY.TO (TILRAY BRANDS INC): +6.2% at 3.06, volume pace 1.78x
-- CMG.TO (COMPUTER MODELLING GROUP LTD): +5.8% at 4.52, volume pace 4.15x
-- NCF.TO (NORTHCLIFF RESOURCES LTD): +5.8% at 0.275, volume pace 2.24x
+- BRE.TO (BRIDGEMARQ REAL ESTATE SERVICES): +12.2% at 2.4, volume pace 1.36x
+- ELEF.TO (SILVER ELEPHANT MINING CORPORAT): +12.0% at 0.28, volume pace 0.46x
+- NOU.TO (NOUVEAU MONDE GRAPHITE INC): +11.1% at 1.2, volume pace 1.2x
+- FT.TO (FORTUNE MNRL J): +7.1% at 0.075, volume pace 0.42x
+- WELL.TO (WELL HEALTH TECHNOLOGIES CORP): +6.8% at 3.59, volume pace 1.04x
+- NEXT.TO (NEXTSOURCE MATERIALS INC): +6.5% at 0.165, volume pace 1.99x
+- XNDU.TO (XANADU QUANTUM TECHNOLOGIES LIM): +6.0% at 3.86, volume pace 1.64x
+- TLRY.TO (TILRAY BRANDS INC): +5.9% at 3.05, volume pace 1.62x
+- CMG.TO (COMPUTER MODELLING GROUP LTD): +5.8% at 4.52, volume pace 4.18x
+- TRX.TO (TRX GOLD CORPORATION): +5.8% at 1.1, volume pace 0.73x
