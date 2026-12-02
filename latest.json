@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T09:01-07:00",
+ "generated": "2026-12-02T09:31-07:00",
  "last_close_day": "2026-12-01",
  "tracked": 733,
  "tracked_by_market": {
@@ -490,19 +490,8 @@
    "added": "2026-10-15"
   }
  ],
- "live_as_of": "2026-12-02T16:05:00+00:00",
+ "live_as_of": "2026-12-02T16:35:00+00:00",
  "rising": [
-  {
-   "ticker": "TTS.V",
-   "name": "TINTINA MINES LTD",
-   "as_of": "2026-12-02T16:00:00+00:00",
-   "last": 1.63,
-   "pct_day": 25.38,
-   "pct_30m": 16.85,
-   "volume_pace": 3.16,
-   "rising": true,
-   "rising_since": "2026-12-02T15:35:00+00:00"
-  },
   {
    "ticker": "CKG.V",
    "name": "CHESAPEAKE GOLD CORP.",
@@ -510,144 +499,100 @@
    "last": 2.84,
    "pct_day": 15.45,
    "pct_30m": 10.51,
-   "volume_pace": 2.7,
+   "volume_pace": 3.49,
    "rising": true,
    "rising_since": "2026-12-02T15:40:00+00:00"
   },
   {
    "ticker": "BYN.V",
    "name": "BANYAN GOLD CORP",
-   "as_of": "2026-12-02T16:00:00+00:00",
-   "last": 1.32,
-   "pct_day": 10.0,
-   "pct_30m": 2.33,
-   "volume_pace": 2.25,
+   "as_of": "2026-12-02T16:35:00+00:00",
+   "last": 1.33,
+   "pct_day": 10.83,
+   "pct_30m": 1.53,
+   "volume_pace": 1.96,
    "rising": true,
-   "rising_since": "2026-12-02T15:35:00+00:00"
+   "rising_since": "2026-12-02T16:30:00+00:00"
   },
   {
-   "ticker": "AUMB.V",
-   "name": "1911 GOLD CORPORATION",
-   "as_of": "2026-12-02T16:00:00+00:00",
-   "last": 0.35,
-   "pct_day": 7.69,
-   "pct_30m": 2.94,
-   "volume_pace": 3.34,
+   "ticker": "GRSL.V",
+   "name": "GR SILVER MINING LTD",
+   "as_of": "2026-12-02T16:30:00+00:00",
+   "last": 0.245,
+   "pct_day": 6.52,
+   "pct_30m": 1.03,
+   "volume_pace": 1.64,
    "rising": true,
-   "rising_since": "2026-12-02T15:45:00+00:00"
-  },
-  {
-   "ticker": "SLI.V",
-   "name": "STANDARD LITHIUM LTD",
-   "as_of": "2026-12-02T16:05:00+00:00",
-   "last": 1.66,
-   "pct_day": 7.1,
-   "pct_30m": 1.84,
-   "volume_pace": 6.33,
-   "rising": true,
-   "rising_since": "2026-12-02T15:35:00+00:00"
-  },
-  {
-   "ticker": "WATT.V",
-   "name": "Energen Canada Inc.",
-   "as_of": "2026-12-02T16:00:00+00:00",
-   "last": 0.69,
-   "pct_day": 6.15,
-   "pct_30m": 6.15,
-   "volume_pace": 2.64,
-   "rising": true,
-   "rising_since": "2026-12-02T15:35:00+00:00"
-  },
-  {
-   "ticker": "XNDU.TO",
-   "name": "XANADU QUANTUM TECHNOLOGIES LIM",
-   "as_of": "2026-12-02T16:05:00+00:00",
-   "last": 3.84,
-   "pct_day": 5.49,
-   "pct_30m": 1.32,
-   "volume_pace": 2.27,
-   "rising": true,
-   "rising_since": "2026-12-02T15:35:00+00:00"
-  },
-  {
-   "ticker": "TLRY.TO",
-   "name": "TILRAY BRANDS INC",
-   "as_of": "2026-12-02T16:00:00+00:00",
-   "last": 3.03,
-   "pct_day": 5.21,
-   "pct_30m": 2.36,
-   "volume_pace": 1.85,
-   "rising": true,
-   "rising_since": "2026-12-02T15:50:00+00:00"
-  },
-  {
-   "ticker": "CRDL.TO",
-   "name": "CARDIOL THERAPEUTICS INC",
-   "as_of": "2026-12-02T16:00:00+00:00",
-   "last": 1.38,
-   "pct_day": 4.55,
-   "pct_30m": 1.85,
-   "volume_pace": 5.27,
-   "rising": true,
-   "rising_since": "2026-12-02T16:00:00+00:00"
+   "rising_since": "2026-12-02T16:10:00+00:00"
   },
   {
    "ticker": "NOU.TO",
    "name": "NOUVEAU MONDE GRAPHITE INC",
-   "as_of": "2026-12-02T16:00:00+00:00",
-   "last": 1.125,
-   "pct_day": 4.17,
-   "pct_30m": 1.35,
-   "volume_pace": 2.41,
+   "as_of": "2026-12-02T16:30:00+00:00",
+   "last": 1.15,
+   "pct_day": 6.48,
+   "pct_30m": 2.22,
+   "volume_pace": 1.95,
    "rising": true,
    "rising_since": "2026-12-02T15:50:00+00:00"
   },
   {
-   "ticker": "VGZ.TO",
-   "name": "VISTA GOLD CORP",
-   "as_of": "2026-12-02T16:05:00+00:00",
-   "last": 3.53,
-   "pct_day": 4.13,
-   "pct_30m": 1.0,
-   "volume_pace": 3.88,
+   "ticker": "TLRY.TO",
+   "name": "TILRAY BRANDS INC",
+   "as_of": "2026-12-02T16:30:00+00:00",
+   "last": 3.055,
+   "pct_day": 6.08,
+   "pct_30m": 0.83,
+   "volume_pace": 2.03,
    "rising": true,
-   "rising_since": "2026-12-02T15:35:00+00:00"
+   "rising_since": "2026-12-02T15:50:00+00:00"
+  },
+  {
+   "ticker": "CADY.TO",
+   "name": "CADILLAC MINES CORPORATION",
+   "as_of": "2026-12-02T16:25:00+00:00",
+   "last": 4.03,
+   "pct_day": 4.95,
+   "pct_30m": 1.51,
+   "volume_pace": 7.1,
+   "rising": true,
+   "rising_since": "2026-12-02T16:25:00+00:00"
+  },
+  {
+   "ticker": "CMG.TO",
+   "name": "COMPUTER MODELLING GROUP LTD",
+   "as_of": "2026-12-02T16:30:00+00:00",
+   "last": 4.46,
+   "pct_day": 4.45,
+   "pct_30m": 4.08,
+   "volume_pace": 2.02,
+   "rising": true,
+   "rising_since": "2026-12-02T16:25:00+00:00"
+  },
+  {
+   "ticker": "MOG.V",
+   "name": "MOGOTES METALS INC",
+   "as_of": "2026-12-02T15:50:00+00:00",
+   "last": 0.37,
+   "pct_day": 4.23,
+   "pct_30m": 4.23,
+   "volume_pace": 1.61,
+   "rising": true,
+   "rising_since": "2026-12-02T15:50:00+00:00"
   },
   {
    "ticker": "NURS.V",
    "name": "HYDREIGHT TECHNOLOGIES INC",
-   "as_of": "2026-12-02T16:05:00+00:00",
-   "last": 3.8,
-   "pct_day": 3.83,
-   "pct_30m": 1.6,
-   "volume_pace": 6.03,
+   "as_of": "2026-12-02T16:30:00+00:00",
+   "last": 3.79,
+   "pct_day": 3.55,
+   "pct_30m": 0.8,
+   "volume_pace": 5.18,
    "rising": true,
-   "rising_since": "2026-12-02T15:55:00+00:00"
+   "rising_since": "2026-12-02T16:30:00+00:00"
   }
  ],
  "top_gainers_today": [
-  {
-   "ticker": "VZZ.V",
-   "name": "VAL DOR MINING CORPORATION",
-   "as_of": "2026-12-02T14:45:00+00:00",
-   "last": 0.14,
-   "pct_day": 27.27,
-   "pct_30m": 0.0,
-   "volume_pace": 0.0,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "TTS.V",
-   "name": "TINTINA MINES LTD",
-   "as_of": "2026-12-02T16:00:00+00:00",
-   "last": 1.63,
-   "pct_day": 25.38,
-   "pct_30m": 16.85,
-   "volume_pace": 3.16,
-   "rising": true,
-   "rising_since": "2026-12-02T15:35:00+00:00"
-  },
   {
    "ticker": "TMET.V",
    "name": "TORR METALS INC",
@@ -660,35 +605,35 @@
    "rising_since": null
   },
   {
-   "ticker": "LXM.V",
-   "name": "LUX METALS CORP",
-   "as_of": "2026-12-02T14:55:00+00:00",
-   "last": 0.15,
-   "pct_day": 20.0,
-   "pct_30m": 11.11,
-   "volume_pace": 4.57,
+   "ticker": "TTS.V",
+   "name": "TINTINA MINES LTD",
+   "as_of": "2026-12-02T16:35:00+00:00",
+   "last": 1.6,
+   "pct_day": 23.08,
+   "pct_30m": -3.03,
+   "volume_pace": 3.12,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "BTT.V",
+   "name": "BITTERROOT RESOURCES LTD",
+   "as_of": "2026-12-02T16:20:00+00:00",
+   "last": 0.095,
+   "pct_day": 18.75,
+   "pct_30m": 5.56,
+   "volume_pace": 0.22,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "ASE.V",
    "name": "ASANTE GOLD CORPORATION",
-   "as_of": "2026-12-02T16:00:00+00:00",
+   "as_of": "2026-12-02T16:30:00+00:00",
    "last": 0.225,
    "pct_day": 18.42,
-   "pct_30m": 2.27,
-   "volume_pace": 0.9,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "UVC.V",
-   "name": "ILLUMISOFT LIGHTING CORP",
-   "as_of": "2026-12-02T15:30:00+00:00",
-   "last": 0.92,
-   "pct_day": 16.46,
-   "pct_30m": 2.22,
-   "volume_pace": 1.8,
+   "pct_30m": 0.0,
+   "volume_pace": 0.97,
    "rising": false,
    "rising_since": null
   },
@@ -699,7 +644,7 @@
    "last": 2.84,
    "pct_day": 15.45,
    "pct_30m": 10.51,
-   "volume_pace": 2.7,
+   "volume_pace": 3.49,
    "rising": true,
    "rising_since": "2026-12-02T15:40:00+00:00"
   },
@@ -710,7 +655,7 @@
    "last": 0.19,
    "pct_day": 15.15,
    "pct_30m": 15.15,
-   "volume_pace": 0.0,
+   "volume_pace": 1.91,
    "rising": false,
    "rising_since": null
   },
@@ -726,57 +671,101 @@
    "rising_since": null
   },
   {
-   "ticker": "CEQ.V",
-   "name": "CRITERIUM ENERGY LTD",
-   "as_of": "2026-12-02T15:45:00+00:00",
-   "last": 0.16,
-   "pct_day": 14.29,
-   "pct_30m": -3.03,
-   "volume_pace": 3.59,
+   "ticker": "LXM.V",
+   "name": "LUX METALS CORP",
+   "as_of": "2026-12-02T16:20:00+00:00",
+   "last": 0.14,
+   "pct_day": 12.0,
+   "pct_30m": -6.67,
+   "volume_pace": 1.82,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "NSU.V",
+   "name": "NORTH SHORE URANIUM LTD",
+   "as_of": "2026-12-02T14:35:00+00:00",
+   "last": 0.14,
+   "pct_day": 12.0,
+   "pct_30m": 0.0,
+   "volume_pace": 0.0,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "BYN.V",
+   "name": "BANYAN GOLD CORP",
+   "as_of": "2026-12-02T16:35:00+00:00",
+   "last": 1.33,
+   "pct_day": 10.83,
+   "pct_30m": 1.53,
+   "volume_pace": 1.96,
+   "rising": true,
+   "rising_since": "2026-12-02T16:30:00+00:00"
+  },
+  {
+   "ticker": "ELEF.TO",
+   "name": "SILVER ELEPHANT MINING CORPORAT",
+   "as_of": "2026-12-02T16:20:00+00:00",
+   "last": 0.27,
+   "pct_day": 8.0,
+   "pct_30m": 3.85,
+   "volume_pace": 0.47,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "FT.TO",
    "name": "FORTUNE MNRL J",
-   "as_of": "2026-12-02T15:30:00+00:00",
+   "as_of": "2026-12-02T16:05:00+00:00",
    "last": 0.075,
    "pct_day": 7.14,
    "pct_30m": 0.0,
-   "volume_pace": 0.32,
+   "volume_pace": 0.21,
    "rising": false,
    "rising_since": null
+  },
+  {
+   "ticker": "NOU.TO",
+   "name": "NOUVEAU MONDE GRAPHITE INC",
+   "as_of": "2026-12-02T16:30:00+00:00",
+   "last": 1.15,
+   "pct_day": 6.48,
+   "pct_30m": 2.22,
+   "volume_pace": 1.95,
+   "rising": true,
+   "rising_since": "2026-12-02T15:50:00+00:00"
   },
   {
    "ticker": "NEXT.TO",
    "name": "NEXTSOURCE MATERIALS INC",
-   "as_of": "2026-12-02T15:55:00+00:00",
+   "as_of": "2026-12-02T16:30:00+00:00",
    "last": 0.165,
    "pct_day": 6.45,
    "pct_30m": 0.0,
-   "volume_pace": 3.01,
+   "volume_pace": 3.11,
    "rising": false,
    "rising_since": null
   },
   {
-   "ticker": "AIDX.TO",
-   "name": "HEALWELL AI INC",
-   "as_of": "2026-12-02T16:00:00+00:00",
-   "last": 0.51,
-   "pct_day": 6.25,
-   "pct_30m": 0.0,
-   "volume_pace": 1.82,
-   "rising": false,
-   "rising_since": null
+   "ticker": "TLRY.TO",
+   "name": "TILRAY BRANDS INC",
+   "as_of": "2026-12-02T16:30:00+00:00",
+   "last": 3.055,
+   "pct_day": 6.08,
+   "pct_30m": 0.83,
+   "volume_pace": 2.03,
+   "rising": true,
+   "rising_since": "2026-12-02T15:50:00+00:00"
   },
   {
    "ticker": "WELL.TO",
    "name": "WELL HEALTH TECHNOLOGIES CORP",
-   "as_of": "2026-12-02T16:05:00+00:00",
-   "last": 3.565,
-   "pct_day": 6.1,
-   "pct_30m": 0.71,
-   "volume_pace": 1.41,
+   "as_of": "2026-12-02T16:30:00+00:00",
+   "last": 3.56,
+   "pct_day": 5.95,
+   "pct_30m": -0.14,
+   "volume_pace": 1.35,
    "rising": false,
    "rising_since": null
   },
@@ -792,17 +781,6 @@
    "rising_since": null
   },
   {
-   "ticker": "XNDU.TO",
-   "name": "XANADU QUANTUM TECHNOLOGIES LIM",
-   "as_of": "2026-12-02T16:05:00+00:00",
-   "last": 3.84,
-   "pct_day": 5.49,
-   "pct_30m": 1.32,
-   "volume_pace": 2.27,
-   "rising": true,
-   "rising_since": "2026-12-02T15:35:00+00:00"
-  },
-  {
    "ticker": "ALYA.TO",
    "name": "ALITHYA GROUP INC",
    "as_of": "2026-12-02T15:40:00+00:00",
@@ -814,37 +792,26 @@
    "rising_since": null
   },
   {
-   "ticker": "TLRY.TO",
-   "name": "TILRAY BRANDS INC",
-   "as_of": "2026-12-02T16:00:00+00:00",
-   "last": 3.03,
-   "pct_day": 5.21,
-   "pct_30m": 2.36,
-   "volume_pace": 1.85,
+   "ticker": "CADY.TO",
+   "name": "CADILLAC MINES CORPORATION",
+   "as_of": "2026-12-02T16:25:00+00:00",
+   "last": 4.03,
+   "pct_day": 4.95,
+   "pct_30m": 1.51,
+   "volume_pace": 7.1,
    "rising": true,
-   "rising_since": "2026-12-02T15:50:00+00:00"
-  },
-  {
-   "ticker": "SBI.TO",
-   "name": "SERABI GOLD PLC",
-   "as_of": "2026-12-02T16:00:00+00:00",
-   "last": 3.04,
-   "pct_day": 4.83,
-   "pct_30m": 1.0,
-   "volume_pace": 0.76,
-   "rising": false,
-   "rising_since": null
+   "rising_since": "2026-12-02T16:25:00+00:00"
   },
   {
    "ticker": "CRDL.TO",
    "name": "CARDIOL THERAPEUTICS INC",
-   "as_of": "2026-12-02T16:00:00+00:00",
+   "as_of": "2026-12-02T16:30:00+00:00",
    "last": 1.38,
    "pct_day": 4.55,
-   "pct_30m": 1.85,
-   "volume_pace": 5.27,
-   "rising": true,
-   "rising_since": "2026-12-02T16:00:00+00:00"
+   "pct_30m": 0.0,
+   "volume_pace": 4.49,
+   "rising": false,
+   "rising_since": null
   }
  ],
  "benchmarks": {
@@ -1444,9 +1411,9 @@
    "ma200": 932.65,
    "above_ma200": false,
    "live": {
-    "as_of": "2026-12-02T16:05:00+00:00",
-    "last": 752.62,
-    "pct_day": 0.38
+    "as_of": "2026-12-02T16:35:00+00:00",
+    "last": 751.77,
+    "pct_day": 0.27
    }
   },
   "^GSPTSE": {
@@ -2045,9 +2012,9 @@
    "ma200": 34844.35,
    "above_ma200": true,
    "live": {
-    "as_of": "2026-12-02T16:05:00+00:00",
-    "last": 35366.85,
-    "pct_day": 1.07
+    "as_of": "2026-12-02T16:35:00+00:00",
+    "last": 35360.51,
+    "pct_day": 1.05
    }
   }
  },
