@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-02T10:01-07:00
+# Stock feed — 2026-12-02T10:31-07:00
 
-Tracking 733 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-01. Intraday data as of: 2026-12-02T17:05:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 733 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-01. Intraday data as of: 2026-12-02T17:35:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 749.77 on 2026-12-01 (day +1.7%, month -6.4%, year -20.0%, downtrend); live +0.4% at 17:05
-Market: S&P/TSX Composite 34,991.76 on 2026-12-01 (day +0.1%, month -2.3%, year +11.5%, uptrend); live +0.9% at 17:05
+Market: S&P/TSX Venture Composite 749.77 on 2026-12-01 (day +1.7%, month -6.4%, year -20.0%, downtrend); live +0.7% at 17:35
+Market: S&P/TSX Composite 34,991.76 on 2026-12-01 (day +0.1%, month -2.3%, year +11.5%, uptrend); live +0.9% at 17:35
 
 # TSX Venture
 
@@ -32,11 +32,8 @@ Market: S&P/TSX Composite 34,991.76 on 2026-12-01 (day +0.1%, month -2.3%, year 
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- TTS.V (TINTINA MINES LTD): +24.6% today at 1.62, last 30m +0.6%, volume pace 3.63x, rising since 2026-12-02T16:45:00+00:00
-- BYN.V (BANYAN GOLD CORP): +11.7% today at 1.34, last 30m +0.8%, volume pace 1.87x, rising since 2026-12-02T16:30:00+00:00
-- SLI.V (STANDARD LITHIUM LTD): +7.1% today at 1.66, last 30m +1.8%, volume pace 6.71x, rising since 2026-12-02T16:45:00+00:00
-- RDU.V (RADIUS GOLD INC.): +6.9% today at 0.31, last 30m +1.6%, volume pace 3.02x, rising since 2026-12-02T16:50:00+00:00
-- AUMB.V (1911 GOLD CORPORATION): +4.6% today at 0.34, last 30m +0.7%, volume pace 2.63x, rising since 2026-12-02T16:50:00+00:00
+- WATT.V (Energen Canada Inc.): +12.3% today at 0.73, last 30m +15.9%, volume pace 2.29x, rising since 2026-12-02T17:05:00+00:00
+- NSE.V (NEW STRATUS ENERGY INC): +5.3% today at 0.6, last 30m +1.7%, volume pace 2.28x, rising since 2026-12-02T17:05:00+00:00
 
 ## TSX Venture: top by relative volume at last close
 
@@ -54,15 +51,15 @@ Market: S&P/TSX Composite 34,991.76 on 2026-12-01 (day +0.1%, month -2.3%, year 
 ## TSX Venture: top gainers in latest intraday pass
 
 - TMET.V (TORR METALS INC): +25.0% at 0.1, volume pace 0.0x
-- TTS.V (TINTINA MINES LTD): +24.6% at 1.62, volume pace 3.63x
+- TTS.V (TINTINA MINES LTD): +20.8% at 1.57, volume pace 3.06x
 - BTT.V (BITTERROOT RESOURCES LTD): +18.8% at 0.095, volume pace 0.73x
-- ASE.V (ASANTE GOLD CORPORATION): +18.4% at 0.225, volume pace 0.85x
+- ASE.V (ASANTE GOLD CORPORATION): +18.4% at 0.225, volume pace 0.75x
+- ARU.V (AURANIA RESOURCES LTD): +15.6% at 0.26, volume pace 0.86x
 - NAIA.V (NAIA RELIEF INC): +15.2% at 0.19, volume pace 1.91x
 - DMCU.V (DOMESTIC METALS CORP): +14.3% at 0.08, volume pace 0.53x
+- WATT.V (Energen Canada Inc.): +12.3% at 0.73, volume pace 2.29x
 - LXM.V (LUX METALS CORP): +12.0% at 0.14, volume pace 1.85x
-- NSU.V (NORTH SHORE URANIUM LTD): +12.0% at 0.14, volume pace 0.0x
-- BYN.V (BANYAN GOLD CORP): +11.7% at 1.34, volume pace 1.87x
-- ARU.V (AURANIA RESOURCES LTD): +11.1% at 0.25, volume pace 0.76x
+- NSU.V (NORTH SHORE URANIUM LTD): +12.0% at 0.14, volume pace 0.81x
 
 # TSX
 
@@ -87,12 +84,9 @@ Market: S&P/TSX Composite 34,991.76 on 2026-12-01 (day +0.1%, month -2.3%, year 
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- TLRY.TO (TILRAY BRANDS INC): +7.6% today at 3.1, last 30m +0.7%, volume pace 1.79x, rising since 2026-12-02T15:50:00+00:00
-- NOU.TO (NOUVEAU MONDE GRAPHITE INC): +6.5% today at 1.15, last 30m +2.2%, volume pace 1.96x, rising since 2026-12-02T15:50:00+00:00
-- CMG.TO (COMPUTER MODELLING GROUP LTD): +5.8% today at 4.52, last 30m +1.6%, volume pace 2.62x, rising since 2026-12-02T16:25:00+00:00
-- XNDU.TO (XANADU QUANTUM TECHNOLOGIES LIM): +5.8% today at 3.85, last 30m +0.5%, volume pace 2.11x, rising since 2026-12-02T16:45:00+00:00
-- LAR.TO (LITHIUM ARGENTINA AG): +4.4% today at 5.315, last 30m +0.5%, volume pace 1.98x, rising since 2026-12-02T16:55:00+00:00
-- MDP.TO (MEDEXUS PHARMACEUTICALS INC): +4.1% today at 7.31, last 30m +2.1%, volume pace 3.52x, rising since 2026-12-02T16:40:00+00:00
+- CMG.TO (COMPUTER MODELLING GROUP LTD): +6.6% today at 4.55, last 30m +0.4%, volume pace 2.55x, rising since 2026-12-02T17:30:00+00:00
+- LGD.TO (LIBERTY GOLD CORP): +4.7% today at 1.905, last 30m +0.3%, volume pace 1.58x, rising since 2026-12-02T17:15:00+00:00
+- VGZ.TO (VISTA GOLD CORP): +3.5% today at 3.51, last 30m +0.3%, volume pace 3.2x, rising since 2026-12-02T17:30:00+00:00
 
 ## TSX: top by relative volume at last close
 
@@ -109,13 +103,13 @@ Market: S&P/TSX Composite 34,991.76 on 2026-12-01 (day +0.1%, month -2.3%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- ELEF.TO (SILVER ELEPHANT MINING CORPORAT): +10.0% at 0.275, volume pace 0.44x
-- TLRY.TO (TILRAY BRANDS INC): +7.6% at 3.1, volume pace 1.79x
-- WELL.TO (WELL HEALTH TECHNOLOGIES CORP): +7.4% at 3.61, volume pace 1.29x
-- BRE.TO (BRIDGEMARQ REAL ESTATE SERVICES): +6.5% at 2.28, volume pace 0.98x
-- NOU.TO (NOUVEAU MONDE GRAPHITE INC): +6.5% at 1.15, volume pace 1.96x
-- NEXT.TO (NEXTSOURCE MATERIALS INC): +6.5% at 0.165, volume pace 2.8x
-- CMG.TO (COMPUTER MODELLING GROUP LTD): +5.8% at 4.52, volume pace 2.62x
-- XNDU.TO (XANADU QUANTUM TECHNOLOGIES LIM): +5.8% at 3.85, volume pace 2.11x
-- NCF.TO (NORTHCLIFF RESOURCES LTD): +5.8% at 0.275, volume pace 2.03x
-- ELR.TO (EASTERN PLATINUM LIMITED): +5.6% at 0.19, volume pace 0.41x
+- ELEF.TO (SILVER ELEPHANT MINING CORPORAT): +12.0% at 0.28, volume pace 0.45x
+- NOU.TO (NOUVEAU MONDE GRAPHITE INC): +9.7% at 1.185, volume pace 1.42x
+- BRE.TO (BRIDGEMARQ REAL ESTATE SERVICES): +9.3% at 2.34, volume pace 1.08x
+- WELL.TO (WELL HEALTH TECHNOLOGIES CORP): +7.7% at 3.62, volume pace 1.13x
+- TLRY.TO (TILRAY BRANDS INC): +7.3% at 3.09, volume pace 2.1x
+- CMG.TO (COMPUTER MODELLING GROUP LTD): +6.6% at 4.55, volume pace 2.55x
+- NEXT.TO (NEXTSOURCE MATERIALS INC): +6.5% at 0.165, volume pace 2.93x
+- NCF.TO (NORTHCLIFF RESOURCES LTD): +5.8% at 0.275, volume pace 2.24x
+- ELR.TO (EASTERN PLATINUM LIMITED): +5.6% at 0.19, volume pace 0.42x
+- ALYA.TO (ALITHYA GROUP INC): +5.3% at 1.0, volume pace 4.07x
