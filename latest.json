@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T11:01-07:00",
+ "generated": "2026-12-03T11:31-07:00",
  "last_close_day": "2026-12-02",
  "tracked": 735,
  "tracked_by_market": {
@@ -475,138 +475,94 @@
    "added": "2026-10-14"
   }
  ],
- "live_as_of": "2026-12-03T18:05:00+00:00",
+ "live_as_of": "2026-12-03T18:35:00+00:00",
  "rising": [
   {
    "ticker": "QNC.V",
    "name": "QUANTUM EMOTION CORP",
-   "as_of": "2026-12-03T18:00:00+00:00",
-   "last": 2.55,
-   "pct_day": 26.87,
-   "pct_30m": 2.0,
-   "volume_pace": 9.09,
+   "as_of": "2026-12-03T18:35:00+00:00",
+   "last": 2.64,
+   "pct_day": 31.34,
+   "pct_30m": 2.72,
+   "volume_pace": 8.11,
    "rising": true,
    "rising_since": "2026-12-03T17:35:00+00:00"
   },
   {
    "ticker": "SSV.V",
    "name": "SOUTHERN SILVER EXPLORATION COR",
-   "as_of": "2026-12-03T17:50:00+00:00",
+   "as_of": "2026-12-03T18:35:00+00:00",
    "last": 0.4,
    "pct_day": 14.29,
-   "pct_30m": 2.56,
-   "volume_pace": 7.03,
+   "pct_30m": 1.27,
+   "volume_pace": 6.91,
    "rising": true,
    "rising_since": "2026-12-03T17:50:00+00:00"
-  },
-  {
-   "ticker": "WGO.V",
-   "name": "WHITE GOLD CORP",
-   "as_of": "2026-12-03T18:00:00+00:00",
-   "last": 1.36,
-   "pct_day": 12.4,
-   "pct_30m": 0.74,
-   "volume_pace": 3.19,
-   "rising": true,
-   "rising_since": "2026-12-03T17:55:00+00:00"
-  },
-  {
-   "ticker": "XNDU.TO",
-   "name": "XANADU QUANTUM TECHNOLOGIES LIM",
-   "as_of": "2026-12-03T18:05:00+00:00",
-   "last": 4.35,
-   "pct_day": 10.97,
-   "pct_30m": 1.16,
-   "volume_pace": 5.17,
-   "rising": true,
-   "rising_since": "2026-12-03T17:55:00+00:00"
   },
   {
    "ticker": "LGC.V",
    "name": "LAVRAS GOLD CORP",
-   "as_of": "2026-12-03T17:00:00+00:00",
-   "last": 1.85,
-   "pct_day": 8.82,
-   "pct_30m": 5.11,
-   "volume_pace": 5.51,
+   "as_of": "2026-12-03T18:20:00+00:00",
+   "last": 1.89,
+   "pct_day": 11.18,
+   "pct_30m": 2.16,
+   "volume_pace": 3.66,
    "rising": true,
    "rising_since": "2026-12-03T16:35:00+00:00"
   },
   {
-   "ticker": "WPG.V",
-   "name": "WEST POINT GOLD CORP",
-   "as_of": "2026-12-03T17:50:00+00:00",
-   "last": 0.76,
-   "pct_day": 8.57,
-   "pct_30m": 1.33,
-   "volume_pace": 2.16,
+   "ticker": "LVG.V",
+   "name": "LAKE VICTORIA GOLD LTD",
+   "as_of": "2026-12-03T18:30:00+00:00",
+   "last": 0.36,
+   "pct_day": 10.77,
+   "pct_30m": 2.86,
+   "volume_pace": 2.52,
    "rising": true,
-   "rising_since": "2026-12-03T17:50:00+00:00"
-  },
-  {
-   "ticker": "REAL.TO",
-   "name": "Real Matters",
-   "as_of": "2026-12-03T18:00:00+00:00",
-   "last": 3.11,
-   "pct_day": 7.99,
-   "pct_30m": 0.48,
-   "volume_pace": 2.35,
-   "rising": true,
-   "rising_since": "2026-12-03T17:50:00+00:00"
+   "rising_since": "2026-12-03T18:30:00+00:00"
   },
   {
    "ticker": "SM.V",
    "name": "SIERRA MADRE GOLD AND SILVER LT",
-   "as_of": "2026-12-03T18:05:00+00:00",
+   "as_of": "2026-12-03T18:25:00+00:00",
    "last": 1.27,
    "pct_day": 6.72,
    "pct_30m": 0.79,
-   "volume_pace": 3.42,
+   "volume_pace": 3.16,
    "rising": true,
-   "rising_since": "2026-12-03T18:05:00+00:00"
+   "rising_since": "2026-12-03T18:20:00+00:00"
   },
   {
-   "ticker": "NAU.TO",
-   "name": "Nevgold Corp.",
-   "as_of": "2026-12-03T18:00:00+00:00",
-   "last": 0.66,
-   "pct_day": 6.45,
-   "pct_30m": 1.54,
-   "volume_pace": 1.61,
+   "ticker": "MACK.V",
+   "name": "MACKAY GOLD AND SILVER CORP",
+   "as_of": "2026-12-03T18:30:00+00:00",
+   "last": 2.78,
+   "pct_day": 5.7,
+   "pct_30m": 1.09,
+   "volume_pace": 3.03,
    "rising": true,
-   "rising_since": "2026-12-03T18:00:00+00:00"
+   "rising_since": "2026-12-03T18:30:00+00:00"
   },
   {
    "ticker": "SALT.V",
    "name": "ATLAS SALT INC",
-   "as_of": "2026-12-03T18:00:00+00:00",
-   "last": 1.36,
-   "pct_day": 3.82,
-   "pct_30m": 1.49,
-   "volume_pace": 1.66,
+   "as_of": "2026-12-03T18:30:00+00:00",
+   "last": 1.37,
+   "pct_day": 4.58,
+   "pct_30m": 0.74,
+   "volume_pace": 1.51,
    "rising": true,
-   "rising_since": "2026-12-03T17:55:00+00:00"
-  },
-  {
-   "ticker": "VGZ.TO",
-   "name": "VISTA GOLD CORP",
-   "as_of": "2026-12-03T18:00:00+00:00",
-   "last": 3.64,
-   "pct_day": 3.12,
-   "pct_30m": 0.55,
-   "volume_pace": 3.06,
-   "rising": true,
-   "rising_since": "2026-12-03T18:00:00+00:00"
+   "rising_since": "2026-12-03T18:30:00+00:00"
   }
  ],
  "top_gainers_today": [
   {
    "ticker": "LIB.V",
    "name": "LIBERTYSTREAM INFRASTRUCTURE PA",
-   "as_of": "2026-12-03T17:20:00+00:00",
-   "last": 9.8,
-   "pct_day": 2381.01,
-   "pct_30m": -2.0,
+   "as_of": "2026-12-03T18:20:00+00:00",
+   "last": 9.7,
+   "pct_day": 2355.7,
+   "pct_30m": -1.02,
    "volume_pace": 0.0,
    "rising": false,
    "rising_since": null
@@ -614,11 +570,22 @@
   {
    "ticker": "SOI.V",
    "name": "Sirios Resources Inc.",
-   "as_of": "2026-12-03T17:55:00+00:00",
-   "last": 2.23,
-   "pct_day": 1684.0,
-   "pct_30m": -0.89,
-   "volume_pace": 0.07,
+   "as_of": "2026-12-03T18:05:00+00:00",
+   "last": 2.25,
+   "pct_day": 1700.0,
+   "pct_30m": 0.0,
+   "volume_pace": 0.08,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "DAN.V",
+   "name": "ARIANNE PHOSPHATE INC",
+   "as_of": "2026-12-03T18:25:00+00:00",
+   "last": 0.265,
+   "pct_day": 43.24,
+   "pct_30m": 20.45,
+   "volume_pace": 2.42,
    "rising": false,
    "rising_since": null
   },
@@ -636,22 +603,22 @@
   {
    "ticker": "QNC.V",
    "name": "QUANTUM EMOTION CORP",
-   "as_of": "2026-12-03T18:00:00+00:00",
-   "last": 2.55,
-   "pct_day": 26.87,
-   "pct_30m": 2.0,
-   "volume_pace": 9.09,
+   "as_of": "2026-12-03T18:35:00+00:00",
+   "last": 2.64,
+   "pct_day": 31.34,
+   "pct_30m": 2.72,
+   "volume_pace": 8.11,
    "rising": true,
    "rising_since": "2026-12-03T17:35:00+00:00"
   },
   {
    "ticker": "ONE.V",
    "name": "01 Quantum",
-   "as_of": "2026-12-03T17:55:00+00:00",
+   "as_of": "2026-12-03T18:25:00+00:00",
    "last": 0.55,
    "pct_day": 22.22,
-   "pct_30m": 1.85,
-   "volume_pace": 22.71,
+   "pct_30m": 0.0,
+   "volume_pace": 19.92,
    "rising": false,
    "rising_since": null
   },
@@ -662,29 +629,18 @@
    "last": 0.115,
    "pct_day": 21.05,
    "pct_30m": 0.0,
-   "volume_pace": 0.73,
+   "volume_pace": 1.02,
    "rising": false,
    "rising_since": null
   },
   {
-   "ticker": "NCAU.V",
-   "name": "NEWCORE GOLD LTD",
-   "as_of": "2026-12-03T18:00:00+00:00",
-   "last": 0.24,
-   "pct_day": 20.0,
-   "pct_30m": 0.0,
-   "volume_pace": 0.65,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "DAN.V",
-   "name": "ARIANNE PHOSPHATE INC",
-   "as_of": "2026-12-03T17:30:00+00:00",
-   "last": 0.22,
-   "pct_day": 18.92,
-   "pct_30m": 4.76,
-   "volume_pace": 2.5,
+   "ticker": "NAM.V",
+   "name": "NEW AGE METALS INC",
+   "as_of": "2026-12-03T18:25:00+00:00",
+   "last": 0.115,
+   "pct_day": 21.05,
+   "pct_30m": 4.55,
+   "volume_pace": 5.15,
    "rising": false,
    "rising_since": null
   },
@@ -706,29 +662,18 @@
    "last": 0.225,
    "pct_day": 18.42,
    "pct_30m": -4.26,
-   "volume_pace": 0.95,
+   "volume_pace": 0.96,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "NEXT.TO",
    "name": "NEXTSOURCE MATERIALS INC",
-   "as_of": "2026-12-03T16:25:00+00:00",
-   "last": 0.21,
-   "pct_day": 16.67,
-   "pct_30m": 0.0,
-   "volume_pace": 2.27,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "NDM.TO",
-   "name": "NORTHERN DYNASTY MINERALS LTD.",
-   "as_of": "2026-12-03T18:00:00+00:00",
-   "last": 0.52,
-   "pct_day": 15.56,
-   "pct_30m": 0.97,
-   "volume_pace": 0.72,
+   "as_of": "2026-12-03T18:15:00+00:00",
+   "last": 0.205,
+   "pct_day": 13.89,
+   "pct_30m": -2.38,
+   "volume_pace": 1.4,
    "rising": false,
    "rising_since": null
   },
@@ -744,26 +689,15 @@
    "rising_since": null
   },
   {
-   "ticker": "TALA.TO",
-   "name": "TALAMORE MINING CORP",
-   "as_of": "2026-12-03T18:00:00+00:00",
-   "last": 5.865,
-   "pct_day": 11.71,
-   "pct_30m": 3.62,
-   "volume_pace": 1.28,
+   "ticker": "NDM.TO",
+   "name": "NORTHERN DYNASTY MINERALS LTD.",
+   "as_of": "2026-12-03T18:30:00+00:00",
+   "last": 0.505,
+   "pct_day": 12.22,
+   "pct_30m": -2.88,
+   "volume_pace": 0.71,
    "rising": false,
    "rising_since": null
-  },
-  {
-   "ticker": "XNDU.TO",
-   "name": "XANADU QUANTUM TECHNOLOGIES LIM",
-   "as_of": "2026-12-03T18:05:00+00:00",
-   "last": 4.35,
-   "pct_day": 10.97,
-   "pct_30m": 1.16,
-   "volume_pace": 5.17,
-   "rising": true,
-   "rising_since": "2026-12-03T17:55:00+00:00"
   },
   {
    "ticker": "CFF.TO",
@@ -777,48 +711,70 @@
    "rising_since": null
   },
   {
+   "ticker": "XNDU.TO",
+   "name": "XANADU QUANTUM TECHNOLOGIES LIM",
+   "as_of": "2026-12-03T18:35:00+00:00",
+   "last": 4.29,
+   "pct_day": 9.44,
+   "pct_30m": -1.15,
+   "volume_pace": 4.77,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "TALA.TO",
+   "name": "TALAMORE MINING CORP",
+   "as_of": "2026-12-03T18:30:00+00:00",
+   "last": 5.73,
+   "pct_day": 9.14,
+   "pct_30m": -2.3,
+   "volume_pace": 1.14,
+   "rising": false,
+   "rising_since": null
+  },
+  {
    "ticker": "TLG.TO",
    "name": "TROILUS MINING CORP",
-   "as_of": "2026-12-03T18:05:00+00:00",
-   "last": 1.435,
-   "pct_day": 8.71,
-   "pct_30m": 0.7,
-   "volume_pace": 0.94,
+   "as_of": "2026-12-03T18:35:00+00:00",
+   "last": 1.43,
+   "pct_day": 8.33,
+   "pct_30m": -0.35,
+   "volume_pace": 0.98,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "HMMC.TO",
    "name": "HEMLO MINING CORP",
-   "as_of": "2026-12-03T18:00:00+00:00",
-   "last": 4.72,
-   "pct_day": 8.51,
-   "pct_30m": 0.64,
-   "volume_pace": 0.74,
+   "as_of": "2026-12-03T18:30:00+00:00",
+   "last": 4.68,
+   "pct_day": 7.59,
+   "pct_30m": -0.85,
+   "volume_pace": 0.7,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "REAL.TO",
    "name": "Real Matters",
-   "as_of": "2026-12-03T18:00:00+00:00",
-   "last": 3.11,
-   "pct_day": 7.99,
-   "pct_30m": 0.48,
-   "volume_pace": 2.35,
-   "rising": true,
-   "rising_since": "2026-12-03T17:50:00+00:00"
+   "as_of": "2026-12-03T18:30:00+00:00",
+   "last": 3.08,
+   "pct_day": 6.94,
+   "pct_30m": -0.96,
+   "volume_pace": 2.37,
+   "rising": false,
+   "rising_since": null
   },
   {
    "ticker": "NAU.TO",
    "name": "Nevgold Corp.",
-   "as_of": "2026-12-03T18:00:00+00:00",
+   "as_of": "2026-12-03T18:30:00+00:00",
    "last": 0.66,
    "pct_day": 6.45,
-   "pct_30m": 1.54,
-   "volume_pace": 1.61,
-   "rising": true,
-   "rising_since": "2026-12-03T18:00:00+00:00"
+   "pct_30m": 0.0,
+   "volume_pace": 1.53,
+   "rising": false,
+   "rising_since": null
   }
  ],
  "benchmarks": {
@@ -1418,9 +1374,9 @@
    "ma200": 931.63,
    "above_ma200": false,
    "live": {
-    "as_of": "2026-12-03T18:05:00+00:00",
-    "last": 775.84,
-    "pct_day": 1.86
+    "as_of": "2026-12-03T18:35:00+00:00",
+    "last": 773.9,
+    "pct_day": 1.61
    }
   },
   "^GSPTSE": {
@@ -2019,9 +1975,9 @@
    "ma200": 34856.91,
    "above_ma200": true,
    "live": {
-    "as_of": "2026-12-03T18:05:00+00:00",
-    "last": 35432.97,
-    "pct_day": 0.07
+    "as_of": "2026-12-03T18:35:00+00:00",
+    "last": 35444.46,
+    "pct_day": 0.1
    }
   }
  },
