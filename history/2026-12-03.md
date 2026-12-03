@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-03T13:31-07:00
+# Stock feed — 2026-12-03T14:01-07:00
 
-Tracking 735 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-02. Intraday data as of: 2026-12-03T20:35:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 735 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-02. Intraday data as of: 2026-12-03T21:00:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 761.65 on 2026-12-02 (day +1.6%, month -4.2%, year -19.0%, downtrend); live +1.6% at 20:35
-Market: S&P/TSX Composite 35,408.14 on 2026-12-02 (day +1.2%, month -0.3%, year +13.8%, uptrend); live +0.1% at 20:35
+Market: S&P/TSX Venture Composite 761.65 on 2026-12-02 (day +1.6%, month -4.2%, year -19.0%, downtrend); live +1.7% at 21:00
+Market: S&P/TSX Composite 35,408.14 on 2026-12-02 (day +1.2%, month -0.3%, year +13.8%, uptrend); live +0.2% at 21:00
 
 # TSX Venture
 
@@ -31,11 +31,14 @@ Market: S&P/TSX Composite 35,408.14 on 2026-12-02 (day +1.2%, month -0.3%, year 
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- SSV.V (SOUTHERN SILVER EXPLORATION COR): +13.6% today at 0.3975, last 30m +0.6%, volume pace 5.39x, rising since 2026-12-03T20:35:00+00:00
-- BIG.V (HERCULES METALS CORP): +10.4% today at 1.215, last 30m +0.4%, volume pace 2.08x, rising since 2026-12-03T20:20:00+00:00
-- MACK.V (MACKAY GOLD AND SILVER CORP): +7.2% today at 2.82, last 30m +0.7%, volume pace 2.55x, rising since 2026-12-03T20:25:00+00:00
-- TAU.V (THESIS GOLD AND SILVER INC): +5.9% today at 2.065, last 30m +0.2%, volume pace 4.74x, rising since 2026-12-03T20:30:00+00:00
+- LVG.V (LAKE VICTORIA GOLD LTD): +12.3% today at 0.365, last 30m +2.8%, volume pace 3.65x, rising since 2026-12-03T20:55:00+00:00
+- NOW.V (NOWVERTICAL GROUP INC): +10.5% today at 0.21, last 30m +5.0%, volume pace 4.03x, rising since 2026-12-03T20:50:00+00:00
+- WGO.V (WHITE GOLD CORP): +10.3% today at 1.335, last 30m +0.4%, volume pace 2.12x, rising since 2026-12-03T21:00:00+00:00
+- BRW.V (BRUNSWICK EXPLORATION INC): +8.6% today at 0.19, last 30m +2.7%, volume pace 1.81x, rising since 2026-12-03T20:45:00+00:00
+- TAU.V (THESIS GOLD AND SILVER INC): +6.7% today at 2.08, last 30m +0.7%, volume pace 5.48x, rising since 2026-12-03T21:00:00+00:00
 - TDG.V (TDG GOLD CORP): +5.6% today at 0.75, last 30m +1.4%, volume pace 1.58x, rising since 2026-12-03T18:50:00+00:00
+- IPT.V (IMPACT SILVER CORP.): +4.5% today at 0.23, last 30m +2.2%, volume pace 1.87x, rising since 2026-12-03T21:00:00+00:00
+- MFG.V (MAYFAIR GOLD CORP): +3.6% today at 2.89, last 30m +1.4%, volume pace 1.62x, rising since 2026-12-03T20:45:00+00:00
 
 ## TSX Venture: top by relative volume at last close
 
@@ -52,16 +55,16 @@ Market: S&P/TSX Composite 35,408.14 on 2026-12-02 (day +1.2%, month -0.3%, year 
 
 ## TSX Venture: top gainers in latest intraday pass
 
-- LIB.V (LIBERTYSTREAM INFRASTRUCTURE PA): +2391.1% at 9.84, volume pace 0.01x
-- SOI.V (Sirios Resources Inc.): +1700.0% at 2.25, volume pace 0.08x
-- QNC.V (QUANTUM EMOTION CORP): +34.3% at 2.7, volume pace 6.98x
-- TGOL.V (THUNDER GOLD CORP): +27.3% at 0.14, volume pace 20.69x
-- ONE.V (01 Quantum): +26.7% at 0.57, volume pace 14.34x
-- FTUR.V (FUTURE FUELS INC): +24.1% at 0.18, volume pace 0.65x
-- FHR.V (FIDDLEHEAD RESOURCES CORP): +23.1% at 0.08, volume pace 0.05x
-- NCAU.V (NEWCORE GOLD LTD): +22.5% at 0.245, volume pace 1.16x
-- DAN.V (ARIANNE PHOSPHATE INC): +21.6% at 0.225, volume pace 2.17x
-- NBM.V (NEO BATTERY MATERIALS LTD): +21.1% at 0.115, volume pace 2.08x
+- LIB.V (LIBERTYSTREAM INFRASTRUCTURE PA): +2381.0% at 9.8, volume pace 0.01x
+- SOI.V (Sirios Resources Inc.): +1684.0% at 2.23, volume pace 0.04x
+- QNC.V (QUANTUM EMOTION CORP): +32.8% at 2.67, volume pace 6.89x
+- FTUR.V (FUTURE FUELS INC): +31.0% at 0.19, volume pace 0.74x
+- TGOL.V (THUNDER GOLD CORP): +27.3% at 0.14, volume pace 19.28x
+- NBM.V (NEO BATTERY MATERIALS LTD): +26.3% at 0.12, volume pace 2.11x
+- NAM.V (NEW AGE METALS INC): +26.3% at 0.12, volume pace 3.41x
+- NCAU.V (NEWCORE GOLD LTD): +25.0% at 0.25, volume pace 1.09x
+- FRLX.V (Feral X Systems Inc.): +25.0% at 0.5, volume pace 1.09x
+- DMCU.V (DOMESTIC METALS CORP): +23.5% at 0.105, volume pace 0.07x
 
 # TSX
 
@@ -88,9 +91,12 @@ Market: S&P/TSX Composite 35,408.14 on 2026-12-02 (day +1.2%, month -0.3%, year 
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- SNDY.TO (Sunday Lake Gold Corp.): +4.9% today at 1.28, last 30m +0.8%, volume pace 2.25x, rising since 2026-12-03T18:55:00+00:00
-- LAR.TO (LITHIUM ARGENTINA AG): +3.7% today at 5.57, last 30m +0.9%, volume pace 1.87x, rising since 2026-12-03T20:25:00+00:00
-- ANRG.TO (ANAERGIA INC): +3.2% today at 1.94, last 30m +0.5%, volume pace 2.92x, rising since 2026-12-03T20:25:00+00:00
+- XNDU.TO (XANADU QUANTUM TECHNOLOGIES LIM): +8.7% today at 4.26, last 30m +0.9%, volume pace 3.67x, rising since 2026-12-03T21:00:00+00:00
+- REAL.TO (Real Matters): +7.6% today at 3.1, last 30m +0.7%, volume pace 1.67x, rising since 2026-12-03T20:55:00+00:00
+- DC-A.TO (DUNDEE CORP., CL.A SV): +6.1% today at 3.99, last 30m +1.3%, volume pace 1.72x, rising since 2026-12-03T21:00:00+00:00
+- SLVR.TO (SILVER TIGER METALS INC): +6.1% today at 0.7, last 30m +0.7%, volume pace 1.61x, rising since 2026-12-03T21:00:00+00:00
+- LAR.TO (LITHIUM ARGENTINA AG): +4.8% today at 5.63, last 30m +1.1%, volume pace 1.96x, rising since 2026-12-03T20:25:00+00:00
+- VGZ.TO (VISTA GOLD CORP): +3.1% today at 3.64, last 30m +0.3%, volume pace 2.44x, rising since 2026-12-03T21:00:00+00:00
 
 ## TSX: top by relative volume at last close
 
@@ -107,13 +113,13 @@ Market: S&P/TSX Composite 35,408.14 on 2026-12-02 (day +1.2%, month -0.3%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- NDM.TO (NORTHERN DYNASTY MINERALS LTD.): +14.4% at 0.515, volume pace 0.6x
-- AMC.TO (ARIZONA METALS CORP): +13.3% at 0.17, volume pace 4.03x
+- NDM.TO (NORTHERN DYNASTY MINERALS LTD.): +17.8% at 0.53, volume pace 0.62x
+- AMC.TO (ARIZONA METALS CORP): +13.3% at 0.17, volume pace 4.12x
 - AEG.TO (AEGIS BRANDS INC): +12.5% at 0.36, volume pace 0.04x
 - NEXT.TO (NEXTSOURCE MATERIALS INC): +11.1% at 0.2, volume pace 1.14x
 - CFF.TO (CONIFEX TIMBER INC): +10.0% at 0.11, volume pace 0.15x
-- TLG.TO (TROILUS MINING CORP): +8.3% at 1.43, volume pace 0.92x
-- XNDU.TO (XANADU QUANTUM TECHNOLOGIES LIM): +8.2% at 4.24, volume pace 3.6x
-- REAL.TO (Real Matters): +7.3% at 3.09, volume pace 1.67x
-- TALA.TO (TALAMORE MINING CORP): +6.7% at 5.6, volume pace 0.82x
-- HMMC.TO (HEMLO MINING CORP): +6.5% at 4.635, volume pace 0.61x
+- XNDU.TO (XANADU QUANTUM TECHNOLOGIES LIM): +8.7% at 4.26, volume pace 3.67x
+- TLG.TO (TROILUS MINING CORP): +8.3% at 1.43, volume pace 0.95x
+- REAL.TO (Real Matters): +7.6% at 3.1, volume pace 1.67x
+- NAU.TO (Nevgold Corp.): +6.5% at 0.66, volume pace 1.34x
+- TALA.TO (TALAMORE MINING CORP): +6.4% at 5.585, volume pace 0.91x
