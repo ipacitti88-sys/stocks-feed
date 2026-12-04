@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-04T12:31-07:00
+# Stock feed — 2026-12-04T13:01-07:00
 
-Tracking 736 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-03. Intraday data as of: 2026-12-04T19:35:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 736 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-03. Intraday data as of: 2026-12-04T20:05:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 774.20 on 2026-12-03 (day +1.6%, month -4.9%, year -17.3%, downtrend); live -0.2% at 19:35
-Market: S&P/TSX Composite 35,471.63 on 2026-12-03 (day +0.2%, month -2.4%, year +14.2%, uptrend); live -0.1% at 19:35
+Market: S&P/TSX Venture Composite 774.20 on 2026-12-03 (day +1.6%, month -4.9%, year -17.3%, downtrend); live -0.1% at 20:05
+Market: S&P/TSX Composite 35,471.63 on 2026-12-03 (day +0.2%, month -2.4%, year +14.2%, uptrend); live -0.0% at 20:05
 
 # TSX Venture
 
@@ -34,9 +34,10 @@ Market: S&P/TSX Composite 35,471.63 on 2026-12-03 (day +0.2%, month -2.4%, year 
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- GORO.V (GOLDGROUP MINING INC): +8.4% today at 4.37, last 30m +1.6%, volume pace 2.01x, rising since 2026-12-04T19:10:00+00:00
-- EMPR.V (EMPRESS ROYALTY CORP): +6.8% today at 0.94, last 30m +6.8%, volume pace 1.68x, rising since 2026-12-04T19:25:00+00:00
+- LGC.V (LAVRAS GOLD CORP): +7.3% today at 2.05, last 30m +5.1%, volume pace 2.98x, rising since 2026-12-04T19:40:00+00:00
+- EMPR.V (EMPRESS ROYALTY CORP): +6.8% today at 0.94, last 30m +6.8%, volume pace 1.92x, rising since 2026-12-04T19:25:00+00:00
 - NIM.V (NICOLA MINING INC): +5.7% today at 0.56, last 30m +3.7%, volume pace 2.92x, rising since 2026-12-04T17:15:00+00:00
+- APGO.V (APOLLO SILVER CORP): +4.2% today at 1.74, last 30m +0.6%, volume pace 1.99x, rising since 2026-12-04T19:55:00+00:00
 
 ## TSX Venture: top by relative volume at last close
 
@@ -54,15 +55,15 @@ Market: S&P/TSX Composite 35,471.63 on 2026-12-03 (day +0.2%, month -2.4%, year 
 ## TSX Venture: top gainers in latest intraday pass
 
 - GPUS.V (ALSET AI VENTURES INC): +36.4% at 0.15, volume pace 11.41x
-- LXE.V (LATIN EXPLORE INC): +35.3% at 0.23, volume pace 0.06x
-- TMET.V (TORR METALS INC): +33.3% at 0.12, volume pace 0.95x
-- GPS.V (GREAT PLAINS METALS CORP): +33.3% at 0.18, volume pace 0.52x
-- ALTU.V (ALTURA ENERGY CORP): +33.3% at 0.1, volume pace 1.07x
+- LXE.V (LATIN EXPLORE INC): +35.3% at 0.23, volume pace 0.1x
+- TMET.V (TORR METALS INC): +33.3% at 0.12, volume pace 0.96x
+- GPS.V (GREAT PLAINS METALS CORP): +33.3% at 0.18, volume pace 0.53x
+- ALTU.V (ALTURA ENERGY CORP): +33.3% at 0.1, volume pace 1.53x
 - TORC.V (TINONE RESOURCES INC): +26.7% at 0.095, volume pace 4.7x
 - PER.V (PERUVIAN METALS CORP): +25.0% at 0.1, volume pace 0.4x
 - ADK.V (DIAGNOS INC.): +23.4% at 0.29, volume pace 2.27x
-- MRVL.V (MARVEL BIOSCIENCES CORP): +19.1% at 0.125, volume pace 1.33x
-- NBM.V (NEO BATTERY MATERIALS LTD): +18.8% at 0.1425, volume pace 2.35x
+- MRVL.V (MARVEL BIOSCIENCES CORP): +19.1% at 0.125, volume pace 1.35x
+- GMV.V (GMV MINERALS INC.): +17.4% at 0.135, volume pace 1.72x
 
 # TSX
 
@@ -86,10 +87,7 @@ Market: S&P/TSX Composite 35,471.63 on 2026-12-03 (day +0.2%, month -2.4%, year 
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- SNDY.TO (Sunday Lake Gold Corp.): +8.7% today at 1.38, last 30m +2.2%, volume pace 2.18x, rising since 2026-12-04T17:15:00+00:00
-- TSK.TO (TALISKER RESOURCES LTD): +4.2% today at 0.625, last 30m +1.6%, volume pace 2.97x, rising since 2026-12-04T19:20:00+00:00
 - CEMX.TO (CEMATRIX): +3.6% today at 0.43, last 30m +1.2%, volume pace 1.97x, rising since 2026-12-04T18:50:00+00:00
-- WGX.TO (WESTGOLD RESOURCES LIMITED): +3.5% today at 5.87, last 30m +0.5%, volume pace 1.85x, rising since 2026-12-04T19:05:00+00:00
 
 ## TSX: top by relative volume at last close
 
@@ -106,13 +104,13 @@ Market: S&P/TSX Composite 35,471.63 on 2026-12-03 (day +0.2%, month -2.4%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- BYL.TO (BAYLIN TECHNOLOGIES INC): +9.1% at 0.12, volume pace 0.25x
-- SNDY.TO (Sunday Lake Gold Corp.): +8.7% at 1.38, volume pace 2.18x
-- PDI.TO (PDI GOLD LIMITED): +7.1% at 4.4, volume pace 0.58x
-- S.TO (SHERRITT INTL RV): +6.4% at 0.25, volume pace 1.36x
-- ELO.TO (ELORO RESOURCES LTD): +6.0% at 1.41, volume pace 0.36x
-- IMP.TO (INTERMAP TECHNOLOGIES CORPORATI): +5.3% at 0.6, volume pace 12.25x
-- SYZ.TO (SYLOGIST LTD): +5.1% at 3.1, volume pace 1.09x
+- BYL.TO (BAYLIN TECHNOLOGIES INC): +18.2% at 0.13, volume pace 0.28x
+- PDI.TO (PDI GOLD LIMITED): +8.0% at 4.44, volume pace 0.77x
+- SNDY.TO (Sunday Lake Gold Corp.): +7.9% at 1.37, volume pace 1.87x
+- NCF.TO (NORTHCLIFF RESOURCES LTD): +5.8% at 0.275, volume pace 0.17x
+- DBO.TO (DBOX TECHNOLOGIES INC): +5.4% at 0.97, volume pace 0.42x
+- HSTR.TO (HELIOSTAR METALS LTD): +5.3% at 2.56, volume pace 1.34x
+- ELO.TO (ELORO RESOURCES LTD): +5.3% at 1.4, volume pace 0.35x
+- IMP.TO (INTERMAP TECHNOLOGIES CORPORATI): +5.3% at 0.6, volume pace 14.08x
 - NEXT.TO (NEXTSOURCE MATERIALS INC): +5.0% at 0.21, volume pace 1.03x
-- MDNA.TO (MEDICENNA THERAPEUTICS CORP): +4.8% at 0.22, volume pace 0.12x
-- HSTR.TO (HELIOSTAR METALS LTD): +4.7% at 2.545, volume pace 1.42x
+- TALA.TO (TALAMORE MINING CORP): +4.8% at 5.88, volume pace 0.29x
