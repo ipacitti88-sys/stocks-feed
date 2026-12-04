@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T08:31-07:00",
+ "generated": "2026-12-04T09:01-07:00",
  "last_close_day": "2026-12-03",
  "tracked": 736,
  "tracked_by_market": {
@@ -475,29 +475,62 @@
    "added": "2026-10-10"
   }
  ],
- "live_as_of": "2026-12-04T15:35:00+00:00",
+ "live_as_of": "2026-12-04T16:05:00+00:00",
  "rising": [
   {
-   "ticker": "MAXQ.TO",
-   "name": "Maritime Launch Services Inc.",
-   "as_of": "2026-12-04T15:30:00+00:00",
-   "last": 0.395,
-   "pct_day": 5.33,
-   "pct_30m": 3.95,
-   "volume_pace": 2.31,
+   "ticker": "KCP.V",
+   "name": "KING COPPER DISCOVERY CORP",
+   "as_of": "2026-12-04T15:45:00+00:00",
+   "last": 0.51,
+   "pct_day": 12.09,
+   "pct_30m": 3.03,
+   "volume_pace": 1.63,
    "rising": true,
-   "rising_since": "2026-12-04T15:10:00+00:00"
+   "rising_since": "2026-12-04T15:45:00+00:00"
+  },
+  {
+   "ticker": "ADY.V",
+   "name": "ADYTON RESOURCES CORPORATION",
+   "as_of": "2026-12-04T15:45:00+00:00",
+   "last": 0.405,
+   "pct_day": 5.19,
+   "pct_30m": 2.53,
+   "volume_pace": 1.7,
+   "rising": true,
+   "rising_since": "2026-12-04T15:45:00+00:00"
   },
   {
    "ticker": "SNDY.TO",
    "name": "Sunday Lake Gold Corp.",
-   "as_of": "2026-12-04T15:15:00+00:00",
-   "last": 1.32,
-   "pct_day": 3.94,
-   "pct_30m": 2.33,
-   "volume_pace": 3.09,
+   "as_of": "2026-12-04T15:55:00+00:00",
+   "last": 1.33,
+   "pct_day": 4.72,
+   "pct_30m": 0.76,
+   "volume_pace": 1.66,
    "rising": true,
-   "rising_since": "2026-12-04T15:15:00+00:00"
+   "rising_since": "2026-12-04T15:55:00+00:00"
+  },
+  {
+   "ticker": "UCU.V",
+   "name": "UCORE RARE METALS INC",
+   "as_of": "2026-12-04T15:50:00+00:00",
+   "last": 2.01,
+   "pct_day": 4.15,
+   "pct_30m": 1.52,
+   "volume_pace": 7.0,
+   "rising": true,
+   "rising_since": "2026-12-04T15:40:00+00:00"
+  },
+  {
+   "ticker": "AP-UN.TO",
+   "name": "ALLIED PROPERTIES REAL ESTATE I",
+   "as_of": "2026-12-04T16:00:00+00:00",
+   "last": 4.12,
+   "pct_day": 3.26,
+   "pct_30m": 2.23,
+   "volume_pace": 1.98,
+   "rising": true,
+   "rising_since": "2026-12-04T15:50:00+00:00"
   }
  ],
  "top_gainers_today": [
@@ -515,33 +548,22 @@
   {
    "ticker": "NBM.V",
    "name": "NEO BATTERY MATERIALS LTD",
-   "as_of": "2026-12-04T15:20:00+00:00",
+   "as_of": "2026-12-04T16:00:00+00:00",
    "last": 0.145,
    "pct_day": 20.83,
-   "pct_30m": 3.57,
-   "volume_pace": 9.49,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "HEVI.V",
-   "name": "HELIUM EVOLUTION INCORPORATED",
-   "as_of": "2026-12-04T14:35:00+00:00",
-   "last": 0.17,
-   "pct_day": 13.33,
    "pct_30m": 0.0,
-   "volume_pace": 0.0,
+   "volume_pace": 6.58,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "PER.V",
    "name": "PERUVIAN METALS CORP",
-   "as_of": "2026-12-04T15:05:00+00:00",
-   "last": 0.09,
-   "pct_day": 12.5,
-   "pct_30m": 5.88,
-   "volume_pace": 0.27,
+   "as_of": "2026-12-04T16:00:00+00:00",
+   "last": 0.095,
+   "pct_day": 18.75,
+   "pct_30m": 5.56,
+   "volume_pace": 0.21,
    "rising": false,
    "rising_since": null
   },
@@ -552,18 +574,29 @@
    "last": 0.045,
    "pct_day": 12.5,
    "pct_30m": 0.0,
-   "volume_pace": 0.0,
+   "volume_pace": 0.55,
    "rising": false,
    "rising_since": null
   },
   {
+   "ticker": "KCP.V",
+   "name": "KING COPPER DISCOVERY CORP",
+   "as_of": "2026-12-04T15:45:00+00:00",
+   "last": 0.51,
+   "pct_day": 12.09,
+   "pct_30m": 3.03,
+   "volume_pace": 1.63,
+   "rising": true,
+   "rising_since": "2026-12-04T15:45:00+00:00"
+  },
+  {
    "ticker": "LXM.V",
    "name": "LUX METALS CORP",
-   "as_of": "2026-12-04T14:40:00+00:00",
+   "as_of": "2026-12-04T15:35:00+00:00",
    "last": 0.145,
    "pct_day": 11.54,
    "pct_30m": 0.0,
-   "volume_pace": 1.76,
+   "volume_pace": 1.47,
    "rising": false,
    "rising_since": null
   },
@@ -579,17 +612,6 @@
    "rising_since": null
   },
   {
-   "ticker": "OGO.V",
-   "name": "ORGANTO FOODS INC",
-   "as_of": "2026-12-04T15:30:00+00:00",
-   "last": 0.365,
-   "pct_day": 10.61,
-   "pct_30m": 10.61,
-   "volume_pace": 1.8,
-   "rising": false,
-   "rising_since": null
-  },
-  {
    "ticker": "MKA.V",
    "name": "MKANGO MAGNETIC MATERIALS LIMIT",
    "as_of": "2026-12-04T14:55:00+00:00",
@@ -597,6 +619,17 @@
    "pct_day": 10.42,
    "pct_30m": 3.92,
    "volume_pace": 21.14,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "HEVI.V",
+   "name": "HELIUM EVOLUTION INCORPORATED",
+   "as_of": "2026-12-04T15:50:00+00:00",
+   "last": 0.165,
+   "pct_day": 10.0,
+   "pct_30m": -2.94,
+   "volume_pace": 0.16,
    "rising": false,
    "rising_since": null
   },
@@ -612,26 +645,37 @@
    "rising_since": null
   },
   {
-   "ticker": "EDCU.TO",
-   "name": "EDGE COPPER CORPORATION",
-   "as_of": "2026-12-04T15:35:00+00:00",
-   "last": 0.28,
-   "pct_day": 9.8,
+   "ticker": "BYL.TO",
+   "name": "BAYLIN TECHNOLOGIES INC",
+   "as_of": "2026-12-04T15:25:00+00:00",
+   "last": 0.12,
+   "pct_day": 9.09,
    "pct_30m": 0.0,
-   "volume_pace": 1.65,
+   "volume_pace": 0.0,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "MAXQ.TO",
    "name": "Maritime Launch Services Inc.",
-   "as_of": "2026-12-04T15:30:00+00:00",
+   "as_of": "2026-12-04T15:55:00+00:00",
    "last": 0.395,
    "pct_day": 5.33,
-   "pct_30m": 3.95,
-   "volume_pace": 2.31,
-   "rising": true,
-   "rising_since": "2026-12-04T15:10:00+00:00"
+   "pct_30m": -1.25,
+   "volume_pace": 1.78,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "IMP.TO",
+   "name": "INTERMAP TECHNOLOGIES CORPORATI",
+   "as_of": "2026-12-04T16:00:00+00:00",
+   "last": 0.6,
+   "pct_day": 5.26,
+   "pct_30m": 1.69,
+   "volume_pace": 20.19,
+   "rising": false,
+   "rising_since": null
   },
   {
    "ticker": "EDT.TO",
@@ -645,15 +689,15 @@
    "rising_since": null
   },
   {
-   "ticker": "MDNA.TO",
-   "name": "MEDICENNA THERAPEUTICS CORP",
-   "as_of": "2026-12-04T14:35:00+00:00",
-   "last": 0.22,
-   "pct_day": 4.76,
-   "pct_30m": 0.0,
-   "volume_pace": 0.0,
-   "rising": false,
-   "rising_since": null
+   "ticker": "SNDY.TO",
+   "name": "Sunday Lake Gold Corp.",
+   "as_of": "2026-12-04T15:55:00+00:00",
+   "last": 1.33,
+   "pct_day": 4.72,
+   "pct_30m": 0.76,
+   "volume_pace": 1.66,
+   "rising": true,
+   "rising_since": "2026-12-04T15:55:00+00:00"
   },
   {
    "ticker": "CFF.TO",
@@ -667,46 +711,13 @@
    "rising_since": null
   },
   {
-   "ticker": "PGIC.TO",
-   "name": "PREMIUM GLOBAL INCOME SPLIT FUN",
-   "as_of": "2026-12-04T15:05:00+00:00",
-   "last": 5.1,
-   "pct_day": 4.51,
-   "pct_30m": 4.51,
-   "volume_pace": 1.1,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "DBO.TO",
-   "name": "DBOX TECHNOLOGIES INC",
-   "as_of": "2026-12-04T15:30:00+00:00",
-   "last": 0.96,
-   "pct_day": 4.35,
-   "pct_30m": 3.23,
-   "volume_pace": 0.95,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "SNDY.TO",
-   "name": "Sunday Lake Gold Corp.",
-   "as_of": "2026-12-04T15:15:00+00:00",
-   "last": 1.32,
-   "pct_day": 3.94,
-   "pct_30m": 2.33,
-   "volume_pace": 3.09,
-   "rising": true,
-   "rising_since": "2026-12-04T15:15:00+00:00"
-  },
-  {
    "ticker": "TXP.TO",
    "name": "TOUCHSTONE EXPLORATION INC",
-   "as_of": "2026-12-04T15:00:00+00:00",
+   "as_of": "2026-12-04T16:00:00+00:00",
    "last": 0.135,
    "pct_day": 3.85,
-   "pct_30m": 3.85,
-   "volume_pace": 12.51,
+   "pct_30m": 0.0,
+   "volume_pace": 4.52,
    "rising": false,
    "rising_since": null
   },
@@ -718,6 +729,28 @@
    "pct_day": 3.85,
    "pct_30m": 0.0,
    "volume_pace": 0.0,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "DBO.TO",
+   "name": "DBOX TECHNOLOGIES INC",
+   "as_of": "2026-12-04T15:40:00+00:00",
+   "last": 0.955,
+   "pct_day": 3.8,
+   "pct_30m": 0.53,
+   "volume_pace": 0.84,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "MTEK.TO",
+   "name": "METATEK GROUP LTD",
+   "as_of": "2026-12-04T15:50:00+00:00",
+   "last": 2.58,
+   "pct_day": 3.61,
+   "pct_30m": 3.2,
+   "volume_pace": 0.49,
    "rising": false,
    "rising_since": null
   }
@@ -1319,9 +1352,9 @@
    "ma200": 930.52,
    "above_ma200": false,
    "live": {
-    "as_of": "2026-12-04T15:35:00+00:00",
-    "last": 766.29,
-    "pct_day": -1.02
+    "as_of": "2026-12-04T16:05:00+00:00",
+    "last": 768.71,
+    "pct_day": -0.71
    }
   },
   "^GSPTSE": {
@@ -1920,9 +1953,9 @@
    "ma200": 34867.32,
    "above_ma200": true,
    "live": {
-    "as_of": "2026-12-04T15:35:00+00:00",
-    "last": 35442.98,
-    "pct_day": -0.08
+    "as_of": "2026-12-04T16:05:00+00:00",
+    "last": 35482.47,
+    "pct_day": 0.03
    }
   }
  },
