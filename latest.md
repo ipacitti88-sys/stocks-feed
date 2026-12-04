@@ -1,4 +1,4 @@
-# Stock feed — 2026-12-04T14:01-07:00
+# Stock feed — 2026-12-04T14:06-07:00
 
 Tracking 736 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-03. Intraday data as of: 2026-12-04T21:00:00+00:00 (Yahoo, ~15 min delayed).
 
@@ -92,6 +92,7 @@ Market: S&P/TSX Composite 35,471.63 on 2026-12-03 (day +0.2%, month -2.4%, year 
 - ANRG.TO (ANAERGIA INC): +7.2% today at 2.09, last 30m +3.0%, volume pace 9.52x, rising since 2026-12-04T20:20:00+00:00
 - WGX.TO (WESTGOLD RESOURCES LIMITED): +3.5% today at 5.87, last 30m +0.3%, volume pace 1.68x, rising since 2026-12-04T20:55:00+00:00
 - ELEF.TO (SILVER ELEPHANT MINING CORPORAT): +3.5% today at 0.295, last 30m +1.7%, volume pace 1.65x, rising since 2026-12-04T20:35:00+00:00
+- TSK.TO (TALISKER RESOURCES LTD): +3.3% today at 0.62, last 30m +1.6%, volume pace 2.86x, rising since 2026-12-04T21:00:00+00:00
 
 ## TSX: top by relative volume at last close
 
@@ -110,6 +111,7 @@ Market: S&P/TSX Composite 35,471.63 on 2026-12-03 (day +0.2%, month -2.4%, year 
 
 - BYL.TO (BAYLIN TECHNOLOGIES INC): +13.6% at 0.125, volume pace 0.33x
 - S.TO (SHERRITT INTL RV): +10.6% at 0.26, volume pace 2.13x
+- MDNA.TO (MEDICENNA THERAPEUTICS CORP): +9.5% at 0.23, volume pace 0.4x
 - SNDY.TO (Sunday Lake Gold Corp.): +8.7% at 1.38, volume pace 1.71x
 - PDI.TO (PDI GOLD LIMITED): +8.0% at 4.44, volume pace 0.72x
 - ANRG.TO (ANAERGIA INC): +7.2% at 2.09, volume pace 9.52x
@@ -117,4 +119,3 @@ Market: S&P/TSX Composite 35,471.63 on 2026-12-03 (day +0.2%, month -2.4%, year 
 - DBO.TO (DBOX TECHNOLOGIES INC): +5.4% at 0.97, volume pace 0.45x
 - IMP.TO (INTERMAP TECHNOLOGIES CORPORATI): +5.3% at 0.6, volume pace 14.51x
 - NEXT.TO (NEXTSOURCE MATERIALS INC): +5.0% at 0.21, volume pace 1.03x
-- MDNA.TO (MEDICENNA THERAPEUTICS CORP): +4.8% at 0.22, volume pace 0.39x

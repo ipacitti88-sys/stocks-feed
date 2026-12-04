@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T14:01-07:00",
+ "generated": "2026-12-04T14:06-07:00",
  "last_close_day": "2026-12-03",
  "tracked": 736,
  "tracked_by_market": {
@@ -575,6 +575,17 @@
    "volume_pace": 1.65,
    "rising": true,
    "rising_since": "2026-12-04T20:35:00+00:00"
+  },
+  {
+   "ticker": "TSK.TO",
+   "name": "TALISKER RESOURCES LTD",
+   "as_of": "2026-12-04T21:00:00+00:00",
+   "last": 0.62,
+   "pct_day": 3.33,
+   "pct_30m": 1.64,
+   "volume_pace": 2.86,
+   "rising": true,
+   "rising_since": "2026-12-04T21:00:00+00:00"
   }
  ],
  "top_gainers_today": [
@@ -711,6 +722,17 @@
    "rising_since": "2026-12-04T20:40:00+00:00"
   },
   {
+   "ticker": "MDNA.TO",
+   "name": "MEDICENNA THERAPEUTICS CORP",
+   "as_of": "2026-12-04T20:55:00+00:00",
+   "last": 0.23,
+   "pct_day": 9.52,
+   "pct_30m": 4.55,
+   "volume_pace": 0.4,
+   "rising": false,
+   "rising_since": null
+  },
+  {
    "ticker": "SNDY.TO",
    "name": "Sunday Lake Gold Corp.",
    "as_of": "2026-12-04T20:55:00+00:00",
@@ -724,7 +746,7 @@
   {
    "ticker": "PDI.TO",
    "name": "PDI GOLD LIMITED",
-   "as_of": "2026-12-04T20:50:00+00:00",
+   "as_of": "2026-12-04T20:55:00+00:00",
    "last": 4.44,
    "pct_day": 8.03,
    "pct_30m": 0.23,
@@ -784,17 +806,6 @@
    "pct_day": 5.0,
    "pct_30m": 5.0,
    "volume_pace": 1.03,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "MDNA.TO",
-   "name": "MEDICENNA THERAPEUTICS CORP",
-   "as_of": "2026-12-04T20:45:00+00:00",
-   "last": 0.22,
-   "pct_day": 4.76,
-   "pct_30m": 0.0,
-   "volume_pace": 0.39,
    "rising": false,
    "rising_since": null
   }
