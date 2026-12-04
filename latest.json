@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T11:31-07:00",
+ "generated": "2026-12-04T12:01-07:00",
  "last_close_day": "2026-12-03",
  "tracked": 736,
  "tracked_by_market": {
@@ -475,18 +475,29 @@
    "added": "2026-10-10"
   }
  ],
- "live_as_of": "2026-12-04T18:35:00+00:00",
+ "live_as_of": "2026-12-04T19:05:00+00:00",
  "rising": [
   {
    "ticker": "SNDY.TO",
    "name": "Sunday Lake Gold Corp.",
-   "as_of": "2026-12-04T18:00:00+00:00",
-   "last": 1.35,
-   "pct_day": 6.3,
-   "pct_30m": 0.75,
-   "volume_pace": 2.4,
+   "as_of": "2026-12-04T18:55:00+00:00",
+   "last": 1.38,
+   "pct_day": 8.66,
+   "pct_30m": 2.22,
+   "volume_pace": 1.92,
    "rising": true,
    "rising_since": "2026-12-04T17:15:00+00:00"
+  },
+  {
+   "ticker": "WILD.TO",
+   "name": "WILDBRAIN LTD",
+   "as_of": "2026-12-04T19:05:00+00:00",
+   "last": 1.34,
+   "pct_day": 6.35,
+   "pct_30m": 4.69,
+   "volume_pace": 2.56,
+   "rising": true,
+   "rising_since": "2026-12-04T18:40:00+00:00"
   },
   {
    "ticker": "NIM.V",
@@ -500,15 +511,26 @@
    "rising_since": "2026-12-04T17:15:00+00:00"
   },
   {
-   "ticker": "HART.V",
-   "name": "GOLD HART COPPER CORP",
-   "as_of": "2026-12-04T16:40:00+00:00",
-   "last": 0.145,
-   "pct_day": 3.57,
-   "pct_30m": 3.57,
-   "volume_pace": 2.92,
+   "ticker": "HSTR.TO",
+   "name": "HELIOSTAR METALS LTD",
+   "as_of": "2026-12-04T19:00:00+00:00",
+   "last": 2.555,
+   "pct_day": 5.14,
+   "pct_30m": 0.59,
+   "volume_pace": 1.52,
    "rising": true,
-   "rising_since": "2026-12-04T16:40:00+00:00"
+   "rising_since": "2026-12-04T18:50:00+00:00"
+  },
+  {
+   "ticker": "CEMX.TO",
+   "name": "CEMATRIX",
+   "as_of": "2026-12-04T18:50:00+00:00",
+   "last": 0.43,
+   "pct_day": 3.61,
+   "pct_30m": 1.18,
+   "volume_pace": 1.96,
+   "rising": true,
+   "rising_since": "2026-12-04T18:50:00+00:00"
   }
  ],
  "top_gainers_today": [
@@ -519,7 +541,7 @@
    "last": 0.15,
    "pct_day": 36.36,
    "pct_30m": 0.0,
-   "volume_pace": 11.33,
+   "volume_pace": 11.41,
    "rising": false,
    "rising_since": null
   },
@@ -563,7 +585,29 @@
    "last": 0.1,
    "pct_day": 25.0,
    "pct_30m": 5.26,
-   "volume_pace": 0.3,
+   "volume_pace": 0.4,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "ADK.V",
+   "name": "DIAGNOS INC.",
+   "as_of": "2026-12-04T18:40:00+00:00",
+   "last": 0.28,
+   "pct_day": 19.15,
+   "pct_30m": 5.66,
+   "volume_pace": 2.57,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "MRVL.V",
+   "name": "MARVEL BIOSCIENCES CORP",
+   "as_of": "2026-12-04T19:00:00+00:00",
+   "last": 0.125,
+   "pct_day": 19.05,
+   "pct_30m": 19.05,
+   "volume_pace": 1.26,
    "rising": false,
    "rising_since": null
   },
@@ -574,97 +618,86 @@
    "last": 0.135,
    "pct_day": 17.39,
    "pct_30m": 12.5,
-   "volume_pace": 1.22,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "ADK.V",
-   "name": "DIAGNOS INC.",
-   "as_of": "2026-12-04T18:30:00+00:00",
-   "last": 0.275,
-   "pct_day": 17.02,
-   "pct_30m": 5.77,
-   "volume_pace": 1.77,
+   "volume_pace": 1.6,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "GPS.V",
    "name": "GREAT PLAINS METALS CORP",
-   "as_of": "2026-12-04T17:10:00+00:00",
+   "as_of": "2026-12-04T18:50:00+00:00",
    "last": 0.155,
    "pct_day": 14.81,
    "pct_30m": 0.0,
-   "volume_pace": 0.0,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "ALTU.V",
-   "name": "ALTURA ENERGY CORP",
-   "as_of": "2026-12-04T18:15:00+00:00",
-   "last": 0.085,
-   "pct_day": 13.33,
-   "pct_30m": 0.0,
-   "volume_pace": 1.34,
+   "volume_pace": 0.43,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "ALX.V",
    "name": "ALEX METALS CORP",
-   "as_of": "2026-12-04T17:30:00+00:00",
-   "last": 0.43,
-   "pct_day": 13.16,
-   "pct_30m": 4.88,
-   "volume_pace": 1.07,
+   "as_of": "2026-12-04T18:45:00+00:00",
+   "last": 0.435,
+   "pct_day": 14.47,
+   "pct_30m": 1.16,
+   "volume_pace": 0.76,
    "rising": false,
    "rising_since": null
   },
   {
-   "ticker": "EDCU.TO",
-   "name": "EDGE COPPER CORPORATION",
-   "as_of": "2026-12-04T18:20:00+00:00",
-   "last": 0.28,
-   "pct_day": 9.8,
-   "pct_30m": 0.0,
-   "volume_pace": 1.53,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "S.TO",
-   "name": "SHERRITT INTL RV",
-   "as_of": "2026-12-04T18:25:00+00:00",
-   "last": 0.25,
-   "pct_day": 6.38,
-   "pct_30m": 6.38,
-   "volume_pace": 0.64,
+   "ticker": "BYL.TO",
+   "name": "BAYLIN TECHNOLOGIES INC",
+   "as_of": "2026-12-04T18:50:00+00:00",
+   "last": 0.12,
+   "pct_day": 9.09,
+   "pct_30m": 9.09,
+   "volume_pace": 0.12,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "SNDY.TO",
    "name": "Sunday Lake Gold Corp.",
-   "as_of": "2026-12-04T18:00:00+00:00",
-   "last": 1.35,
-   "pct_day": 6.3,
-   "pct_30m": 0.75,
-   "volume_pace": 2.4,
+   "as_of": "2026-12-04T18:55:00+00:00",
+   "last": 1.38,
+   "pct_day": 8.66,
+   "pct_30m": 2.22,
+   "volume_pace": 1.92,
    "rising": true,
    "rising_since": "2026-12-04T17:15:00+00:00"
   },
   {
+   "ticker": "WILD.TO",
+   "name": "WILDBRAIN LTD",
+   "as_of": "2026-12-04T19:05:00+00:00",
+   "last": 1.34,
+   "pct_day": 6.35,
+   "pct_30m": 4.69,
+   "volume_pace": 2.56,
+   "rising": true,
+   "rising_since": "2026-12-04T18:40:00+00:00"
+  },
+  {
    "ticker": "IMP.TO",
    "name": "INTERMAP TECHNOLOGIES CORPORATI",
-   "as_of": "2026-12-04T16:30:00+00:00",
+   "as_of": "2026-12-04T19:00:00+00:00",
    "last": 0.6,
    "pct_day": 5.26,
    "pct_30m": 0.0,
-   "volume_pace": 25.88,
+   "volume_pace": 12.34,
    "rising": false,
    "rising_since": null
+  },
+  {
+   "ticker": "HSTR.TO",
+   "name": "HELIOSTAR METALS LTD",
+   "as_of": "2026-12-04T19:00:00+00:00",
+   "last": 2.555,
+   "pct_day": 5.14,
+   "pct_30m": 0.59,
+   "volume_pace": 1.52,
+   "rising": true,
+   "rising_since": "2026-12-04T18:50:00+00:00"
   },
   {
    "ticker": "NEXT.TO",
@@ -678,13 +711,24 @@
    "rising_since": null
   },
   {
+   "ticker": "EDCU.TO",
+   "name": "EDGE COPPER CORPORATION",
+   "as_of": "2026-12-04T18:55:00+00:00",
+   "last": 0.2675,
+   "pct_day": 4.9,
+   "pct_30m": -4.46,
+   "volume_pace": 1.38,
+   "rising": false,
+   "rising_since": null
+  },
+  {
    "ticker": "GAU.TO",
    "name": "GALIANO GOLD INC",
-   "as_of": "2026-12-04T18:35:00+00:00",
+   "as_of": "2026-12-04T19:00:00+00:00",
    "last": 3.15,
    "pct_day": 4.65,
    "pct_30m": 0.32,
-   "volume_pace": 0.76,
+   "volume_pace": 0.83,
    "rising": false,
    "rising_since": null
   },
@@ -707,28 +751,6 @@
    "pct_day": 4.55,
    "pct_30m": 0.0,
    "volume_pace": 0.04,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "HSTR.TO",
-   "name": "HELIOSTAR METALS LTD",
-   "as_of": "2026-12-04T18:30:00+00:00",
-   "last": 2.54,
-   "pct_day": 4.53,
-   "pct_30m": -0.78,
-   "volume_pace": 1.67,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "DBO.TO",
-   "name": "DBOX TECHNOLOGIES INC",
-   "as_of": "2026-12-04T18:30:00+00:00",
-   "last": 0.96,
-   "pct_day": 4.35,
-   "pct_30m": 0.0,
-   "volume_pace": 0.53,
    "rising": false,
    "rising_since": null
   }
@@ -1330,9 +1352,9 @@
    "ma200": 930.52,
    "above_ma200": false,
    "live": {
-    "as_of": "2026-12-04T18:35:00+00:00",
-    "last": 773.89,
-    "pct_day": -0.04
+    "as_of": "2026-12-04T19:05:00+00:00",
+    "last": 772.41,
+    "pct_day": -0.23
    }
   },
   "^GSPTSE": {
@@ -1931,9 +1953,9 @@
    "ma200": 34867.32,
    "above_ma200": true,
    "live": {
-    "as_of": "2026-12-04T18:35:00+00:00",
-    "last": 35491.58,
-    "pct_day": 0.06
+    "as_of": "2026-12-04T19:05:00+00:00",
+    "last": 35472.77,
+    "pct_day": 0.0
    }
   }
  },
