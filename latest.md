@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-04T11:01-07:00
+# Stock feed — 2026-12-04T11:31-07:00
 
-Tracking 736 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-03. Intraday data as of: 2026-12-04T18:05:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 736 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-03. Intraday data as of: 2026-12-04T18:35:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 774.20 on 2026-12-03 (day +1.6%, month -4.9%, year -17.3%, downtrend); live +0.0% at 18:05
-Market: S&P/TSX Composite 35,471.63 on 2026-12-03 (day +0.2%, month -2.4%, year +14.2%, uptrend); live +0.1% at 18:05
+Market: S&P/TSX Venture Composite 774.20 on 2026-12-03 (day +1.6%, month -4.9%, year -17.3%, downtrend); live -0.0% at 18:35
+Market: S&P/TSX Composite 35,471.63 on 2026-12-03 (day +0.2%, month -2.4%, year +14.2%, uptrend); live +0.1% at 18:35
 
 # TSX Venture
 
@@ -34,10 +34,7 @@ Market: S&P/TSX Composite 35,471.63 on 2026-12-03 (day +0.2%, month -2.4%, year 
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- SUM.V (SUMMIT ROYALTIES LTD): +9.7% today at 1.25, last 30m +5.0%, volume pace 2.85x, rising since 2026-12-04T17:45:00+00:00
 - NIM.V (NICOLA MINING INC): +5.7% today at 0.56, last 30m +3.7%, volume pace 2.92x, rising since 2026-12-04T17:15:00+00:00
-- APGO.V (APOLLO SILVER CORP): +4.2% today at 1.74, last 30m +0.6%, volume pace 3.03x, rising since 2026-12-04T17:55:00+00:00
-- LGC.V (LAVRAS GOLD CORP): +3.7% today at 1.98, last 30m +1.5%, volume pace 1.64x, rising since 2026-12-04T18:00:00+00:00
 - HART.V (GOLD HART COPPER CORP): +3.6% today at 0.145, last 30m +3.6%, volume pace 2.92x, rising since 2026-12-04T16:40:00+00:00
 
 ## TSX Venture: top by relative volume at last close
@@ -55,16 +52,16 @@ Market: S&P/TSX Composite 35,471.63 on 2026-12-03 (day +0.2%, month -2.4%, year 
 
 ## TSX Venture: top gainers in latest intraday pass
 
-- GPUS.V (ALSET AI VENTURES INC): +36.4% at 0.15, volume pace 14.63x
-- TMET.V (TORR METALS INC): +33.3% at 0.12, volume pace 0.0x
+- GPUS.V (ALSET AI VENTURES INC): +36.4% at 0.15, volume pace 11.33x
+- TMET.V (TORR METALS INC): +33.3% at 0.12, volume pace 0.95x
 - TORC.V (TINONE RESOURCES INC): +26.7% at 0.095, volume pace 4.7x
-- NBM.V (NEO BATTERY MATERIALS LTD): +25.0% at 0.15, volume pace 3.16x
-- PER.V (PERUVIAN METALS CORP): +18.8% at 0.095, volume pace 0.52x
+- NBM.V (NEO BATTERY MATERIALS LTD): +25.0% at 0.15, volume pace 3.19x
+- PER.V (PERUVIAN METALS CORP): +25.0% at 0.1, volume pace 0.3x
+- CGM.V (CANADIAN GOLDFIELDS DISCOVERY C): +17.4% at 0.135, volume pace 1.22x
+- ADK.V (DIAGNOS INC.): +17.0% at 0.275, volume pace 1.77x
 - GPS.V (GREAT PLAINS METALS CORP): +14.8% at 0.155, volume pace 0.0x
-- ALTU.V (ALTURA ENERGY CORP): +13.3% at 0.085, volume pace 2.62x
+- ALTU.V (ALTURA ENERGY CORP): +13.3% at 0.085, volume pace 1.34x
 - ALX.V (ALEX METALS CORP): +13.2% at 0.43, volume pace 1.07x
-- GMV.V (GMV MINERALS INC.): +13.0% at 0.13, volume pace 1.9x
-- RUSH.V (CAROLINA RUSH CORPORATION): +12.5% at 0.045, volume pace 0.55x
 
 # TSX
 
@@ -88,7 +85,7 @@ Market: S&P/TSX Composite 35,471.63 on 2026-12-03 (day +0.2%, month -2.4%, year 
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- SNDY.TO (Sunday Lake Gold Corp.): +6.3% today at 1.35, last 30m +0.8%, volume pace 2.29x, rising since 2026-12-04T17:15:00+00:00
+- SNDY.TO (Sunday Lake Gold Corp.): +6.3% today at 1.35, last 30m +0.8%, volume pace 2.4x, rising since 2026-12-04T17:15:00+00:00
 
 ## TSX: top by relative volume at last close
 
@@ -105,13 +102,13 @@ Market: S&P/TSX Composite 35,471.63 on 2026-12-03 (day +0.2%, month -2.4%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- EDCU.TO (EDGE COPPER CORPORATION): +9.8% at 0.28, volume pace 1.73x
-- FT.TO (FORTUNE MNRL J): +7.1% at 0.075, volume pace 0.76x
-- SNDY.TO (Sunday Lake Gold Corp.): +6.3% at 1.35, volume pace 2.29x
-- HSTR.TO (HELIOSTAR METALS LTD): +5.3% at 2.56, volume pace 1.17x
-- MAXQ.TO (Maritime Launch Services Inc.): +5.3% at 0.395, volume pace 1.37x
+- EDCU.TO (EDGE COPPER CORPORATION): +9.8% at 0.28, volume pace 1.53x
+- S.TO (SHERRITT INTL RV): +6.4% at 0.25, volume pace 0.64x
+- SNDY.TO (Sunday Lake Gold Corp.): +6.3% at 1.35, volume pace 2.4x
 - IMP.TO (INTERMAP TECHNOLOGIES CORPORATI): +5.3% at 0.6, volume pace 25.88x
 - NEXT.TO (NEXTSOURCE MATERIALS INC): +5.0% at 0.21, volume pace 1.03x
-- WILD.TO (WILDBRAIN LTD): +4.8% at 1.32, volume pace 0.48x
-- MDNA.TO (MEDICENNA THERAPEUTICS CORP): +4.8% at 0.22, volume pace 0.13x
+- GAU.TO (GALIANO GOLD INC): +4.7% at 3.15, volume pace 0.76x
 - PDI.TO (PDI GOLD LIMITED): +4.6% at 4.3, volume pace 1.47x
+- CFF.TO (CONIFEX TIMBER INC): +4.5% at 0.115, volume pace 0.04x
+- HSTR.TO (HELIOSTAR METALS LTD): +4.5% at 2.54, volume pace 1.67x
+- DBO.TO (DBOX TECHNOLOGIES INC): +4.3% at 0.96, volume pace 0.53x
