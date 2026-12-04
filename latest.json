@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T13:01-07:00",
+ "generated": "2026-12-04T13:31-07:00",
  "last_close_day": "2026-12-03",
  "tracked": 736,
  "tracked_by_market": {
@@ -475,8 +475,19 @@
    "added": "2026-10-10"
   }
  ],
- "live_as_of": "2026-12-04T20:05:00+00:00",
+ "live_as_of": "2026-12-04T20:35:00+00:00",
  "rising": [
+  {
+   "ticker": "SUM.V",
+   "name": "SUMMIT ROYALTIES LTD",
+   "as_of": "2026-12-04T20:30:00+00:00",
+   "last": 1.26,
+   "pct_day": 10.53,
+   "pct_30m": 5.88,
+   "volume_pace": 2.29,
+   "rising": true,
+   "rising_since": "2026-12-04T20:20:00+00:00"
+  },
   {
    "ticker": "LGC.V",
    "name": "LAVRAS GOLD CORP",
@@ -489,48 +500,48 @@
    "rising_since": "2026-12-04T19:40:00+00:00"
   },
   {
-   "ticker": "EMPR.V",
-   "name": "EMPRESS ROYALTY CORP",
-   "as_of": "2026-12-04T19:25:00+00:00",
-   "last": 0.94,
-   "pct_day": 6.82,
-   "pct_30m": 6.82,
-   "volume_pace": 1.92,
+   "ticker": "CADY.TO",
+   "name": "CADILLAC MINES CORPORATION",
+   "as_of": "2026-12-04T20:30:00+00:00",
+   "last": 4.34,
+   "pct_day": 4.33,
+   "pct_30m": 3.09,
+   "volume_pace": 2.33,
    "rising": true,
-   "rising_since": "2026-12-04T19:25:00+00:00"
+   "rising_since": "2026-12-04T20:20:00+00:00"
   },
   {
-   "ticker": "NIM.V",
-   "name": "NICOLA MINING INC",
-   "as_of": "2026-12-04T17:15:00+00:00",
-   "last": 0.56,
-   "pct_day": 5.66,
-   "pct_30m": 3.7,
-   "volume_pace": 2.92,
+   "ticker": "AZM.V",
+   "name": "Azimut Exploration Inc.",
+   "as_of": "2026-12-04T20:30:00+00:00",
+   "last": 0.365,
+   "pct_day": 4.29,
+   "pct_30m": 1.39,
+   "volume_pace": 2.84,
    "rising": true,
-   "rising_since": "2026-12-04T17:15:00+00:00"
+   "rising_since": "2026-12-04T20:10:00+00:00"
   },
   {
-   "ticker": "APGO.V",
-   "name": "APOLLO SILVER CORP",
-   "as_of": "2026-12-04T19:55:00+00:00",
-   "last": 1.74,
-   "pct_day": 4.19,
-   "pct_30m": 0.58,
-   "volume_pace": 1.99,
+   "ticker": "ANRG.TO",
+   "name": "ANAERGIA INC",
+   "as_of": "2026-12-04T20:30:00+00:00",
+   "last": 2.03,
+   "pct_day": 4.1,
+   "pct_30m": 1.5,
+   "volume_pace": 10.03,
    "rising": true,
-   "rising_since": "2026-12-04T19:55:00+00:00"
+   "rising_since": "2026-12-04T20:20:00+00:00"
   },
   {
-   "ticker": "CEMX.TO",
-   "name": "CEMATRIX",
-   "as_of": "2026-12-04T18:50:00+00:00",
-   "last": 0.43,
-   "pct_day": 3.61,
-   "pct_30m": 1.18,
-   "volume_pace": 1.97,
+   "ticker": "TGOL.V",
+   "name": "THUNDER GOLD CORP",
+   "as_of": "2026-12-04T20:15:00+00:00",
+   "last": 0.145,
+   "pct_day": 3.57,
+   "pct_30m": 3.57,
+   "volume_pace": 2.26,
    "rising": true,
-   "rising_since": "2026-12-04T18:50:00+00:00"
+   "rising_since": "2026-12-04T20:15:00+00:00"
   }
  ],
  "top_gainers_today": [
@@ -548,11 +559,11 @@
   {
    "ticker": "LXE.V",
    "name": "LATIN EXPLORE INC",
-   "as_of": "2026-12-04T19:10:00+00:00",
+   "as_of": "2026-12-04T20:25:00+00:00",
    "last": 0.23,
    "pct_day": 35.29,
-   "pct_30m": 31.43,
-   "volume_pace": 0.1,
+   "pct_30m": 0.0,
+   "volume_pace": 0.21,
    "rising": false,
    "rising_since": null
   },
@@ -570,11 +581,11 @@
   {
    "ticker": "GPS.V",
    "name": "GREAT PLAINS METALS CORP",
-   "as_of": "2026-12-04T19:25:00+00:00",
+   "as_of": "2026-12-04T20:15:00+00:00",
    "last": 0.18,
    "pct_day": 33.33,
-   "pct_30m": 16.13,
-   "volume_pace": 0.53,
+   "pct_30m": 0.0,
+   "volume_pace": 0.5,
    "rising": false,
    "rising_since": null
   },
@@ -601,24 +612,13 @@
    "rising_since": null
   },
   {
-   "ticker": "PER.V",
-   "name": "PERUVIAN METALS CORP",
-   "as_of": "2026-12-04T18:25:00+00:00",
-   "last": 0.1,
-   "pct_day": 25.0,
-   "pct_30m": 5.26,
-   "volume_pace": 0.4,
-   "rising": false,
-   "rising_since": null
-  },
-  {
    "ticker": "ADK.V",
    "name": "DIAGNOS INC.",
-   "as_of": "2026-12-04T19:25:00+00:00",
-   "last": 0.29,
-   "pct_day": 23.4,
-   "pct_30m": 3.57,
-   "volume_pace": 2.27,
+   "as_of": "2026-12-04T20:25:00+00:00",
+   "last": 0.28,
+   "pct_day": 19.15,
+   "pct_30m": -3.45,
+   "volume_pace": 1.94,
    "rising": false,
    "rising_since": null
   },
@@ -630,6 +630,17 @@
    "pct_day": 19.05,
    "pct_30m": 19.05,
    "volume_pace": 1.35,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "PER.V",
+   "name": "PERUVIAN METALS CORP",
+   "as_of": "2026-12-04T20:25:00+00:00",
+   "last": 0.095,
+   "pct_day": 18.75,
+   "pct_30m": -5.0,
+   "volume_pace": 0.26,
    "rising": false,
    "rising_since": null
   },
@@ -647,33 +658,44 @@
   {
    "ticker": "BYL.TO",
    "name": "BAYLIN TECHNOLOGIES INC",
-   "as_of": "2026-12-04T19:55:00+00:00",
+   "as_of": "2026-12-04T20:05:00+00:00",
    "last": 0.13,
    "pct_day": 18.18,
    "pct_30m": 8.33,
-   "volume_pace": 0.28,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "PDI.TO",
-   "name": "PDI GOLD LIMITED",
-   "as_of": "2026-12-04T20:00:00+00:00",
-   "last": 4.44,
-   "pct_day": 8.03,
-   "pct_30m": 0.91,
-   "volume_pace": 0.77,
+   "volume_pace": 0.34,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "SNDY.TO",
    "name": "Sunday Lake Gold Corp.",
-   "as_of": "2026-12-04T19:40:00+00:00",
+   "as_of": "2026-12-04T20:25:00+00:00",
    "last": 1.37,
    "pct_day": 7.87,
-   "pct_30m": -0.72,
-   "volume_pace": 1.87,
+   "pct_30m": 0.0,
+   "volume_pace": 1.63,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "PDI.TO",
+   "name": "PDI GOLD LIMITED",
+   "as_of": "2026-12-04T20:15:00+00:00",
+   "last": 4.43,
+   "pct_day": 7.79,
+   "pct_30m": 0.68,
+   "volume_pace": 0.78,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "S.TO",
+   "name": "SHERRITT INTL RV",
+   "as_of": "2026-12-04T20:35:00+00:00",
+   "last": 0.25,
+   "pct_day": 6.38,
+   "pct_30m": 2.04,
+   "volume_pace": 1.14,
    "rising": false,
    "rising_since": null
   },
@@ -689,46 +711,13 @@
    "rising_since": null
   },
   {
-   "ticker": "DBO.TO",
-   "name": "DBOX TECHNOLOGIES INC",
-   "as_of": "2026-12-04T20:00:00+00:00",
-   "last": 0.97,
-   "pct_day": 5.43,
-   "pct_30m": 1.04,
-   "volume_pace": 0.42,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "HSTR.TO",
-   "name": "HELIOSTAR METALS LTD",
-   "as_of": "2026-12-04T20:00:00+00:00",
-   "last": 2.56,
-   "pct_day": 5.35,
-   "pct_30m": 0.59,
-   "volume_pace": 1.34,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "ELO.TO",
-   "name": "ELORO RESOURCES LTD",
-   "as_of": "2026-12-04T20:00:00+00:00",
-   "last": 1.4,
-   "pct_day": 5.26,
-   "pct_30m": -0.71,
-   "volume_pace": 0.35,
-   "rising": false,
-   "rising_since": null
-  },
-  {
    "ticker": "IMP.TO",
    "name": "INTERMAP TECHNOLOGIES CORPORATI",
-   "as_of": "2026-12-04T20:00:00+00:00",
+   "as_of": "2026-12-04T20:30:00+00:00",
    "last": 0.6,
    "pct_day": 5.26,
    "pct_30m": 0.0,
-   "volume_pace": 14.08,
+   "volume_pace": 12.92,
    "rising": false,
    "rising_since": null
   },
@@ -744,13 +733,35 @@
    "rising_since": null
   },
   {
-   "ticker": "TALA.TO",
-   "name": "TALAMORE MINING CORP",
-   "as_of": "2026-12-04T20:00:00+00:00",
-   "last": 5.88,
-   "pct_day": 4.81,
-   "pct_30m": 0.51,
-   "volume_pace": 0.29,
+   "ticker": "MDNA.TO",
+   "name": "MEDICENNA THERAPEUTICS CORP",
+   "as_of": "2026-12-04T20:25:00+00:00",
+   "last": 0.22,
+   "pct_day": 4.76,
+   "pct_30m": 0.0,
+   "volume_pace": 0.11,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "SYZ.TO",
+   "name": "SYLOGIST LTD",
+   "as_of": "2026-12-04T19:45:00+00:00",
+   "last": 3.09,
+   "pct_day": 4.75,
+   "pct_30m": 0.98,
+   "volume_pace": 1.09,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "HSTR.TO",
+   "name": "HELIOSTAR METALS LTD",
+   "as_of": "2026-12-04T20:30:00+00:00",
+   "last": 2.545,
+   "pct_day": 4.73,
+   "pct_30m": -0.59,
+   "volume_pace": 1.3,
    "rising": false,
    "rising_since": null
   }
@@ -1352,9 +1363,9 @@
    "ma200": 930.52,
    "above_ma200": false,
    "live": {
-    "as_of": "2026-12-04T20:05:00+00:00",
-    "last": 773.17,
-    "pct_day": -0.13
+    "as_of": "2026-12-04T20:35:00+00:00",
+    "last": 769.79,
+    "pct_day": -0.57
    }
   },
   "^GSPTSE": {
@@ -1953,9 +1964,9 @@
    "ma200": 34867.32,
    "above_ma200": true,
    "live": {
-    "as_of": "2026-12-04T20:05:00+00:00",
-    "last": 35469.89,
-    "pct_day": -0.0
+    "as_of": "2026-12-04T20:35:00+00:00",
+    "last": 35444.45,
+    "pct_day": -0.08
    }
   }
  },
