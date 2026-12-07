@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T08:31-07:00",
+ "generated": "2026-12-07T09:01-07:00",
  "last_close_day": "2026-12-04",
  "tracked": 737,
  "tracked_by_market": {
@@ -430,27 +430,16 @@
    "added": "2026-10-14"
   }
  ],
- "live_as_of": "2026-12-07T15:35:00+00:00",
+ "live_as_of": "2026-12-07T16:05:00+00:00",
  "rising": [
-  {
-   "ticker": "GG.V",
-   "name": "GOLCONDA GOLD LTD",
-   "as_of": "2026-12-07T15:30:00+00:00",
-   "last": 2.23,
-   "pct_day": 21.86,
-   "pct_30m": 1.59,
-   "volume_pace": 1.59,
-   "rising": true,
-   "rising_since": "2026-12-07T14:45:00+00:00"
-  },
   {
    "ticker": "PCRX.V",
    "name": "PHARMACORP RX INC",
-   "as_of": "2026-12-07T15:35:00+00:00",
-   "last": 0.46,
-   "pct_day": 10.84,
-   "pct_30m": 2.22,
-   "volume_pace": 76.53,
+   "as_of": "2026-12-07T16:00:00+00:00",
+   "last": 0.465,
+   "pct_day": 12.05,
+   "pct_30m": 1.09,
+   "volume_pace": 55.36,
    "rising": true,
    "rising_since": "2026-12-07T14:50:00+00:00"
   },
@@ -461,53 +450,64 @@
    "last": 0.12,
    "pct_day": 9.09,
    "pct_30m": 9.09,
-   "volume_pace": 17.95,
+   "volume_pace": 18.91,
    "rising": true,
    "rising_since": "2026-12-07T15:25:00+00:00"
   },
   {
-   "ticker": "SERV.V",
-   "name": "ELEVATE SERVICE GROUP INC",
-   "as_of": "2026-12-07T14:55:00+00:00",
-   "last": 2.51,
-   "pct_day": 5.46,
-   "pct_30m": 5.02,
-   "volume_pace": 6.16,
+   "ticker": "RDU.V",
+   "name": "RADIUS GOLD INC.",
+   "as_of": "2026-12-07T16:00:00+00:00",
+   "last": 0.3,
+   "pct_day": 7.14,
+   "pct_30m": 3.45,
+   "volume_pace": 2.57,
    "rising": true,
-   "rising_since": "2026-12-07T14:45:00+00:00"
+   "rising_since": "2026-12-07T15:45:00+00:00"
+  },
+  {
+   "ticker": "XLY.TO",
+   "name": "AUXLY CANNABIS GROUP INC",
+   "as_of": "2026-12-07T16:00:00+00:00",
+   "last": 4.2,
+   "pct_day": 3.45,
+   "pct_30m": 1.69,
+   "volume_pace": 1.95,
+   "rising": true,
+   "rising_since": "2026-12-07T16:00:00+00:00"
+  },
+  {
+   "ticker": "WGO.V",
+   "name": "WHITE GOLD CORP",
+   "as_of": "2026-12-07T16:00:00+00:00",
+   "last": 1.375,
+   "pct_day": 3.38,
+   "pct_30m": 0.36,
+   "volume_pace": 2.46,
+   "rising": true,
+   "rising_since": "2026-12-07T15:45:00+00:00"
   }
  ],
  "top_gainers_today": [
   {
    "ticker": "GG.V",
    "name": "GOLCONDA GOLD LTD",
-   "as_of": "2026-12-07T15:30:00+00:00",
+   "as_of": "2026-12-07T16:00:00+00:00",
    "last": 2.23,
    "pct_day": 21.86,
-   "pct_30m": 1.59,
-   "volume_pace": 1.59,
-   "rising": true,
-   "rising_since": "2026-12-07T14:45:00+00:00"
-  },
-  {
-   "ticker": "LMS.V",
-   "name": "LATIN METALS INC",
-   "as_of": "2026-12-07T15:05:00+00:00",
-   "last": 0.225,
-   "pct_day": 18.42,
-   "pct_30m": 12.5,
-   "volume_pace": 1.73,
+   "pct_30m": 0.0,
+   "volume_pace": 1.18,
    "rising": false,
    "rising_since": null
   },
   {
-   "ticker": "NBM.V",
-   "name": "NEO BATTERY MATERIALS LTD",
-   "as_of": "2026-12-07T15:20:00+00:00",
-   "last": 0.16,
-   "pct_day": 14.29,
-   "pct_30m": -8.57,
-   "volume_pace": 17.16,
+   "ticker": "LMS.V",
+   "name": "LATIN METALS INC",
+   "as_of": "2026-12-07T15:40:00+00:00",
+   "last": 0.225,
+   "pct_day": 18.42,
+   "pct_30m": 0.0,
+   "volume_pace": 2.32,
    "rising": false,
    "rising_since": null
   },
@@ -523,6 +523,17 @@
    "rising_since": null
   },
   {
+   "ticker": "PRG.V",
+   "name": "PRECIPITATE GOLD CORP",
+   "as_of": "2026-12-07T15:55:00+00:00",
+   "last": 0.125,
+   "pct_day": 13.64,
+   "pct_30m": 4.17,
+   "volume_pace": 0.39,
+   "rising": false,
+   "rising_since": null
+  },
+  {
    "ticker": "EMR.V",
    "name": "EMERGENT METALS CORP",
    "as_of": "2026-12-07T15:00:00+00:00",
@@ -530,6 +541,28 @@
    "pct_day": 12.5,
    "pct_30m": 0.0,
    "volume_pace": 0.0,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "PCRX.V",
+   "name": "PHARMACORP RX INC",
+   "as_of": "2026-12-07T16:00:00+00:00",
+   "last": 0.465,
+   "pct_day": 12.05,
+   "pct_30m": 1.09,
+   "volume_pace": 55.36,
+   "rising": true,
+   "rising_since": "2026-12-07T14:50:00+00:00"
+  },
+  {
+   "ticker": "FRLX.V",
+   "name": "Feral X Systems Inc.",
+   "as_of": "2026-12-07T16:00:00+00:00",
+   "last": 0.56,
+   "pct_day": 12.0,
+   "pct_30m": 3.7,
+   "volume_pace": 2.02,
    "rising": false,
    "rising_since": null
   },
@@ -543,17 +576,6 @@
    "volume_pace": 0.0,
    "rising": false,
    "rising_since": null
-  },
-  {
-   "ticker": "PCRX.V",
-   "name": "PHARMACORP RX INC",
-   "as_of": "2026-12-07T15:35:00+00:00",
-   "last": 0.46,
-   "pct_day": 10.84,
-   "pct_30m": 2.22,
-   "volume_pace": 76.53,
-   "rising": true,
-   "rising_since": "2026-12-07T14:50:00+00:00"
   },
   {
    "ticker": "SRL.V",
@@ -578,24 +600,13 @@
    "rising_since": null
   },
   {
-   "ticker": "GPUS.V",
-   "name": "ALSET AI VENTURES INC",
-   "as_of": "2026-12-07T15:30:00+00:00",
-   "last": 0.17,
-   "pct_day": 9.68,
-   "pct_30m": 17.24,
-   "volume_pace": 1.97,
-   "rising": false,
-   "rising_since": null
-  },
-  {
    "ticker": "LUC.TO",
    "name": "LUCARA DIAMOND CORP",
    "as_of": "2026-12-07T15:30:00+00:00",
    "last": 0.12,
    "pct_day": 9.09,
    "pct_30m": 9.09,
-   "volume_pace": 17.95,
+   "volume_pace": 18.91,
    "rising": true,
    "rising_since": "2026-12-07T15:25:00+00:00"
   },
@@ -611,13 +622,24 @@
    "rising_since": null
   },
   {
+   "ticker": "COPR.TO",
+   "name": "COPPERNICO METALS INC",
+   "as_of": "2026-12-07T15:40:00+00:00",
+   "last": 0.25,
+   "pct_day": 6.38,
+   "pct_30m": 2.04,
+   "volume_pace": 0.05,
+   "rising": false,
+   "rising_since": null
+  },
+  {
    "ticker": "PYR.TO",
    "name": "PYROGENESIS INC",
    "as_of": "2026-12-07T15:30:00+00:00",
    "last": 0.17,
    "pct_day": 6.25,
    "pct_30m": 3.03,
-   "volume_pace": 0.84,
+   "volume_pace": 0.85,
    "rising": false,
    "rising_since": null
   },
@@ -644,57 +666,46 @@
    "rising_since": null
   },
   {
-   "ticker": "COPR.TO",
-   "name": "COPPERNICO METALS INC",
-   "as_of": "2026-12-07T14:40:00+00:00",
-   "last": 0.245,
-   "pct_day": 4.26,
-   "pct_30m": 2.08,
-   "volume_pace": 0.06,
-   "rising": false,
-   "rising_since": null
-  },
-  {
    "ticker": "SLVR.TO",
    "name": "SILVER TIGER METALS INC",
-   "as_of": "2026-12-07T15:30:00+00:00",
-   "last": 0.705,
-   "pct_day": 3.68,
+   "as_of": "2026-12-07T16:00:00+00:00",
+   "last": 0.71,
+   "pct_day": 4.41,
    "pct_30m": 0.71,
-   "volume_pace": 0.43,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "CIA.TO",
-   "name": "CHAMPION IRON LIMITED",
-   "as_of": "2026-12-07T15:35:00+00:00",
-   "last": 1.83,
-   "pct_day": 3.39,
-   "pct_30m": 1.95,
-   "volume_pace": 1.47,
+   "volume_pace": 0.31,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "DND.TO",
    "name": "DYE AND DURHAM LIMITED",
-   "as_of": "2026-12-07T15:30:00+00:00",
-   "last": 1.56,
-   "pct_day": 3.31,
-   "pct_30m": 4.7,
-   "volume_pace": 1.08,
+   "as_of": "2026-12-07T16:05:00+00:00",
+   "last": 1.565,
+   "pct_day": 3.64,
+   "pct_30m": -1.57,
+   "volume_pace": 1.03,
    "rising": false,
    "rising_since": null
   },
   {
-   "ticker": "FF.TO",
-   "name": "FIRST MINING GOLD CORP",
-   "as_of": "2026-12-07T15:30:00+00:00",
-   "last": 0.66,
-   "pct_day": 3.13,
-   "pct_30m": 0.76,
-   "volume_pace": 0.96,
+   "ticker": "XLY.TO",
+   "name": "AUXLY CANNABIS GROUP INC",
+   "as_of": "2026-12-07T16:00:00+00:00",
+   "last": 4.2,
+   "pct_day": 3.45,
+   "pct_30m": 1.69,
+   "volume_pace": 1.95,
+   "rising": true,
+   "rising_since": "2026-12-07T16:00:00+00:00"
+  },
+  {
+   "ticker": "CIA.TO",
+   "name": "CHAMPION IRON LIMITED",
+   "as_of": "2026-12-07T16:00:00+00:00",
+   "last": 1.83,
+   "pct_day": 3.39,
+   "pct_30m": -0.27,
+   "volume_pace": 1.64,
    "rising": false,
    "rising_since": null
   }
@@ -1296,9 +1307,9 @@
    "ma200": 929.27,
    "above_ma200": false,
    "live": {
-    "as_of": "2026-12-07T15:35:00+00:00",
-    "last": 761.48,
-    "pct_day": -0.88
+    "as_of": "2026-12-07T16:05:00+00:00",
+    "last": 761.19,
+    "pct_day": -0.91
    }
   },
   "^GSPTSE": {
@@ -1897,9 +1908,9 @@
    "ma200": 34876.64,
    "above_ma200": true,
    "live": {
-    "as_of": "2026-12-07T15:35:00+00:00",
-    "last": 35505.47,
-    "pct_day": 0.13
+    "as_of": "2026-12-07T16:05:00+00:00",
+    "last": 35412.84,
+    "pct_day": -0.13
    }
   }
  },
