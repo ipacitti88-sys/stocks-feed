@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T11:01-07:00",
+ "generated": "2026-12-07T11:31-07:00",
  "last_close_day": "2026-12-04",
  "tracked": 737,
  "tracked_by_market": {
@@ -430,18 +430,29 @@
    "added": "2026-10-14"
   }
  ],
- "live_as_of": "2026-12-07T18:05:00+00:00",
+ "live_as_of": "2026-12-07T18:35:00+00:00",
  "rising": [
   {
    "ticker": "QNC.V",
    "name": "QUANTUM EMOTION CORP",
-   "as_of": "2026-12-07T18:00:00+00:00",
-   "last": 2.4,
-   "pct_day": 7.14,
-   "pct_30m": 1.69,
-   "volume_pace": 4.59,
+   "as_of": "2026-12-07T18:35:00+00:00",
+   "last": 2.43,
+   "pct_day": 8.48,
+   "pct_30m": 2.1,
+   "volume_pace": 4.05,
    "rising": true,
    "rising_since": "2026-12-07T17:55:00+00:00"
+  },
+  {
+   "ticker": "OML.V",
+   "name": "OMNI-LITE INDUSTRIES CANADA INC",
+   "as_of": "2026-12-07T18:05:00+00:00",
+   "last": 3.82,
+   "pct_day": 6.11,
+   "pct_30m": 1.6,
+   "volume_pace": 5.12,
+   "rising": true,
+   "rising_since": "2026-12-07T18:05:00+00:00"
   },
   {
    "ticker": "COV.V",
@@ -450,12 +461,23 @@
    "last": 4.1,
    "pct_day": 4.06,
    "pct_30m": 3.54,
-   "volume_pace": 2.52,
+   "volume_pace": 2.57,
    "rising": true,
    "rising_since": "2026-12-07T18:00:00+00:00"
   }
  ],
  "top_gainers_today": [
+  {
+   "ticker": "MANU.V",
+   "name": "MANHATTAN URANIUM DISCOVERY COR",
+   "as_of": "2026-12-07T18:20:00+00:00",
+   "last": 0.14,
+   "pct_day": 33.33,
+   "pct_30m": 33.33,
+   "volume_pace": 1.99,
+   "rising": false,
+   "rising_since": null
+  },
   {
    "ticker": "DYG.V",
    "name": "DYNASTY GOLD CORP.",
@@ -470,11 +492,11 @@
   {
    "ticker": "GG.V",
    "name": "GOLCONDA GOLD LTD",
-   "as_of": "2026-12-07T17:55:00+00:00",
-   "last": 2.18,
-   "pct_day": 19.13,
-   "pct_30m": -1.8,
-   "volume_pace": 4.58,
+   "as_of": "2026-12-07T18:30:00+00:00",
+   "last": 2.17,
+   "pct_day": 18.58,
+   "pct_30m": -0.46,
+   "volume_pace": 3.92,
    "rising": false,
    "rising_since": null
   },
@@ -486,6 +508,17 @@
    "pct_day": 18.42,
    "pct_30m": 0.0,
    "volume_pace": 2.32,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "MCI.V",
+   "name": "MINNOVA CORP",
+   "as_of": "2026-12-07T18:15:00+00:00",
+   "last": 0.135,
+   "pct_day": 17.39,
+   "pct_30m": 3.85,
+   "volume_pace": 0.83,
    "rising": false,
    "rising_since": null
   },
@@ -503,22 +536,11 @@
   {
    "ticker": "RDU.V",
    "name": "RADIUS GOLD INC.",
-   "as_of": "2026-12-07T17:55:00+00:00",
-   "last": 0.325,
-   "pct_day": 16.07,
-   "pct_30m": 0.0,
-   "volume_pace": 1.93,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "NBVA.V",
-   "name": "NUBEVA TECHNOLOGIES LTD",
-   "as_of": "2026-12-07T17:35:00+00:00",
-   "last": 0.2,
+   "as_of": "2026-12-07T18:30:00+00:00",
+   "last": 0.32,
    "pct_day": 14.29,
-   "pct_30m": 5.26,
-   "volume_pace": 4.22,
+   "pct_30m": -1.54,
+   "volume_pace": 1.73,
    "rising": false,
    "rising_since": null
   },
@@ -547,33 +569,22 @@
   {
    "ticker": "PRG.V",
    "name": "PRECIPITATE GOLD CORP",
-   "as_of": "2026-12-07T18:05:00+00:00",
+   "as_of": "2026-12-07T18:35:00+00:00",
    "last": 0.125,
    "pct_day": 13.64,
    "pct_30m": 0.0,
-   "volume_pace": 1.72,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "MCI.V",
-   "name": "MINNOVA CORP",
-   "as_of": "2026-12-07T17:10:00+00:00",
-   "last": 0.13,
-   "pct_day": 13.04,
-   "pct_30m": -3.7,
-   "volume_pace": 1.11,
+   "volume_pace": 1.67,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "LUC.TO",
    "name": "LUCARA DIAMOND CORP",
-   "as_of": "2026-12-07T17:50:00+00:00",
+   "as_of": "2026-12-07T18:10:00+00:00",
    "last": 0.125,
    "pct_day": 13.64,
    "pct_30m": 0.0,
-   "volume_pace": 9.66,
+   "volume_pace": 9.35,
    "rising": false,
    "rising_since": null
   },
@@ -595,7 +606,7 @@
    "last": 0.075,
    "pct_day": 7.14,
    "pct_30m": 7.14,
-   "volume_pace": 3.2,
+   "volume_pace": 3.27,
    "rising": false,
    "rising_since": null
   },
@@ -613,11 +624,11 @@
   {
    "ticker": "GCU.TO",
    "name": "GUNNISON COPPER CORP",
-   "as_of": "2026-12-07T18:00:00+00:00",
+   "as_of": "2026-12-07T18:30:00+00:00",
    "last": 0.33,
    "pct_day": 6.45,
    "pct_30m": 0.0,
-   "volume_pace": 0.45,
+   "volume_pace": 0.41,
    "rising": false,
    "rising_since": null
   },
@@ -644,6 +655,17 @@
    "rising_since": null
   },
   {
+   "ticker": "DND.TO",
+   "name": "DYE AND DURHAM LIMITED",
+   "as_of": "2026-12-07T18:25:00+00:00",
+   "last": 1.585,
+   "pct_day": 4.97,
+   "pct_30m": -0.31,
+   "volume_pace": 0.83,
+   "rising": false,
+   "rising_since": null
+  },
+  {
    "ticker": "NANO.TO",
    "name": "NANO ONE MATERIALS CORP",
    "as_of": "2026-12-07T17:10:00+00:00",
@@ -661,18 +683,7 @@
    "last": 0.245,
    "pct_day": 4.26,
    "pct_30m": 0.0,
-   "volume_pace": 0.29,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "CIA.TO",
-   "name": "CHAMPION IRON LIMITED",
-   "as_of": "2026-12-07T18:00:00+00:00",
-   "last": 1.845,
-   "pct_day": 4.24,
-   "pct_30m": 0.0,
-   "volume_pace": 3.35,
+   "volume_pace": 0.3,
    "rising": false,
    "rising_since": null
   }
@@ -1274,9 +1285,9 @@
    "ma200": 929.27,
    "above_ma200": false,
    "live": {
-    "as_of": "2026-12-07T18:05:00+00:00",
-    "last": 757.76,
-    "pct_day": -1.36
+    "as_of": "2026-12-07T18:35:00+00:00",
+    "last": 758.35,
+    "pct_day": -1.28
    }
   },
   "^GSPTSE": {
@@ -1875,9 +1886,9 @@
    "ma200": 34876.64,
    "above_ma200": true,
    "live": {
-    "as_of": "2026-12-07T18:05:00+00:00",
-    "last": 35290.83,
-    "pct_day": -0.47
+    "as_of": "2026-12-07T18:35:00+00:00",
+    "last": 35325.87,
+    "pct_day": -0.37
    }
   }
  },
