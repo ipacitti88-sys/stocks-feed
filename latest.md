@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-07T08:01-07:00
+# Stock feed — 2026-12-07T08:31-07:00
 
-Tracking 737 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-04. Intraday data as of: 2026-12-07T15:05:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 737 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-04. Intraday data as of: 2026-12-07T15:35:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 768.21 on 2026-12-04 (day -0.8%, month -4.7%, year -18.5%, downtrend); live -0.5% at 15:05
-Market: S&P/TSX Composite 35,458.83 on 2026-12-04 (day -0.0%, month -0.4%, year +13.8%, uptrend); live +0.5% at 15:05
+Market: S&P/TSX Venture Composite 768.21 on 2026-12-04 (day -0.8%, month -4.7%, year -18.5%, downtrend); live -0.9% at 15:35
+Market: S&P/TSX Composite 35,458.83 on 2026-12-04 (day -0.0%, month -0.4%, year +13.8%, uptrend); live +0.1% at 15:35
 
 # TSX Venture
 
@@ -33,12 +33,9 @@ Market: S&P/TSX Composite 35,458.83 on 2026-12-04 (day -0.0%, month -0.4%, year 
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- GG.V (GOLCONDA GOLD LTD): +19.9% today at 2.195, last 30m +10.3%, volume pace 2.44x, rising since 2026-12-07T14:45:00+00:00
-- PCRX.V (PHARMACORP RX INC): +7.2% today at 0.445, last 30m +6.0%, volume pace 83.31x, rising since 2026-12-07T14:50:00+00:00
-- TUF.V (HONEY BADGER SILVER INC): +7.1% today at 0.68, last 30m +6.2%, volume pace 2.24x, rising since 2026-12-07T14:55:00+00:00
-- SERV.V (ELEVATE SERVICE GROUP INC): +5.5% today at 2.51, last 30m +5.0%, volume pace 5.34x, rising since 2026-12-07T14:45:00+00:00
-- WGO.V (WHITE GOLD CORP): +5.3% today at 1.4, last 30m +0.7%, volume pace 6.09x, rising since 2026-12-07T14:55:00+00:00
-- MFG.V (MAYFAIR GOLD CORP): +3.7% today at 2.96, last 30m +2.1%, volume pace 1.82x, rising since 2026-12-07T14:55:00+00:00
+- GG.V (GOLCONDA GOLD LTD): +21.9% today at 2.23, last 30m +1.6%, volume pace 1.59x, rising since 2026-12-07T14:45:00+00:00
+- PCRX.V (PHARMACORP RX INC): +10.8% today at 0.46, last 30m +2.2%, volume pace 76.53x, rising since 2026-12-07T14:50:00+00:00
+- SERV.V (ELEVATE SERVICE GROUP INC): +5.5% today at 2.51, last 30m +5.0%, volume pace 6.16x, rising since 2026-12-07T14:45:00+00:00
 
 ## TSX Venture: top by relative volume at last close
 
@@ -55,16 +52,16 @@ Market: S&P/TSX Composite 35,458.83 on 2026-12-04 (day -0.0%, month -0.4%, year 
 
 ## TSX Venture: top gainers in latest intraday pass
 
-- GG.V (GOLCONDA GOLD LTD): +19.9% at 2.195, volume pace 2.44x
-- LMS.V (LATIN METALS INC): +18.4% at 0.225, volume pace 0.66x
-- NBM.V (NEO BATTERY MATERIALS LTD): +17.9% at 0.165, volume pace 18.64x
+- GG.V (GOLCONDA GOLD LTD): +21.9% at 2.23, volume pace 1.59x
+- LMS.V (LATIN METALS INC): +18.4% at 0.225, volume pace 1.73x
+- NBM.V (NEO BATTERY MATERIALS LTD): +14.3% at 0.16, volume pace 17.16x
 - INXS.V (GOLDINXS MINING CORP): +14.3% at 0.08, volume pace 0.0x
+- EMR.V (EMERGENT METALS CORP): +12.5% at 0.045, volume pace 0.0x
 - LTNG.V (LIGHTNING RESOURCE CORP): +11.4% at 0.245, volume pace 0.0x
-- SRL.V (SALAZAR RESOURCES LIMITED): +10.2% at 0.325, volume pace 0.0x
-- GSP.V (GENSOURCE POTASH CORPORATION): +9.5% at 0.115, volume pace 0.0x
-- WIL.V (WILTON RESOURCES INC): +9.1% at 0.12, volume pace 0.0x
-- NBVA.V (NUBEVA TECHNOLOGIES LTD): +8.6% at 0.19, volume pace 0.0x
-- LITH.V (LITHIUM CHILE INC): +8.1% at 0.2, volume pace 0.0x
+- PCRX.V (PHARMACORP RX INC): +10.8% at 0.46, volume pace 76.53x
+- SRL.V (SALAZAR RESOURCES LIMITED): +10.2% at 0.325, volume pace 0.58x
+- TTG.V (TRANS CANADA GOLD CORP): +10.0% at 0.11, volume pace 0.0x
+- GPUS.V (ALSET AI VENTURES INC): +9.7% at 0.17, volume pace 1.97x
 
 # TSX
 
@@ -90,7 +87,7 @@ Market: S&P/TSX Composite 35,458.83 on 2026-12-04 (day -0.0%, month -0.4%, year 
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- TRX.TO (TRX GOLD CORPORATION): +5.8% today at 1.185, last 30m +3.0%, volume pace 4.15x, rising since 2026-12-07T14:45:00+00:00
+- LUC.TO (LUCARA DIAMOND CORP): +9.1% today at 0.12, last 30m +9.1%, volume pace 17.95x, rising since 2026-12-07T15:25:00+00:00
 
 ## TSX: top by relative volume at last close
 
@@ -107,13 +104,13 @@ Market: S&P/TSX Composite 35,458.83 on 2026-12-04 (day -0.0%, month -0.4%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- EDCU.TO (EDGE COPPER CORPORATION): +8.0% at 0.27, volume pace 0.48x
-- FT.TO (FORTUNE MNRL J): +7.1% at 0.075, volume pace 0.0x
-- TRX.TO (TRX GOLD CORPORATION): +5.8% at 1.185, volume pace 4.15x
-- CAML.TO (CENTRAL ASIA METALS PLC): +5.4% at 2.15, volume pace 0.0x
+- LUC.TO (LUCARA DIAMOND CORP): +9.1% at 0.12, volume pace 17.95x
+- EDCU.TO (EDGE COPPER CORPORATION): +8.0% at 0.27, volume pace 0.71x
+- PYR.TO (PYROGENESIS INC): +6.2% at 0.17, volume pace 0.84x
+- CAML.TO (CENTRAL ASIA METALS PLC): +5.4% at 2.15, volume pace 0.75x
+- PDI.TO (PDI GOLD LIMITED): +5.2% at 4.67, volume pace 0.13x
 - COPR.TO (COPPERNICO METALS INC): +4.3% at 0.245, volume pace 0.06x
-- WRN.TO (WESTERN COPPER AND GOLD CORP): +3.2% at 1.93, volume pace 1.21x
-- FF.TO (FIRST MINING GOLD CORP): +3.1% at 0.66, volume pace 1.03x
-- PYR.TO (PYROGENESIS INC): +3.1% at 0.165, volume pace 0.64x
-- BRC.TO (BLACKROCK SILVER CORP): +3.0% at 0.68, volume pace 0.44x
-- SLVR.TO (SILVER TIGER METALS INC): +2.9% at 0.7, volume pace 0.32x
+- SLVR.TO (SILVER TIGER METALS INC): +3.7% at 0.705, volume pace 0.43x
+- CIA.TO (CHAMPION IRON LIMITED): +3.4% at 1.83, volume pace 1.47x
+- DND.TO (DYE AND DURHAM LIMITED): +3.3% at 1.56, volume pace 1.08x
+- FF.TO (FIRST MINING GOLD CORP): +3.1% at 0.66, volume pace 0.96x
