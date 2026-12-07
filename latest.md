@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-07T10:31-07:00
+# Stock feed — 2026-12-07T11:01-07:00
 
-Tracking 737 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-04. Intraday data as of: 2026-12-07T17:35:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 737 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-04. Intraday data as of: 2026-12-07T18:05:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 768.21 on 2026-12-04 (day -0.8%, month -4.7%, year -18.5%, downtrend); live -1.3% at 17:35
-Market: S&P/TSX Composite 35,458.83 on 2026-12-04 (day -0.0%, month -0.4%, year +13.8%, uptrend); live -0.3% at 17:35
+Market: S&P/TSX Venture Composite 768.21 on 2026-12-04 (day -0.8%, month -4.7%, year -18.5%, downtrend); live -1.4% at 18:05
+Market: S&P/TSX Composite 35,458.83 on 2026-12-04 (day -0.0%, month -0.4%, year +13.8%, uptrend); live -0.5% at 18:05
 
 # TSX Venture
 
@@ -33,9 +33,8 @@ Market: S&P/TSX Composite 35,458.83 on 2026-12-04 (day -0.0%, month -0.4%, year 
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- GG.V (GOLCONDA GOLD LTD): +20.8% today at 2.21, last 30m +0.5%, volume pace 2.88x, rising since 2026-12-07T17:15:00+00:00
-- RDU.V (RADIUS GOLD INC.): +16.1% today at 0.325, last 30m +4.8%, volume pace 2.45x, rising since 2026-12-07T15:45:00+00:00
-- SERV.V (ELEVATE SERVICE GROUP INC): +5.5% today at 2.51, last 30m +0.4%, volume pace 1.78x, rising since 2026-12-07T17:05:00+00:00
+- QNC.V (QUANTUM EMOTION CORP): +7.1% today at 2.4, last 30m +1.7%, volume pace 4.59x, rising since 2026-12-07T17:55:00+00:00
+- COV.V (COVALON TECHNOLOGIES LTD): +4.1% today at 4.1, last 30m +3.5%, volume pace 2.52x, rising since 2026-12-07T18:00:00+00:00
 
 ## TSX Venture: top by relative volume at last close
 
@@ -52,16 +51,16 @@ Market: S&P/TSX Composite 35,458.83 on 2026-12-04 (day -0.0%, month -0.4%, year 
 
 ## TSX Venture: top gainers in latest intraday pass
 
-- GG.V (GOLCONDA GOLD LTD): +20.8% at 2.21, volume pace 2.88x
-- DYG.V (DYNASTY GOLD CORP.): +20.0% at 0.12, volume pace 0.63x
+- DYG.V (DYNASTY GOLD CORP.): +20.0% at 0.12, volume pace 0.71x
+- GG.V (GOLCONDA GOLD LTD): +19.1% at 2.18, volume pace 4.58x
 - LMS.V (LATIN METALS INC): +18.4% at 0.225, volume pace 2.32x
 - EXCL.V (EXCALIBUR METALS CORP): +16.7% at 0.07, volume pace 0.0x
-- RDU.V (RADIUS GOLD INC.): +16.1% at 0.325, volume pace 2.45x
+- RDU.V (RADIUS GOLD INC.): +16.1% at 0.325, volume pace 1.93x
+- NBVA.V (NUBEVA TECHNOLOGIES LTD): +14.3% at 0.2, volume pace 4.22x
 - INXS.V (GOLDINXS MINING CORP): +14.3% at 0.08, volume pace 0.0x
 - MHUB.V (MINEHUB TECHNOLOGIES INC): +14.3% at 0.28, volume pace 0.07x
-- PRG.V (PRECIPITATE GOLD CORP): +13.6% at 0.125, volume pace 1.0x
+- PRG.V (PRECIPITATE GOLD CORP): +13.6% at 0.125, volume pace 1.72x
 - MCI.V (MINNOVA CORP): +13.0% at 0.13, volume pace 1.11x
-- EXG.V (EXGEN RESOURCES INC): +12.5% at 0.09, volume pace 0.43x
 
 # TSX
 
@@ -87,7 +86,7 @@ Market: S&P/TSX Composite 35,458.83 on 2026-12-04 (day -0.0%, month -0.4%, year 
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- CIA.TO (CHAMPION IRON LIMITED): +4.2% today at 1.845, last 30m +0.3%, volume pace 3.89x, rising since 2026-12-07T17:30:00+00:00
+- none
 
 ## TSX: top by relative volume at last close
 
@@ -104,13 +103,13 @@ Market: S&P/TSX Composite 35,458.83 on 2026-12-04 (day -0.0%, month -0.4%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- FT.TO (FORTUNE MNRL J): +14.3% at 0.08, volume pace 2.53x
-- LUC.TO (LUCARA DIAMOND CORP): +13.6% at 0.125, volume pace 10.65x
-- EDCU.TO (EDGE COPPER CORPORATION): +8.0% at 0.27, volume pace 0.59x
-- DYA.TO (DYNACERT INC): +7.1% at 0.075, volume pace 0.0x
-- GCU.TO (GUNNISON COPPER CORP): +6.5% at 0.33, volume pace 0.44x
+- LUC.TO (LUCARA DIAMOND CORP): +13.6% at 0.125, volume pace 9.66x
+- EDCU.TO (EDGE COPPER CORPORATION): +10.0% at 0.275, volume pace 0.33x
+- FT.TO (FORTUNE MNRL J): +7.1% at 0.075, volume pace 3.2x
+- DYA.TO (DYNACERT INC): +7.1% at 0.075, volume pace 0.23x
+- GCU.TO (GUNNISON COPPER CORP): +6.5% at 0.33, volume pace 0.45x
 - PYR.TO (PYROGENESIS INC): +6.2% at 0.17, volume pace 0.85x
-- DND.TO (DYE AND DURHAM LIMITED): +6.0% at 1.6, volume pace 1.0x
 - CAML.TO (CENTRAL ASIA METALS PLC): +5.4% at 2.15, volume pace 0.75x
 - NANO.TO (NANO ONE MATERIALS CORP): +4.8% at 0.66, volume pace 1.58x
-- SLVR.TO (SILVER TIGER METALS INC): +4.4% at 0.71, volume pace 0.24x
+- COPR.TO (COPPERNICO METALS INC): +4.3% at 0.245, volume pace 0.29x
+- CIA.TO (CHAMPION IRON LIMITED): +4.2% at 1.845, volume pace 3.35x
