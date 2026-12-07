@@ -1,4 +1,4 @@
-# Stock feed — 2026-12-07T14:01-07:00
+# Stock feed — 2026-12-07T14:06-07:00
 
 Tracking 737 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-04. Intraday data as of: 2026-12-07T21:00:00+00:00 (Yahoo, ~15 min delayed).
 
@@ -36,6 +36,7 @@ Market: S&P/TSX Composite 35,458.83 on 2026-12-04 (day -0.0%, month -0.4%, year 
 - GG.V (GOLCONDA GOLD LTD): +25.7% today at 2.3, last 30m +4.5%, volume pace 2.66x, rising since 2026-12-07T20:30:00+00:00
 - COV.V (COVALON TECHNOLOGIES LTD): +5.8% today at 4.17, last 30m +0.5%, volume pace 2.57x, rising since 2026-12-07T18:00:00+00:00
 - SERV.V (ELEVATE SERVICE GROUP INC): +5.5% today at 2.51, last 30m +0.4%, volume pace 1.53x, rising since 2026-12-07T20:50:00+00:00
+- QNC.V (QUANTUM EMOTION CORP): +4.9% today at 2.35, last 30m +0.4%, volume pace 3.13x, rising since 2026-12-07T21:00:00+00:00
 
 ## TSX Venture: top by relative volume at last close
 
@@ -55,7 +56,7 @@ Market: S&P/TSX Composite 35,458.83 on 2026-12-04 (day -0.0%, month -0.4%, year 
 - MANU.V (MANHATTAN URANIUM DISCOVERY COR): +38.1% at 0.145, volume pace 2.44x
 - GG.V (GOLCONDA GOLD LTD): +25.7% at 2.3, volume pace 2.66x
 - DYG.V (DYNASTY GOLD CORP.): +25.0% at 0.125, volume pace 0.37x
-- OZ.V (VALKEA RESOURCES CORP): +20.0% at 0.33, volume pace 7.18x
+- OZ.V (VALKEA RESOURCES CORP): +20.0% at 0.33, volume pace 7.3x
 - RDU.V (RADIUS GOLD INC.): +14.3% at 0.32, volume pace 1.45x
 - INXS.V (GOLDINXS MINING CORP): +14.3% at 0.08, volume pace 0.0x
 - PRG.V (PRECIPITATE GOLD CORP): +13.6% at 0.125, volume pace 1.68x

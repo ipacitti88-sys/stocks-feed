@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T14:01-07:00",
+ "generated": "2026-12-07T14:06-07:00",
  "last_close_day": "2026-12-04",
  "tracked": 737,
  "tracked_by_market": {
@@ -464,6 +464,17 @@
    "volume_pace": 1.53,
    "rising": true,
    "rising_since": "2026-12-07T20:50:00+00:00"
+  },
+  {
+   "ticker": "QNC.V",
+   "name": "QUANTUM EMOTION CORP",
+   "as_of": "2026-12-07T21:00:00+00:00",
+   "last": 2.35,
+   "pct_day": 4.91,
+   "pct_30m": 0.43,
+   "volume_pace": 3.13,
+   "rising": true,
+   "rising_since": "2026-12-07T21:00:00+00:00"
   }
  ],
  "top_gainers_today": [
@@ -507,7 +518,7 @@
    "last": 0.33,
    "pct_day": 20.0,
    "pct_30m": 13.79,
-   "volume_pace": 7.18,
+   "volume_pace": 7.3,
    "rising": false,
    "rising_since": null
   },
