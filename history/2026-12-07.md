@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-07T09:31-07:00
+# Stock feed — 2026-12-07T10:01-07:00
 
-Tracking 737 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-04. Intraday data as of: 2026-12-07T16:35:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 737 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-04. Intraday data as of: 2026-12-07T17:05:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 768.21 on 2026-12-04 (day -0.8%, month -4.7%, year -18.5%, downtrend); live -1.0% at 16:35
-Market: S&P/TSX Composite 35,458.83 on 2026-12-04 (day -0.0%, month -0.4%, year +13.8%, uptrend); live -0.2% at 16:35
+Market: S&P/TSX Venture Composite 768.21 on 2026-12-04 (day -0.8%, month -4.7%, year -18.5%, downtrend); live -1.1% at 17:05
+Market: S&P/TSX Composite 35,458.83 on 2026-12-04 (day -0.0%, month -0.4%, year +13.8%, uptrend); live -0.2% at 17:05
 
 # TSX Venture
 
@@ -33,10 +33,9 @@ Market: S&P/TSX Composite 35,458.83 on 2026-12-04 (day -0.0%, month -0.4%, year 
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- PCRX.V (PHARMACORP RX INC): +12.1% today at 0.465, last 30m +1.1%, volume pace 45.38x, rising since 2026-12-07T14:50:00+00:00
-- RDU.V (RADIUS GOLD INC.): +10.7% today at 0.31, last 30m +3.3%, volume pace 2.26x, rising since 2026-12-07T15:45:00+00:00
-- OML.V (OMNI-LITE INDUSTRIES CANADA INC): +5.6% today at 3.8, last 30m +1.3%, volume pace 8.66x, rising since 2026-12-07T16:05:00+00:00
-- QNC.V (QUANTUM EMOTION CORP): +4.9% today at 2.35, last 30m +4.0%, volume pace 4.26x, rising since 2026-12-07T16:30:00+00:00
+- RDU.V (RADIUS GOLD INC.): +17.9% today at 0.33, last 30m +6.5%, volume pace 2.0x, rising since 2026-12-07T15:45:00+00:00
+- QNC.V (QUANTUM EMOTION CORP): +5.8% today at 2.37, last 30m +1.3%, volume pace 3.94x, rising since 2026-12-07T16:30:00+00:00
+- TUF.V (HONEY BADGER SILVER INC): +5.5% today at 0.67, last 30m +1.5%, volume pace 1.53x, rising since 2026-12-07T16:50:00+00:00
 - ROK.V (ROK RESOURCES INC): +3.3% today at 0.315, last 30m +1.6%, volume pace 1.53x, rising since 2026-12-07T16:05:00+00:00
 
 ## TSX Venture: top by relative volume at last close
@@ -54,16 +53,16 @@ Market: S&P/TSX Composite 35,458.83 on 2026-12-04 (day -0.0%, month -0.4%, year 
 
 ## TSX Venture: top gainers in latest intraday pass
 
-- GG.V (GOLCONDA GOLD LTD): +20.2% at 2.2, volume pace 1.03x
+- GG.V (GOLCONDA GOLD LTD): +20.2% at 2.2, volume pace 3.02x
+- DYG.V (DYNASTY GOLD CORP.): +20.0% at 0.12, volume pace 0.52x
 - LMS.V (LATIN METALS INC): +18.4% at 0.225, volume pace 2.32x
-- MCI.V (MINNOVA CORP): +17.4% at 0.135, volume pace 0.42x
+- RDU.V (RADIUS GOLD INC.): +17.9% at 0.33, volume pace 2.0x
 - EXCL.V (EXCALIBUR METALS CORP): +16.7% at 0.07, volume pace 0.0x
 - INXS.V (GOLDINXS MINING CORP): +14.3% at 0.08, volume pace 0.0x
-- PRG.V (PRECIPITATE GOLD CORP): +13.6% at 0.125, volume pace 0.69x
-- EMR.V (EMERGENT METALS CORP): +12.5% at 0.045, volume pace 0.0x
-- PCRX.V (PHARMACORP RX INC): +12.1% at 0.465, volume pace 45.38x
-- RDU.V (RADIUS GOLD INC.): +10.7% at 0.31, volume pace 2.26x
-- SRL.V (SALAZAR RESOURCES LIMITED): +10.2% at 0.325, volume pace 0.58x
+- MHUB.V (MINEHUB TECHNOLOGIES INC): +14.3% at 0.28, volume pace 0.07x
+- PRG.V (PRECIPITATE GOLD CORP): +13.6% at 0.125, volume pace 1.02x
+- MCI.V (MINNOVA CORP): +13.0% at 0.13, volume pace 0.65x
+- EXG.V (EXGEN RESOURCES INC): +12.5% at 0.09, volume pace 0.0x
 
 # TSX
 
@@ -89,7 +88,7 @@ Market: S&P/TSX Composite 35,458.83 on 2026-12-04 (day -0.0%, month -0.4%, year 
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- LUC.TO (LUCARA DIAMOND CORP): +13.6% today at 0.125, last 30m +4.2%, volume pace 12.46x, rising since 2026-12-07T15:25:00+00:00
+- XLY.TO (AUXLY CANNABIS GROUP INC): +3.7% today at 4.21, last 30m +1.4%, volume pace 1.74x, rising since 2026-12-07T17:00:00+00:00
 
 ## TSX: top by relative volume at last close
 
@@ -106,13 +105,13 @@ Market: S&P/TSX Composite 35,458.83 on 2026-12-04 (day -0.0%, month -0.4%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- LUC.TO (LUCARA DIAMOND CORP): +13.6% at 0.125, volume pace 12.46x
+- LUC.TO (LUCARA DIAMOND CORP): +13.6% at 0.125, volume pace 12.38x
 - EDCU.TO (EDGE COPPER CORPORATION): +8.0% at 0.27, volume pace 0.59x
+- DND.TO (DYE AND DURHAM LIMITED): +7.6% at 1.625, volume pace 1.08x
 - PYR.TO (PYROGENESIS INC): +6.2% at 0.17, volume pace 0.85x
 - CAML.TO (CENTRAL ASIA METALS PLC): +5.4% at 2.15, volume pace 0.75x
-- PDI.TO (PDI GOLD LIMITED): +5.2% at 4.67, volume pace 0.13x
-- DND.TO (DYE AND DURHAM LIMITED): +5.0% at 1.585, volume pace 0.9x
-- SLVR.TO (SILVER TIGER METALS INC): +4.4% at 0.71, volume pace 0.29x
-- COPR.TO (COPPERNICO METALS INC): +4.3% at 0.245, volume pace 0.03x
-- CIA.TO (CHAMPION IRON LIMITED): +4.0% at 1.84, volume pace 1.47x
-- GCU.TO (GUNNISON COPPER CORP): +3.2% at 0.32, volume pace 0.39x
+- NANO.TO (NANO ONE MATERIALS CORP): +4.8% at 0.66, volume pace 1.3x
+- SLVR.TO (SILVER TIGER METALS INC): +4.4% at 0.71, volume pace 0.23x
+- COPR.TO (COPPERNICO METALS INC): +4.3% at 0.245, volume pace 0.36x
+- CIA.TO (CHAMPION IRON LIMITED): +4.0% at 1.84, volume pace 2.18x
+- PNE.TO (PINE CLIFF ENERGY LTD): +3.8% at 0.55, volume pace 0.0x
