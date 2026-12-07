@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T13:01-07:00",
+ "generated": "2026-12-07T13:31-07:00",
  "last_close_day": "2026-12-04",
  "tracked": 737,
  "tracked_by_market": {
@@ -430,18 +430,29 @@
    "added": "2026-10-14"
   }
  ],
- "live_as_of": "2026-12-07T20:05:00+00:00",
+ "live_as_of": "2026-12-07T20:35:00+00:00",
  "rising": [
   {
-   "ticker": "RDU.V",
-   "name": "RADIUS GOLD INC.",
-   "as_of": "2026-12-07T19:40:00+00:00",
-   "last": 0.32,
-   "pct_day": 14.29,
-   "pct_30m": 1.59,
-   "volume_pace": 1.75,
+   "ticker": "GG.V",
+   "name": "GOLCONDA GOLD LTD",
+   "as_of": "2026-12-07T20:30:00+00:00",
+   "last": 2.2,
+   "pct_day": 20.22,
+   "pct_30m": 1.38,
+   "volume_pace": 2.72,
    "rising": true,
-   "rising_since": "2026-12-07T19:40:00+00:00"
+   "rising_since": "2026-12-07T20:30:00+00:00"
+  },
+  {
+   "ticker": "SERV.V",
+   "name": "ELEVATE SERVICE GROUP INC",
+   "as_of": "2026-12-07T20:30:00+00:00",
+   "last": 2.51,
+   "pct_day": 5.46,
+   "pct_30m": 0.4,
+   "volume_pace": 1.51,
+   "rising": true,
+   "rising_since": "2026-12-07T20:30:00+00:00"
   },
   {
    "ticker": "COV.V",
@@ -450,9 +461,20 @@
    "last": 4.15,
    "pct_day": 5.33,
    "pct_30m": 0.24,
-   "volume_pace": 2.27,
+   "volume_pace": 3.04,
    "rising": true,
    "rising_since": "2026-12-07T18:00:00+00:00"
+  },
+  {
+   "ticker": "GSKR.V",
+   "name": "GOLDSKY RESOURCES CORP",
+   "as_of": "2026-12-07T20:30:00+00:00",
+   "last": 2.41,
+   "pct_day": 4.78,
+   "pct_30m": 0.42,
+   "volume_pace": 2.52,
+   "rising": true,
+   "rising_since": "2026-12-07T20:15:00+00:00"
   },
   {
    "ticker": "OML.V",
@@ -464,17 +486,28 @@
    "volume_pace": 3.61,
    "rising": true,
    "rising_since": "2026-12-07T19:45:00+00:00"
+  },
+  {
+   "ticker": "QNC.V",
+   "name": "QUANTUM EMOTION CORP",
+   "as_of": "2026-12-07T20:35:00+00:00",
+   "last": 2.34,
+   "pct_day": 4.46,
+   "pct_30m": 1.74,
+   "volume_pace": 3.17,
+   "rising": true,
+   "rising_since": "2026-12-07T20:35:00+00:00"
   }
  ],
  "top_gainers_today": [
   {
    "ticker": "MANU.V",
    "name": "MANHATTAN URANIUM DISCOVERY COR",
-   "as_of": "2026-12-07T19:45:00+00:00",
-   "last": 0.14,
-   "pct_day": 33.33,
-   "pct_30m": -3.45,
-   "volume_pace": 2.61,
+   "as_of": "2026-12-07T20:10:00+00:00",
+   "last": 0.145,
+   "pct_day": 38.1,
+   "pct_30m": 3.57,
+   "volume_pace": 2.44,
    "rising": false,
    "rising_since": null
   },
@@ -492,13 +525,13 @@
   {
    "ticker": "GG.V",
    "name": "GOLCONDA GOLD LTD",
-   "as_of": "2026-12-07T19:40:00+00:00",
-   "last": 2.17,
-   "pct_day": 18.58,
-   "pct_30m": 0.0,
-   "volume_pace": 3.16,
-   "rising": false,
-   "rising_since": null
+   "as_of": "2026-12-07T20:30:00+00:00",
+   "last": 2.2,
+   "pct_day": 20.22,
+   "pct_30m": 1.38,
+   "volume_pace": 2.72,
+   "rising": true,
+   "rising_since": "2026-12-07T20:30:00+00:00"
   },
   {
    "ticker": "MCI.V",
@@ -514,13 +547,13 @@
   {
    "ticker": "RDU.V",
    "name": "RADIUS GOLD INC.",
-   "as_of": "2026-12-07T19:40:00+00:00",
+   "as_of": "2026-12-07T20:15:00+00:00",
    "last": 0.32,
    "pct_day": 14.29,
-   "pct_30m": 1.59,
-   "volume_pace": 1.75,
-   "rising": true,
-   "rising_since": "2026-12-07T19:40:00+00:00"
+   "pct_30m": 0.0,
+   "volume_pace": 1.57,
+   "rising": false,
+   "rising_since": null
   },
   {
    "ticker": "INXS.V",
@@ -547,11 +580,11 @@
   {
    "ticker": "ARU.V",
    "name": "AURANIA RESOURCES LTD",
-   "as_of": "2026-12-07T19:55:00+00:00",
+   "as_of": "2026-12-07T20:30:00+00:00",
    "last": 0.27,
    "pct_day": 12.5,
-   "pct_30m": 3.85,
-   "volume_pace": 0.57,
+   "pct_30m": 0.0,
+   "volume_pace": 0.6,
    "rising": false,
    "rising_since": null
   },
@@ -569,22 +602,22 @@
   {
    "ticker": "FRLX.V",
    "name": "Feral X Systems Inc.",
-   "as_of": "2026-12-07T19:55:00+00:00",
+   "as_of": "2026-12-07T20:15:00+00:00",
    "last": 0.56,
    "pct_day": 12.0,
    "pct_30m": 0.0,
-   "volume_pace": 1.71,
+   "volume_pace": 1.94,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "EDCU.TO",
    "name": "EDGE COPPER CORPORATION",
-   "as_of": "2026-12-07T19:45:00+00:00",
-   "last": 0.29,
-   "pct_day": 16.0,
-   "pct_30m": 3.57,
-   "volume_pace": 0.37,
+   "as_of": "2026-12-07T20:15:00+00:00",
+   "last": 0.285,
+   "pct_day": 14.0,
+   "pct_30m": -1.72,
+   "volume_pace": 0.34,
    "rising": false,
    "rising_since": null
   },
@@ -600,13 +633,24 @@
    "rising_since": null
   },
   {
+   "ticker": "DND.TO",
+   "name": "DYE AND DURHAM LIMITED",
+   "as_of": "2026-12-07T20:30:00+00:00",
+   "last": 1.65,
+   "pct_day": 9.27,
+   "pct_30m": 4.76,
+   "volume_pace": 0.65,
+   "rising": false,
+   "rising_since": null
+  },
+  {
    "ticker": "MTEK.TO",
    "name": "METATEK GROUP LTD",
-   "as_of": "2026-12-07T20:00:00+00:00",
-   "last": 2.78,
-   "pct_day": 7.34,
-   "pct_30m": 2.58,
-   "volume_pace": 0.26,
+   "as_of": "2026-12-07T20:15:00+00:00",
+   "last": 2.8,
+   "pct_day": 8.11,
+   "pct_30m": 1.45,
+   "volume_pace": 0.28,
    "rising": false,
    "rising_since": null
   },
@@ -628,7 +672,7 @@
    "last": 2.17,
    "pct_day": 6.37,
    "pct_30m": 0.93,
-   "volume_pace": 0.12,
+   "volume_pace": 0.15,
    "rising": false,
    "rising_since": null
   },
@@ -644,46 +688,35 @@
    "rising_since": null
   },
   {
-   "ticker": "GCU.TO",
-   "name": "GUNNISON COPPER CORP",
-   "as_of": "2026-12-07T20:00:00+00:00",
-   "last": 0.325,
-   "pct_day": 4.84,
-   "pct_30m": 0.0,
-   "volume_pace": 0.45,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "NANO.TO",
-   "name": "NANO ONE MATERIALS CORP",
-   "as_of": "2026-12-07T19:40:00+00:00",
-   "last": 0.66,
-   "pct_day": 4.76,
-   "pct_30m": 1.54,
-   "volume_pace": 1.1,
+   "ticker": "NCF.TO",
+   "name": "NORTHCLIFF RESOURCES LTD",
+   "as_of": "2026-12-07T20:30:00+00:00",
+   "last": 0.29,
+   "pct_day": 5.45,
+   "pct_30m": 7.41,
+   "volume_pace": 0.94,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "CIA.TO",
    "name": "CHAMPION IRON LIMITED",
-   "as_of": "2026-12-07T20:05:00+00:00",
+   "as_of": "2026-12-07T20:30:00+00:00",
    "last": 1.85,
    "pct_day": 4.52,
    "pct_30m": 0.0,
-   "volume_pace": 2.41,
+   "volume_pace": 2.42,
    "rising": false,
    "rising_since": null
   },
   {
-   "ticker": "DND.TO",
-   "name": "DYE AND DURHAM LIMITED",
-   "as_of": "2026-12-07T19:55:00+00:00",
-   "last": 1.575,
-   "pct_day": 4.3,
-   "pct_30m": -0.32,
-   "volume_pace": 0.65,
+   "ticker": "COPR.TO",
+   "name": "COPPERNICO METALS INC",
+   "as_of": "2026-12-07T19:25:00+00:00",
+   "last": 0.245,
+   "pct_day": 4.26,
+   "pct_30m": 0.0,
+   "volume_pace": 0.24,
    "rising": false,
    "rising_since": null
   }
@@ -1285,9 +1318,9 @@
    "ma200": 929.27,
    "above_ma200": false,
    "live": {
-    "as_of": "2026-12-07T20:05:00+00:00",
-    "last": 757.07,
-    "pct_day": -1.45
+    "as_of": "2026-12-07T20:35:00+00:00",
+    "last": 759.13,
+    "pct_day": -1.18
    }
   },
   "^GSPTSE": {
@@ -1886,9 +1919,9 @@
    "ma200": 34876.64,
    "above_ma200": true,
    "live": {
-    "as_of": "2026-12-07T20:05:00+00:00",
-    "last": 35239.38,
-    "pct_day": -0.62
+    "as_of": "2026-12-07T20:35:00+00:00",
+    "last": 35301.83,
+    "pct_day": -0.44
    }
   }
  },
