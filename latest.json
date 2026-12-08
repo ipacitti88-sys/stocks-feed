@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T13:31-07:00",
+ "generated": "2026-12-08T14:01-07:00",
  "last_close_day": "2026-12-07",
  "tracked": 739,
  "tracked_by_market": {
@@ -460,54 +460,54 @@
    "added": "2026-10-14"
   }
  ],
- "live_as_of": "2026-12-08T20:35:00+00:00",
+ "live_as_of": "2026-12-08T21:00:00+00:00",
  "rising": [
   {
-   "ticker": "ORIO.TO",
-   "name": "ORION DIGITAL CORP",
-   "as_of": "2026-12-08T20:15:00+00:00",
-   "last": 1.8,
-   "pct_day": 9.09,
-   "pct_30m": 1.12,
-   "volume_pace": 1.59,
+   "ticker": "EPRX.TO",
+   "name": "EUPRAXIA PHARMACEUTICALS INC",
+   "as_of": "2026-12-08T21:00:00+00:00",
+   "last": 4.03,
+   "pct_day": 11.02,
+   "pct_30m": 1.51,
+   "volume_pace": 15.48,
    "rising": true,
-   "rising_since": "2026-12-08T20:15:00+00:00"
+   "rising_since": "2026-12-08T20:35:00+00:00"
   },
   {
-   "ticker": "CCDS.V",
-   "name": "CARRIER CONNECT DATA SOLUTIONS ",
-   "as_of": "2026-12-08T20:20:00+00:00",
-   "last": 1.4,
-   "pct_day": 4.48,
-   "pct_30m": 0.72,
-   "volume_pace": 2.27,
+   "ticker": "GASX.TO",
+   "name": "NG ENERGY INTERNATIONAL CORP",
+   "as_of": "2026-12-08T21:00:00+00:00",
+   "last": 1.06,
+   "pct_day": 3.92,
+   "pct_30m": 0.95,
+   "volume_pace": 1.91,
    "rising": true,
-   "rising_since": "2026-12-08T20:05:00+00:00"
-  },
-  {
-   "ticker": "LTC.V",
-   "name": "LOTUS CREEK EXPLORATION INC",
-   "as_of": "2026-12-08T20:30:00+00:00",
-   "last": 4.53,
-   "pct_day": 4.14,
-   "pct_30m": 0.44,
-   "volume_pace": 1.6,
-   "rising": true,
-   "rising_since": "2026-12-08T20:15:00+00:00"
-  },
-  {
-   "ticker": "AHR.V",
-   "name": "Amarc Resources Ltd.",
-   "as_of": "2026-12-08T20:30:00+00:00",
-   "last": 0.94,
-   "pct_day": 3.3,
-   "pct_30m": 1.08,
-   "volume_pace": 1.5,
-   "rising": true,
-   "rising_since": "2026-12-08T20:30:00+00:00"
+   "rising_since": "2026-12-08T21:00:00+00:00"
   }
  ],
  "top_gainers_today": [
+  {
+   "ticker": "GCUC.V",
+   "name": "GREEN CANADA URANIUM CORP",
+   "as_of": "2026-12-08T20:50:00+00:00",
+   "last": 0.08,
+   "pct_day": 45.45,
+   "pct_30m": 33.33,
+   "volume_pace": 3.0,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "DGC.V",
+   "name": "DAURA GOLD CORP",
+   "as_of": "2026-12-08T20:55:00+00:00",
+   "last": 0.36,
+   "pct_day": 38.46,
+   "pct_30m": 2.86,
+   "volume_pace": 28.15,
+   "rising": false,
+   "rising_since": null
+  },
   {
    "ticker": "DMCU.V",
    "name": "DOMESTIC METALS CORP",
@@ -520,35 +520,24 @@
    "rising_since": null
   },
   {
-   "ticker": "DGC.V",
-   "name": "DAURA GOLD CORP",
-   "as_of": "2026-12-08T20:30:00+00:00",
-   "last": 0.35,
-   "pct_day": 34.62,
-   "pct_30m": 0.0,
-   "volume_pace": 27.31,
-   "rising": false,
-   "rising_since": null
-  },
-  {
    "ticker": "LIB.V",
    "name": "LIBERTYSTREAM INFRASTRUCTURE PA",
-   "as_of": "2026-12-08T20:30:00+00:00",
-   "last": 11.57,
-   "pct_day": 27.14,
-   "pct_30m": 2.57,
-   "volume_pace": 1.17,
+   "as_of": "2026-12-08T21:00:00+00:00",
+   "last": 11.81,
+   "pct_day": 29.78,
+   "pct_30m": 2.07,
+   "volume_pace": 1.22,
    "rising": false,
    "rising_since": null
   },
   {
-   "ticker": "LMS.V",
-   "name": "LATIN METALS INC",
-   "as_of": "2026-12-08T20:05:00+00:00",
-   "last": 0.25,
-   "pct_day": 19.05,
-   "pct_30m": 2.04,
-   "volume_pace": 10.43,
+   "ticker": "HDRO.V",
+   "name": "PRIMARY HYDROGEN CORP",
+   "as_of": "2026-12-08T20:55:00+00:00",
+   "last": 0.9,
+   "pct_day": 20.0,
+   "pct_30m": 2.27,
+   "volume_pace": 5.61,
    "rising": false,
    "rising_since": null
   },
@@ -559,7 +548,18 @@
    "last": 0.13,
    "pct_day": 18.18,
    "pct_30m": 8.33,
-   "volume_pace": 4.07,
+   "volume_pace": 5.79,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "LMS.V",
+   "name": "LATIN METALS INC",
+   "as_of": "2026-12-08T21:00:00+00:00",
+   "last": 0.245,
+   "pct_day": 16.67,
+   "pct_30m": -2.0,
+   "volume_pace": 11.5,
    "rising": false,
    "rising_since": null
   },
@@ -570,18 +570,7 @@
    "last": 0.07,
    "pct_day": 16.67,
    "pct_30m": 0.0,
-   "volume_pace": 1.83,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "HDRO.V",
-   "name": "PRIMARY HYDROGEN CORP",
-   "as_of": "2026-12-08T20:30:00+00:00",
-   "last": 0.86,
-   "pct_day": 14.67,
-   "pct_30m": -2.27,
-   "volume_pace": 5.49,
+   "volume_pace": 2.04,
    "rising": false,
    "rising_since": null
   },
@@ -597,68 +586,57 @@
    "rising_since": null
   },
   {
-   "ticker": "MMG.V",
-   "name": "METALLIC MINERALS CORP",
-   "as_of": "2026-12-08T20:30:00+00:00",
-   "last": 0.1575,
+   "ticker": "SEVA.V",
+   "name": "SEVA MINING CORP",
+   "as_of": "2026-12-08T20:35:00+00:00",
+   "last": 0.225,
    "pct_day": 12.5,
-   "pct_30m": 1.61,
-   "volume_pace": 2.52,
+   "pct_30m": 12.5,
+   "volume_pace": 0.01,
    "rising": false,
    "rising_since": null
   },
   {
-   "ticker": "PER.V",
-   "name": "PERUVIAN METALS CORP",
-   "as_of": "2026-12-08T20:05:00+00:00",
-   "last": 0.1,
-   "pct_day": 11.11,
-   "pct_30m": 5.26,
-   "volume_pace": 0.33,
+   "ticker": "AVCN.TO",
+   "name": "AVICANNA INC",
+   "as_of": "2026-12-08T20:45:00+00:00",
+   "last": 0.085,
+   "pct_day": 21.43,
+   "pct_30m": 13.33,
+   "volume_pace": 0.31,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "SAU.TO",
    "name": "ST AUGUSTINE GOLD AND COPPER LT",
-   "as_of": "2026-12-08T15:50:00+00:00",
+   "as_of": "2026-12-08T20:55:00+00:00",
    "last": 0.1,
    "pct_day": 11.11,
    "pct_30m": 0.0,
-   "volume_pace": 0.2,
+   "volume_pace": 0.06,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "EPRX.TO",
    "name": "EUPRAXIA PHARMACEUTICALS INC",
-   "as_of": "2026-12-08T20:30:00+00:00",
-   "last": 3.97,
-   "pct_day": 9.37,
-   "pct_30m": -1.0,
-   "volume_pace": 15.72,
-   "rising": false,
-   "rising_since": null
+   "as_of": "2026-12-08T21:00:00+00:00",
+   "last": 4.03,
+   "pct_day": 11.02,
+   "pct_30m": 1.51,
+   "volume_pace": 15.48,
+   "rising": true,
+   "rising_since": "2026-12-08T20:35:00+00:00"
   },
   {
    "ticker": "ORIO.TO",
    "name": "ORION DIGITAL CORP",
-   "as_of": "2026-12-08T20:15:00+00:00",
-   "last": 1.8,
-   "pct_day": 9.09,
-   "pct_30m": 1.12,
-   "volume_pace": 1.59,
-   "rising": true,
-   "rising_since": "2026-12-08T20:15:00+00:00"
-  },
-  {
-   "ticker": "AVCN.TO",
-   "name": "AVICANNA INC",
-   "as_of": "2026-12-08T14:40:00+00:00",
-   "last": 0.075,
-   "pct_day": 7.14,
-   "pct_30m": 0.0,
-   "volume_pace": 2.99,
+   "as_of": "2026-12-08T21:00:00+00:00",
+   "last": 1.79,
+   "pct_day": 8.48,
+   "pct_30m": -0.56,
+   "volume_pace": 1.43,
    "rising": false,
    "rising_since": null
   },
@@ -676,11 +654,11 @@
   {
    "ticker": "MOLY.TO",
    "name": "GREENLAND RESOURCES INC",
-   "as_of": "2026-12-08T20:30:00+00:00",
+   "as_of": "2026-12-08T21:00:00+00:00",
    "last": 1.23,
    "pct_day": 5.13,
    "pct_30m": 0.0,
-   "volume_pace": 2.58,
+   "volume_pace": 2.8,
    "rising": false,
    "rising_since": null
   },
@@ -696,26 +674,15 @@
    "rising_since": null
   },
   {
-   "ticker": "GRA.TO",
-   "name": "NANOXPLORE INC",
-   "as_of": "2026-12-08T20:30:00+00:00",
-   "last": 1.31,
-   "pct_day": 3.97,
-   "pct_30m": 0.0,
-   "volume_pace": 7.62,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "TRX.TO",
-   "name": "TRX GOLD CORPORATION",
-   "as_of": "2026-12-08T20:30:00+00:00",
-   "last": 1.16,
-   "pct_day": 3.57,
-   "pct_30m": 0.43,
-   "volume_pace": 0.55,
-   "rising": false,
-   "rising_since": null
+   "ticker": "GASX.TO",
+   "name": "NG ENERGY INTERNATIONAL CORP",
+   "as_of": "2026-12-08T21:00:00+00:00",
+   "last": 1.06,
+   "pct_day": 3.92,
+   "pct_30m": 0.95,
+   "volume_pace": 1.91,
+   "rising": true,
+   "rising_since": "2026-12-08T21:00:00+00:00"
   },
   {
    "ticker": "PGIC.TO",
@@ -725,6 +692,17 @@
    "pct_day": 3.21,
    "pct_30m": 1.38,
    "volume_pace": 0.61,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "GRA.TO",
+   "name": "NANOXPLORE INC",
+   "as_of": "2026-12-08T21:00:00+00:00",
+   "last": 1.3,
+   "pct_day": 3.17,
+   "pct_30m": -0.76,
+   "volume_pace": 7.1,
    "rising": false,
    "rising_since": null
   }
@@ -1328,9 +1306,9 @@
    "ma200": 927.86,
    "above_ma200": false,
    "live": {
-    "as_of": "2026-12-08T20:35:00+00:00",
-    "last": 757.76,
-    "pct_day": -0.33
+    "as_of": "2026-12-08T21:00:00+00:00",
+    "last": 757.23,
+    "pct_day": -0.4
    }
   },
   "^GSPTSE": {
@@ -1931,9 +1909,9 @@
    "ma200": 34884.04,
    "above_ma200": true,
    "live": {
-    "as_of": "2026-12-08T20:35:00+00:00",
-    "last": 35433.91,
-    "pct_day": 0.38
+    "as_of": "2026-12-08T21:00:00+00:00",
+    "last": 35425.34,
+    "pct_day": 0.36
    }
   }
  },
