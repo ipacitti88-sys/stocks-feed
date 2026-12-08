@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-08T10:31-07:00
+# Stock feed — 2026-12-08T11:01-07:00
 
-Tracking 739 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-07. Intraday data as of: 2026-12-08T17:35:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 739 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-07. Intraday data as of: 2026-12-08T18:05:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 760.28 on 2026-12-07 (day -1.0%, month -7.5%, year -19.9%, downtrend); live -0.4% at 17:35
-Market: S&P/TSX Composite 35,298.12 on 2026-12-07 (day -0.5%, month -1.4%, year +12.1%, uptrend); live +0.1% at 17:35
+Market: S&P/TSX Venture Composite 760.28 on 2026-12-07 (day -1.0%, month -7.5%, year -19.9%, downtrend); live -0.4% at 18:05
+Market: S&P/TSX Composite 35,298.12 on 2026-12-07 (day -0.5%, month -1.4%, year +12.1%, uptrend); live +0.1% at 18:05
 
 # TSX Venture
 
@@ -34,7 +34,7 @@ Market: S&P/TSX Composite 35,298.12 on 2026-12-07 (day -0.5%, month -1.4%, year 
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- BZ.V (BENZ MINING CORP): +10.5% today at 4.09, last 30m +0.5%, volume pace 2.02x, rising since 2026-12-08T16:55:00+00:00
+- SOI.V (Sirios Resources Inc.): +5.6% today at 2.27, last 30m +0.9%, volume pace 1.77x, rising since 2026-12-08T17:50:00+00:00
 
 ## TSX Venture: top by relative volume at last close
 
@@ -51,16 +51,16 @@ Market: S&P/TSX Composite 35,298.12 on 2026-12-07 (day -0.5%, month -1.4%, year 
 
 ## TSX Venture: top gainers in latest intraday pass
 
-- CH.V (CHARBONE CORPORATION): +21.1% at 0.115, volume pace 4.87x
-- DGC.V (DAURA GOLD CORP): +19.2% at 0.31, volume pace 35.44x
-- LIB.V (LIBERTYSTREAM INFRASTRUCTURE PA): +14.7% at 10.44, volume pace 1.22x
+- DGC.V (DAURA GOLD CORP): +28.9% at 0.335, volume pace 35.2x
+- CH.V (CHARBONE CORPORATION): +21.1% at 0.115, volume pace 4.49x
+- LMS.V (LATIN METALS INC): +16.7% at 0.245, volume pace 7.77x
+- LIB.V (LIBERTYSTREAM INFRASTRUCTURE PA): +15.7% at 10.53, volume pace 1.2x
 - DMCU.V (DOMESTIC METALS CORP): +11.8% at 0.095, volume pace 0.58x
 - PGDC.V (PATAGONIA GOLD CORP): +11.8% at 0.285, volume pace 0.0x
-- PLAN.V (PROGRESSIVE PLANET SOLUTIONS IN): +11.3% at 0.345, volume pace 16.33x
-- NBM.V (NEO BATTERY MATERIALS LTD): +11.1% at 0.15, volume pace 3.27x
-- GPS.V (GREAT PLAINS METALS CORP): +10.7% at 0.155, volume pace 0.07x
-- BZ.V (BENZ MINING CORP): +10.5% at 4.09, volume pace 2.02x
-- CPI.V (CARLTON PRECIOUS INC): +10.5% at 0.105, volume pace 0.05x
+- NBM.V (NEO BATTERY MATERIALS LTD): +11.1% at 0.15, volume pace 3.25x
+- GPS.V (GREAT PLAINS METALS CORP): +10.7% at 0.155, volume pace 0.55x
+- HDRO.V (PRIMARY HYDROGEN CORP): +10.7% at 0.83, volume pace 3.73x
+- EDM.V (EDM RESOURCES INC): +10.6% at 0.365, volume pace 0.13x
 
 # TSX
 
@@ -88,9 +88,8 @@ Market: S&P/TSX Composite 35,298.12 on 2026-12-07 (day -0.5%, month -1.4%, year 
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- EPRX.TO (EUPRAXIA PHARMACEUTICALS INC): +19.3% today at 4.33, last 30m +0.2%, volume pace 7.48x, rising since 2026-12-08T17:20:00+00:00
-- BRE.TO (BRIDGEMARQ REAL ESTATE SERVICES): +5.5% today at 2.29, last 30m +5.0%, volume pace 2.78x, rising since 2026-12-08T16:10:00+00:00
-- FAR.TO (FORACO INTERNATIONAL SA): +3.5% today at 2.4, last 30m +1.3%, volume pace 3.0x, rising since 2026-12-08T17:15:00+00:00
+- GRA.TO (NANOXPLORE INC): +5.6% today at 1.33, last 30m +0.8%, volume pace 12.89x, rising since 2026-12-08T18:00:00+00:00
+- FAR.TO (FORACO INTERNATIONAL SA): +3.5% today at 2.4, last 30m +1.3%, volume pace 3.02x, rising since 2026-12-08T17:15:00+00:00
 
 ## TSX: top by relative volume at last close
 
@@ -107,13 +106,13 @@ Market: S&P/TSX Composite 35,298.12 on 2026-12-07 (day -0.5%, month -1.4%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- EPRX.TO (EUPRAXIA PHARMACEUTICALS INC): +19.3% at 4.33, volume pace 7.48x
+- EPRX.TO (EUPRAXIA PHARMACEUTICALS INC): +16.0% at 4.21, volume pace 6.75x
 - SAU.TO (ST AUGUSTINE GOLD AND COPPER LT): +11.1% at 0.1, volume pace 0.2x
 - COPR.TO (COPPERNICO METALS INC): +10.2% at 0.27, volume pace 0.19x
 - AVCN.TO (AVICANNA INC): +7.1% at 0.075, volume pace 2.99x
 - SVA.TO (SERNOVA BIOTHERAPEUTICS INC): +5.9% at 0.09, volume pace 0.66x
-- BRE.TO (BRIDGEMARQ REAL ESTATE SERVICES): +5.5% at 2.29, volume pace 2.78x
-- ORIO.TO (ORION DIGITAL CORP): +4.8% at 1.73, volume pace 0.42x
-- GRA.TO (NANOXPLORE INC): +4.8% at 1.32, volume pace 14.7x
-- BYL.TO (BAYLIN TECHNOLOGIES INC): +4.2% at 0.125, volume pace 0.32x
+- GRA.TO (NANOXPLORE INC): +5.6% at 1.33, volume pace 12.89x
+- BYL.TO (BAYLIN TECHNOLOGIES INC): +4.2% at 0.125, volume pace 0.36x
+- BRE.TO (BRIDGEMARQ REAL ESTATE SERVICES): +4.2% at 2.26, volume pace 1.38x
 - TAL.TO (PETROTAL CORP): +3.8% at 0.55, volume pace 0.12x
+- ORIO.TO (ORION DIGITAL CORP): +3.6% at 1.71, volume pace 0.82x
