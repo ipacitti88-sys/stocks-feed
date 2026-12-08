@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-07T15:27-07:00
+# Stock feed — 2026-12-08T08:01-07:00
 
-Tracking 739 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-07. Intraday data as of: 2026-12-07T21:00:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 739 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-07. Intraday data as of: 2026-12-08T15:05:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 760.28 on 2026-12-07 (day -1.0%, month -7.5%, year -19.9%, downtrend)
-Market: S&P/TSX Composite 35,298.12 on 2026-12-07 (day -0.5%, month -1.4%, year +12.1%, uptrend)
+Market: S&P/TSX Venture Composite 760.28 on 2026-12-07 (day -1.0%, month -7.5%, year -19.9%, downtrend); live +0.3% at 15:05
+Market: S&P/TSX Composite 35,298.12 on 2026-12-07 (day -0.5%, month -1.4%, year +12.1%, uptrend); live +0.3% at 15:05
 
 # TSX Venture
 
@@ -34,10 +34,12 @@ Market: S&P/TSX Composite 35,298.12 on 2026-12-07 (day -0.5%, month -1.4%, year 
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- GG.V (GOLCONDA GOLD LTD): +25.7% today at 2.3, last 30m +4.5%, volume pace 2.66x, rising since 2026-12-07T20:30:00+00:00
-- COV.V (COVALON TECHNOLOGIES LTD): +5.8% today at 4.17, last 30m +0.5%, volume pace 2.57x, rising since 2026-12-07T18:00:00+00:00
-- SERV.V (ELEVATE SERVICE GROUP INC): +5.5% today at 2.51, last 30m +0.4%, volume pace 1.53x, rising since 2026-12-07T20:50:00+00:00
-- QNC.V (QUANTUM EMOTION CORP): +4.9% today at 2.35, last 30m +0.4%, volume pace 3.13x, rising since 2026-12-07T21:00:00+00:00
+- BZ.V (BENZ MINING CORP): +10.0% today at 4.07, last 30m +0.5%, volume pace 6.47x, rising since 2026-12-08T15:05:00+00:00
+- MCI.V (MINNOVA CORP): +7.4% today at 0.145, last 30m +11.5%, volume pace 7.46x, rising since 2026-12-08T14:50:00+00:00
+- ALDE.V (ALDEBARAN RESOURCES INC): +5.9% today at 3.03, last 30m +2.0%, volume pace 4.51x, rising since 2026-12-08T14:50:00+00:00
+- GMG.V (GRAPHENE MANUFACTURING GROUP LT): +5.3% today at 1.6, last 30m +8.8%, volume pace 1.88x, rising since 2026-12-08T14:50:00+00:00
+- SOI.V (Sirios Resources Inc.): +4.7% today at 2.25, last 30m +0.9%, volume pace 2.03x, rising since 2026-12-08T14:55:00+00:00
+- LIO.V (LION ONE METALS LIMITED): +3.6% today at 0.145, last 30m +3.6%, volume pace 5.84x, rising since 2026-12-08T14:40:00+00:00
 
 ## TSX Venture: top by relative volume at last close
 
@@ -54,16 +56,16 @@ Market: S&P/TSX Composite 35,298.12 on 2026-12-07 (day -0.5%, month -1.4%, year 
 
 ## TSX Venture: top gainers in latest intraday pass
 
-- MANU.V (MANHATTAN URANIUM DISCOVERY COR): +38.1% at 0.145, volume pace 2.44x
-- GG.V (GOLCONDA GOLD LTD): +25.7% at 2.3, volume pace 2.66x
-- DYG.V (DYNASTY GOLD CORP.): +25.0% at 0.125, volume pace 0.37x
-- OZ.V (VALKEA RESOURCES CORP): +20.0% at 0.33, volume pace 7.3x
-- RDU.V (RADIUS GOLD INC.): +14.3% at 0.32, volume pace 1.45x
-- INXS.V (GOLDINXS MINING CORP): +14.3% at 0.08, volume pace 0.0x
-- PRG.V (PRECIPITATE GOLD CORP): +13.6% at 0.125, volume pace 1.68x
-- MCI.V (MINNOVA CORP): +13.0% at 0.13, volume pace 0.51x
-- ARU.V (AURANIA RESOURCES LTD): +12.5% at 0.27, volume pace 0.59x
-- NSCI.V (NANALYSIS SCIENTIFIC CORP): +12.5% at 0.18, volume pace 0.69x
+- DGC.V (DAURA GOLD CORP): +19.2% at 0.31, volume pace 58.91x
+- FOXT.V (FOX TUNGSTEN LTD): +12.0% at 0.14, volume pace 0.0x
+- WGT.V (WESTGATE ENERGY INC): +11.8% at 0.19, volume pace 0.0x
+- PGDC.V (PATAGONIA GOLD CORP): +11.8% at 0.285, volume pace 0.0x
+- PLAN.V (PROGRESSIVE PLANET SOLUTIONS IN): +11.3% at 0.345, volume pace 16.33x
+- BZ.V (BENZ MINING CORP): +10.0% at 4.07, volume pace 6.47x
+- B.V (BCM RESOURCES CORPORATION): +8.9% at 0.49, volume pace 0.0x
+- STMP.V (STAMPER OIL AND GAS CORP): +8.3% at 0.065, volume pace 0.0x
+- LIB.V (LIBERTYSTREAM INFRASTRUCTURE PA): +7.7% at 9.8, volume pace 0.8x
+- DEFN.V (DEFENSE METALS CORP): +7.7% at 0.07, volume pace 3.78x
 
 # TSX
 
@@ -91,7 +93,9 @@ Market: S&P/TSX Composite 35,298.12 on 2026-12-07 (day -0.5%, month -1.4%, year 
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- none
+- EPRX.TO (EUPRAXIA PHARMACEUTICALS INC): +14.1% today at 4.14, last 30m +3.5%, volume pace 8.79x, rising since 2026-12-08T15:05:00+00:00
+- CVO.TO (COVEO SOLUTIONS INC): +4.0% today at 5.0, last 30m +4.2%, volume pace 1.88x, rising since 2026-12-08T14:55:00+00:00
+- ALK.TO (ALKANE RESOURCES LIMITED): +3.5% today at 1.78, last 30m +1.7%, volume pace 3.06x, rising since 2026-12-08T14:45:00+00:00
 
 ## TSX: top by relative volume at last close
 
@@ -108,13 +112,13 @@ Market: S&P/TSX Composite 35,298.12 on 2026-12-07 (day -0.5%, month -1.4%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- DND.TO (DYE AND DURHAM LIMITED): +19.2% at 1.8, volume pace 1.29x
-- EDCU.TO (EDGE COPPER CORPORATION): +18.0% at 0.295, volume pace 0.32x
-- LUC.TO (LUCARA DIAMOND CORP): +9.1% at 0.12, volume pace 6.01x
-- NCF.TO (NORTHCLIFF RESOURCES LTD): +7.3% at 0.295, volume pace 1.29x
-- DYA.TO (DYNACERT INC): +7.1% at 0.075, volume pace 0.14x
-- GCU.TO (GUNNISON COPPER CORP): +6.5% at 0.33, volume pace 0.47x
-- CAML.TO (CENTRAL ASIA METALS PLC): +6.4% at 2.17, volume pace 0.15x
-- CFF.TO (CONIFEX TIMBER INC): +4.5% at 0.115, volume pace 0.0x
-- BRC.TO (BLACKROCK SILVER CORP): +4.5% at 0.69, volume pace 0.46x
-- COPR.TO (COPPERNICO METALS INC): +4.3% at 0.245, volume pace 0.2x
+- EPRX.TO (EUPRAXIA PHARMACEUTICALS INC): +14.1% at 4.14, volume pace 8.79x
+- SAU.TO (ST AUGUSTINE GOLD AND COPPER LT): +11.1% at 0.1, volume pace 0.0x
+- BYL.TO (BAYLIN TECHNOLOGIES INC): +8.3% at 0.13, volume pace 0.98x
+- COPR.TO (COPPERNICO METALS INC): +8.2% at 0.265, volume pace 0.06x
+- MTEK.TO (METATEK GROUP LTD): +7.5% at 2.955, volume pace 0.0x
+- AVCN.TO (AVICANNA INC): +7.1% at 0.075, volume pace 2.99x
+- DYA.TO (DYNACERT INC): +6.7% at 0.08, volume pace 1.09x
+- SVA.TO (SERNOVA BIOTHERAPEUTICS INC): +5.9% at 0.09, volume pace 0.38x
+- CFF.TO (CONIFEX TIMBER INC): +4.8% at 0.11, volume pace 0.0x
+- CVO.TO (COVEO SOLUTIONS INC): +4.0% at 5.0, volume pace 1.88x
