@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-08T08:31-07:00
+# Stock feed — 2026-12-08T09:01-07:00
 
-Tracking 739 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-07. Intraday data as of: 2026-12-08T15:35:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 739 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-07. Intraday data as of: 2026-12-08T16:05:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 760.28 on 2026-12-07 (day -1.0%, month -7.5%, year -19.9%, downtrend); live -0.0% at 15:35
-Market: S&P/TSX Composite 35,298.12 on 2026-12-07 (day -0.5%, month -1.4%, year +12.1%, uptrend); live +0.2% at 15:35
+Market: S&P/TSX Venture Composite 760.28 on 2026-12-07 (day -1.0%, month -7.5%, year -19.9%, downtrend); live -0.3% at 16:05
+Market: S&P/TSX Composite 35,298.12 on 2026-12-07 (day -0.5%, month -1.4%, year +12.1%, uptrend); live -0.2% at 16:05
 
 # TSX Venture
 
@@ -34,7 +34,9 @@ Market: S&P/TSX Composite 35,298.12 on 2026-12-07 (day -0.5%, month -1.4%, year 
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- BZ.V (BENZ MINING CORP): +8.9% today at 4.03, last 30m +0.5%, volume pace 4.78x, rising since 2026-12-08T15:05:00+00:00
+- BZ.V (BENZ MINING CORP): +10.8% today at 4.1, last 30m +1.7%, volume pace 3.11x, rising since 2026-12-08T15:50:00+00:00
+- ALDE.V (ALDEBARAN RESOURCES INC): +6.3% today at 3.04, last 30m +0.3%, volume pace 2.17x, rising since 2026-12-08T15:55:00+00:00
+- BOGO.V (BOREALIS MINING COMPANY LIMITED): +3.3% today at 0.63, last 30m +1.6%, volume pace 1.54x, rising since 2026-12-08T15:25:00+00:00
 
 ## TSX Venture: top by relative volume at last close
 
@@ -51,16 +53,16 @@ Market: S&P/TSX Composite 35,298.12 on 2026-12-07 (day -0.5%, month -1.4%, year 
 
 ## TSX Venture: top gainers in latest intraday pass
 
-- FOXT.V (FOX TUNGSTEN LTD): +12.0% at 0.14, volume pace 0.0x
-- WGT.V (WESTGATE ENERGY INC): +11.8% at 0.19, volume pace 0.0x
+- CH.V (CHARBONE CORPORATION): +15.8% at 0.11, volume pace 2.74x
+- HEVI.V (HELIUM EVOLUTION INCORPORATED): +13.3% at 0.17, volume pace 0.0x
 - PGDC.V (PATAGONIA GOLD CORP): +11.8% at 0.285, volume pace 0.0x
 - NAIA.V (NAIA RELIEF INC): +11.8% at 0.19, volume pace 0.0x
-- DGC.V (DAURA GOLD CORP): +11.5% at 0.29, volume pace 32.09x
+- DGC.V (DAURA GOLD CORP): +11.5% at 0.29, volume pace 30.81x
 - PLAN.V (PROGRESSIVE PLANET SOLUTIONS IN): +11.3% at 0.345, volume pace 16.33x
-- LIB.V (LIBERTYSTREAM INFRASTRUCTURE PA): +9.8% at 9.99, volume pace 1.07x
-- ARU.V (AURANIA RESOURCES LTD): +9.4% at 0.29, volume pace 0.66x
-- EDM.V (EDM RESOURCES INC): +9.1% at 0.36, volume pace 0.0x
-- BZ.V (BENZ MINING CORP): +8.9% at 4.03, volume pace 4.78x
+- NBM.V (NEO BATTERY MATERIALS LTD): +11.1% at 0.15, volume pace 0.97x
+- PER.V (PERUVIAN METALS CORP): +11.1% at 0.1, volume pace 0.0x
+- BZ.V (BENZ MINING CORP): +10.8% at 4.1, volume pace 3.11x
+- CBI.V (COLIBRI RESOURCE CORPORATION): +10.7% at 0.155, volume pace 3.51x
 
 # TSX
 
@@ -88,9 +90,9 @@ Market: S&P/TSX Composite 35,298.12 on 2026-12-07 (day -0.5%, month -1.4%, year 
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- EPRX.TO (EUPRAXIA PHARMACEUTICALS INC): +17.9% today at 4.28, last 30m +1.2%, volume pace 8.54x, rising since 2026-12-08T15:05:00+00:00
-- GASX.TO (NG ENERGY INTERNATIONAL CORP): +4.9% today at 1.07, last 30m +2.9%, volume pace 1.9x, rising since 2026-12-08T15:15:00+00:00
-- GRA.TO (NANOXPLORE INC): +3.6% today at 1.305, last 30m +1.2%, volume pace 20.33x, rising since 2026-12-08T15:10:00+00:00
+- EPRX.TO (EUPRAXIA PHARMACEUTICALS INC): +25.9% today at 4.57, last 30m +4.6%, volume pace 8.29x, rising since 2026-12-08T15:50:00+00:00
+- GRA.TO (NANOXPLORE INC): +4.8% today at 1.32, last 30m +0.8%, volume pace 14.47x, rising since 2026-12-08T15:55:00+00:00
+- CVO.TO (COVEO SOLUTIONS INC): +3.3% today at 4.97, last 30m +0.5%, volume pace 1.67x, rising since 2026-12-08T16:00:00+00:00
 
 ## TSX: top by relative volume at last close
 
@@ -107,13 +109,13 @@ Market: S&P/TSX Composite 35,298.12 on 2026-12-07 (day -0.5%, month -1.4%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- EPRX.TO (EUPRAXIA PHARMACEUTICALS INC): +17.9% at 4.28, volume pace 8.54x
+- EPRX.TO (EUPRAXIA PHARMACEUTICALS INC): +25.9% at 4.57, volume pace 8.29x
 - SAU.TO (ST AUGUSTINE GOLD AND COPPER LT): +11.1% at 0.1, volume pace 0.0x
-- BYL.TO (BAYLIN TECHNOLOGIES INC): +8.3% at 0.13, volume pace 0.99x
-- COPR.TO (COPPERNICO METALS INC): +8.2% at 0.265, volume pace 0.04x
+- COPR.TO (COPPERNICO METALS INC): +10.2% at 0.27, volume pace 0.14x
 - AVCN.TO (AVICANNA INC): +7.1% at 0.075, volume pace 2.99x
-- SVA.TO (SERNOVA BIOTHERAPEUTICS INC): +5.9% at 0.09, volume pace 0.44x
-- NAU.TO (Nevgold Corp.): +5.1% at 0.62, volume pace 0.0x
-- GASX.TO (NG ENERGY INTERNATIONAL CORP): +4.9% at 1.07, volume pace 1.9x
+- SVA.TO (SERNOVA BIOTHERAPEUTICS INC): +5.9% at 0.09, volume pace 0.97x
+- NAU.TO (Nevgold Corp.): +5.1% at 0.62, volume pace 0.6x
+- GRA.TO (NANOXPLORE INC): +4.8% at 1.32, volume pace 14.47x
 - CFF.TO (CONIFEX TIMBER INC): +4.8% at 0.11, volume pace 0.0x
-- TAL.TO (PETROTAL CORP): +3.8% at 0.55, volume pace 0.16x
+- BYL.TO (BAYLIN TECHNOLOGIES INC): +4.2% at 0.125, volume pace 0.55x
+- GASX.TO (NG ENERGY INTERNATIONAL CORP): +3.9% at 1.06, volume pace 1.78x
