@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-08T15:27-07:00
+# Stock feed — 2026-12-09T08:01-07:00
 
-Tracking 739 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-08. Intraday data as of: 2026-12-08T21:00:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 739 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-08. Intraday data as of: 2026-12-09T15:05:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 757.07 on 2026-12-08 (day -0.4%, month -9.4%, year -19.4%, downtrend)
-Market: S&P/TSX Composite 35,425.11 on 2026-12-08 (day +0.4%, month -2.8%, year +13.1%, uptrend)
+Market: S&P/TSX Venture Composite 757.07 on 2026-12-08 (day -0.4%, month -9.4%, year -19.4%, downtrend); live +1.1% at 15:05
+Market: S&P/TSX Composite 35,425.11 on 2026-12-08 (day +0.4%, month -2.8%, year +13.1%, uptrend); live +0.8% at 15:05
 
 # TSX Venture
 
@@ -35,7 +35,17 @@ Market: S&P/TSX Composite 35,425.11 on 2026-12-08 (day +0.4%, month -2.8%, year 
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- none
+- RDU.V (RADIUS GOLD INC.): +48.4% today at 0.46, last 30m +27.8%, volume pace 28.26x, rising since 2026-12-09T14:45:00+00:00
+- SEI.V (SINTANA ENERGY INC): +6.5% today at 0.33, last 30m +3.1%, volume pace 2.52x, rising since 2026-12-09T14:50:00+00:00
+- AHR.V (Amarc Resources Ltd.): +6.4% today at 1.0, last 30m +5.3%, volume pace 2.43x, rising since 2026-12-09T14:45:00+00:00
+- GGO.V (GALLEON GOLD CORP): +5.5% today at 1.15, last 30m +3.6%, volume pace 6.54x, rising since 2026-12-09T14:50:00+00:00
+- TAU.V (THESIS GOLD AND SILVER INC): +5.0% today at 2.1, last 30m +2.4%, volume pace 8.91x, rising since 2026-12-09T15:05:00+00:00
+- BZ.V (BENZ MINING CORP): +4.8% today at 4.15, last 30m +2.2%, volume pace 2.4x, rising since 2026-12-09T14:50:00+00:00
+- LCX.V (LYCOS ENERGY INC): +4.7% today at 1.57, last 30m +2.6%, volume pace 1.51x, rising since 2026-12-09T15:00:00+00:00
+- TUF.V (HONEY BADGER SILVER INC): +4.5% today at 0.7, last 30m +6.1%, volume pace 3.55x, rising since 2026-12-09T14:55:00+00:00
+- PCU.V (PECOY COPPER CORP): +3.4% today at 1.82, last 30m +4.6%, volume pace 1.72x, rising since 2026-12-09T14:45:00+00:00
+- LIB.V (LIBERTYSTREAM INFRASTRUCTURE PA): +3.4% today at 12.2, last 30m +3.4%, volume pace 4.56x, rising since 2026-12-09T14:55:00+00:00
+- CEI.V (COELACANTH ENERGY INC): +3.1% today at 0.67, last 30m +1.5%, volume pace 3.2x, rising since 2026-12-09T14:50:00+00:00
 
 ## TSX Venture: top by relative volume at last close
 
@@ -52,16 +62,16 @@ Market: S&P/TSX Composite 35,425.11 on 2026-12-08 (day +0.4%, month -2.8%, year 
 
 ## TSX Venture: top gainers in latest intraday pass
 
-- GCUC.V (GREEN CANADA URANIUM CORP): +45.5% at 0.08, volume pace 3.0x
-- DGC.V (DAURA GOLD CORP): +38.5% at 0.36, volume pace 28.15x
-- DMCU.V (DOMESTIC METALS CORP): +35.3% at 0.115, volume pace 0.84x
-- LIB.V (LIBERTYSTREAM INFRASTRUCTURE PA): +29.8% at 11.81, volume pace 1.22x
-- HDRO.V (PRIMARY HYDROGEN CORP): +20.0% at 0.9, volume pace 5.61x
-- PRG.V (PRECIPITATE GOLD CORP): +18.2% at 0.13, volume pace 5.79x
-- LMS.V (LATIN METALS INC): +16.7% at 0.245, volume pace 11.5x
-- STMP.V (STAMPER OIL AND GAS CORP): +16.7% at 0.07, volume pace 2.04x
-- STUV.V (STUVE GOLD CORP): +14.0% at 0.57, volume pace 0.34x
-- SEVA.V (SEVA MINING CORP): +12.5% at 0.225, volume pace 0.01x
+- RDU.V (RADIUS GOLD INC.): +48.4% at 0.46, volume pace 28.26x
+- RUSH.V (CAROLINA RUSH CORPORATION): +25.0% at 0.05, volume pace 0.0x
+- MGMA.V (MAGMA SILVER CORP): +16.7% at 0.07, volume pace 0.24x
+- LVX.V (LEVIATHAN METALS CORP): +16.7% at 0.21, volume pace 0.0x
+- VUL.V (VULCAN MINERALS INC): +15.6% at 0.37, volume pace 5.56x
+- MANU.V (MANHATTAN URANIUM DISCOVERY COR): +15.2% at 0.19, volume pace 0.0x
+- OZ.V (VALKEA RESOURCES CORP): +14.1% at 0.365, volume pace 0.0x
+- TGOL.V (THUNDER GOLD CORP): +12.5% at 0.135, volume pace 0.46x
+- CCEC.V (CANCAMBRIA ENERGY CORP): +11.4% at 0.195, volume pace 3.41x
+- WGF.V (WESCAN GOLDFIELDS INC): +11.1% at 0.1, volume pace 0.0x
 
 # TSX
 
@@ -89,8 +99,12 @@ Market: S&P/TSX Composite 35,425.11 on 2026-12-08 (day +0.4%, month -2.8%, year 
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- EPRX.TO (EUPRAXIA PHARMACEUTICALS INC): +11.0% today at 4.03, last 30m +1.5%, volume pace 15.48x, rising since 2026-12-08T20:35:00+00:00
-- GASX.TO (NG ENERGY INTERNATIONAL CORP): +3.9% today at 1.06, last 30m +0.9%, volume pace 1.91x, rising since 2026-12-08T21:00:00+00:00
+- HIVE.TO (HIVE DIGITAL TECHNOLOGIES LTD): +9.4% today at 1.97, last 30m +7.1%, volume pace 2.45x, rising since 2026-12-09T14:50:00+00:00
+- KEEL.TO (KEEL INFRASTRUCTURE CORP): +8.4% today at 2.06, last 30m +1.5%, volume pace 2.5x, rising since 2026-12-09T14:50:00+00:00
+- AIDX.TO (HEALWELL AI INC): +3.7% today at 0.425, last 30m +6.2%, volume pace 2.38x, rising since 2026-12-09T14:45:00+00:00
+- STGO.TO (STEPPE GOLD LTD): +3.3% today at 1.24, last 30m +3.3%, volume pace 1.99x, rising since 2026-12-09T15:00:00+00:00
+- HSTR.TO (HELIOSTAR METALS LTD): +3.2% today at 2.55, last 30m +2.0%, volume pace 1.57x, rising since 2026-12-09T14:55:00+00:00
+- BRE.TO (BRIDGEMARQ REAL ESTATE SERVICES): +3.1% today at 2.32, last 30m +1.8%, volume pace 2.63x, rising since 2026-12-09T15:05:00+00:00
 
 ## TSX: top by relative volume at last close
 
@@ -107,13 +121,13 @@ Market: S&P/TSX Composite 35,425.11 on 2026-12-08 (day +0.4%, month -2.8%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- AVCN.TO (AVICANNA INC): +21.4% at 0.085, volume pace 0.31x
-- SAU.TO (ST AUGUSTINE GOLD AND COPPER LT): +11.1% at 0.1, volume pace 0.06x
-- EPRX.TO (EUPRAXIA PHARMACEUTICALS INC): +11.0% at 4.03, volume pace 15.48x
-- ORIO.TO (ORION DIGITAL CORP): +8.5% at 1.79, volume pace 1.43x
-- COPR.TO (COPPERNICO METALS INC): +6.1% at 0.26, volume pace 0.12x
-- MOLY.TO (GREENLAND RESOURCES INC): +5.1% at 1.23, volume pace 2.8x
-- BYL.TO (BAYLIN TECHNOLOGIES INC): +4.2% at 0.125, volume pace 0.36x
-- GASX.TO (NG ENERGY INTERNATIONAL CORP): +3.9% at 1.06, volume pace 1.91x
-- PGIC.TO (PREMIUM GLOBAL INCOME SPLIT FUN): +3.2% at 5.15, volume pace 0.61x
-- GRA.TO (NANOXPLORE INC): +3.2% at 1.3, volume pace 7.1x
+- SAM.TO (STARCORE INTERNATIONAL MINES LT): +10.0% at 0.33, volume pace 0.0x
+- HIVE.TO (HIVE DIGITAL TECHNOLOGIES LTD): +9.4% at 1.97, volume pace 2.45x
+- FLT.TO (VOLATUS AEROSPACE INC): +8.7% at 0.375, volume pace 1.14x
+- KEEL.TO (KEEL INFRASTRUCTURE CORP): +8.4% at 2.06, volume pace 2.5x
+- NOU.TO (NOUVEAU MONDE GRAPHITE INC): +6.3% at 1.095, volume pace 0.62x
+- ELEF.TO (SILVER ELEPHANT MINING CORPORAT): +5.5% at 0.29, volume pace 0.41x
+- MDNA.TO (MEDICENNA THERAPEUTICS CORP): +5.0% at 0.21, volume pace 1.82x
+- BSX.TO (BELO SUN MINING CORP): +4.8% at 0.66, volume pace 0.37x
+- S.TO (SHERRITT INTL RV): +4.3% at 0.24, volume pace 0.92x
+- PNE.TO (PINE CLIFF ENERGY LTD): +3.9% at 0.54, volume pace 0.0x
