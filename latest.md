@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-09T14:06-07:00
+# Stock feed — 2026-12-09T15:28-07:00
 
-Tracking 739 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-08. Intraday data as of: 2026-12-09T21:00:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 739 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-09. Intraday data as of: 2026-12-09T21:00:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 757.07 on 2026-12-08 (day -0.4%, month -9.4%, year -19.4%, downtrend); live +1.7% at 21:00
-Market: S&P/TSX Composite 35,425.11 on 2026-12-08 (day +0.4%, month -2.8%, year +13.1%, uptrend); live +0.7% at 21:00
+Market: S&P/TSX Venture Composite 768.82 on 2026-12-09 (day +1.6%, month -6.5%, year -16.9%, downtrend)
+Market: S&P/TSX Composite 35,679.24 on 2026-12-09 (day +0.7%, month -1.4%, year +14.5%, uptrend)
 
 # TSX Venture
 
@@ -17,21 +17,25 @@ Market: S&P/TSX Composite 35,425.11 on 2026-12-08 (day +0.4%, month -2.8%, year 
 
 ## TSX Venture: washout watch (down 15%+ over 5 days, not fired yet; ready = already down 20%+)
 
-- EMO.V (EMERITA RESOURCES CORP): close 0.11, 5d -29.0%, ready, C$87k a day
-- DMX.V (DISTRICT METALS CORP): close 0.225, 5d -27.4%, ready, C$119k a day
-- EU.V (ENCORE ENERGY CORP): close 0.62, 5d -26.2%, ready, C$252k a day
-- NDA.V (NEPTUNE DIGITAL ASSETS CORP): close 0.31, 5d -21.5%, ready, C$79k a day
-- AEC.V (ANFIELD ENERGY INC): close 3.15, 5d -20.3%, ready, C$106k a day
-- DBG.V (DOUBLEVIEW GOLD CORP): close 0.81, 5d -19.8%, C$222k a day
-- CVV.V (CANALASKA URANIUM LTD): close 0.245, 5d -18.3%, C$92k a day
-- BBB.V (BRIXTON METALS CORPORATION): close 0.41, 5d -18.0%, C$77k a day
-- DMGI.V (DMG BLOCKCHAIN SOLUTIONS INC): close 0.29, 5d -17.1%, C$64k a day
-- SURG.V (SURGE COPPER CORP): close 0.28, 5d -15.2%, C$196k a day
+- EU.V (ENCORE ENERGY CORP): close 0.62, 5d -22.5%, ready, C$251k a day
+- ASE.V (ASANTE GOLD CORPORATION): close 0.19, 5d -22.4%, ready, C$599k a day
+- AEC.V (ANFIELD ENERGY INC): close 2.95, 5d -20.9%, ready, C$105k a day
+- DMX.V (DISTRICT METALS CORP): close 0.23, 5d -20.7%, ready, C$120k a day
+- DMGI.V (DMG BLOCKCHAIN SOLUTIONS INC): close 0.29, 5d -19.4%, C$63k a day
+- LTH.V (LITHIUM IONIC CORP): close 0.265, 5d -15.9%, C$60k a day
+- INTR.V (INTREPID METALS CORP): close 0.59, 5d -15.7%, C$110k a day
+- SCMI.V (SELKIRK COPPER MINES INC): close 0.75, 5d -15.7%, C$305k a day
 
 ## TSX Venture: flagged at last close (2+ of: above 50-day avg, volume spike >2x, new 52-week high)
 
-- LTC.V (LOTUS CREEK EXPLORATION INC): 2/3, close 4.54, rel vol 3.43x, 20d +6.8%, -5.0% vs 52w high
-- CCDS.V (CARRIER CONNECT DATA SOLUTIONS ): 2/3, close 1.39, rel vol 2.21x, 20d -0.7%, -36.8% vs 52w high
+- RDU.V (RADIUS GOLD INC.): 3/3, close 0.48, rel vol 8.51x, 20d +92.0%, +0.0% vs 52w high
+- SALT.V (ATLAS SALT INC): 2/3, close 1.5, rel vol 5.48x, 20d +4.9%, -16.2% vs 52w high
+- MGG.V (MINAURUM SILVER INC): 2/3, close 0.31, rel vol 3.84x, 20d +29.2%, -48.3% vs 52w high
+- SIG.V (SITKA GOLD CORP): 2/3, close 1.03, rel vol 2.85x, 20d +21.2%, -12.7% vs 52w high
+- MMET.V (MIATA METALS CORP): 2/3, close 0.71, rel vol 2.82x, 20d +4.4%, -13.4% vs 52w high
+- BZ.V (BENZ MINING CORP): 2/3, close 4.25, rel vol 2.17x, 20d -1.6%, -21.4% vs 52w high
+- AMX.V (AMEX GOLD MINING INC): 2/3, close 3.84, rel vol 2.11x, 20d +1.6%, -27.8% vs 52w high
+- TUF.V (HONEY BADGER SILVER INC): 2/3, close 0.73, rel vol 2.07x, 20d +12.3%, -37.6% vs 52w high
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
@@ -52,16 +56,16 @@ Market: S&P/TSX Composite 35,425.11 on 2026-12-08 (day +0.4%, month -2.8%, year 
 
 ## TSX Venture: top by relative volume at last close
 
-- LTC.V (LOTUS CREEK EXPLORATION INC): rel vol 3.43x, close 4.54, 20d +6.8%
-- BRVO.V (BRAVO MINING CORP): rel vol 3.12x, close 1.75, 20d -24.4%
-- RPX.V (RPX GOLD INC): rel vol 2.57x, close 0.095, 20d -32.1%
-- MACK.V (MACKAY GOLD AND SILVER CORP): rel vol 2.42x, close 2.82, 20d +0.4%
-- GHRT.V (GREENHEART GOLD INC): rel vol 2.31x, close 0.58, 20d -4.9%
-- DBG.V (DOUBLEVIEW GOLD CORP): rel vol 2.27x, close 0.81, 20d -43.0%
-- CCDS.V (CARRIER CONNECT DATA SOLUTIONS ): rel vol 2.21x, close 1.39, 20d -0.7%
-- MCI.V (MINNOVA CORP): rel vol 2.2x, close 0.135, 20d -3.6%
-- BZ.V (BENZ MINING CORP): rel vol 2.11x, close 3.96, 20d -10.8%
-- RDU.V (RADIUS GOLD INC.): rel vol 1.97x, close 0.31, 20d +19.2%
+- RDU.V (RADIUS GOLD INC.): rel vol 8.51x, close 0.48, 20d +92.0%
+- HHH.V (HELIUS MINERALS LIMITED): rel vol 7.81x, close 3.07, 20d -14.5%
+- SALT.V (ATLAS SALT INC): rel vol 5.48x, close 1.5, 20d +4.9%
+- TAU.V (THESIS GOLD AND SILVER INC): rel vol 4.4x, close 2.12, 20d -9.8%
+- MGG.V (MINAURUM SILVER INC): rel vol 3.84x, close 0.31, 20d +29.2%
+- COV.V (COVALON TECHNOLOGIES LTD): rel vol 3.67x, close 4.0, 20d -6.1%
+- LTH.V (LITHIUM IONIC CORP): rel vol 3.43x, close 0.265, 20d -38.4%
+- SIG.V (SITKA GOLD CORP): rel vol 2.85x, close 1.03, 20d +21.2%
+- MMET.V (MIATA METALS CORP): rel vol 2.82x, close 0.71, 20d +4.4%
+- BRVO.V (BRAVO MINING CORP): rel vol 2.69x, close 1.68, 20d -28.2%
 
 ## TSX Venture: top gainers in latest intraday pass
 
@@ -84,21 +88,24 @@ Market: S&P/TSX Composite 35,425.11 on 2026-12-08 (day +0.4%, month -2.8%, year 
 
 ## TSX: washouts at last close (down 20%+ over 5 days, then an up day on above-normal volume; hold ~20 days)
 
-- EPRX.TO (EUPRAXIA PHARMACEUTICALS INC): close 4.03, 5d -55.3%, day +11.0%, rel vol 6.1x
+- EPRX.TO (EUPRAXIA PHARMACEUTICALS INC): close 4.22, 5d -54.4%, day +4.7%, rel vol 2.0x
 
 ## TSX: washout watch (down 15%+ over 5 days, not fired yet; ready = already down 20%+)
 
-- NDM.TO (NORTHERN DYNASTY MINERALS LTD.): close 0.445, 5d -44.4%, ready, C$1,536k a day
-- AVL.TO (AVALON ADVANCED MATERIALS INC): close 3.66, 5d -24.5%, ready, C$72k a day
-- KEEL.TO (KEEL INFRASTRUCTURE CORP): close 1.9, 5d -20.8%, ready, C$8,836k a day
-- URE.TO (UR-ENERGY INC.): close 0.58, 5d -20.5%, ready, C$365k a day
-- IMP.TO (INTERMAP TECHNOLOGIES CORPORATI): close 0.58, 5d -18.3%, C$51k a day
-- HIVE.TO (HIVE DIGITAL TECHNOLOGIES LTD): close 1.8, 5d -17.4%, C$4,490k a day
-- LAC.TO (LITHIUM AMERICAS CORP): close 1.67, 5d -16.5%, C$3,583k a day
+- URE.TO (UR-ENERGY INC.): close 0.56, 5d -22.2%, ready, C$345k a day
+- AVL.TO (AVALON ADVANCED MATERIALS INC): close 3.7, 5d -18.3%, C$75k a day
+- KEEL.TO (KEEL INFRASTRUCTURE CORP): close 2.07, 5d -17.2%, C$8,786k a day
+- AIDX.TO (HEALWELL AI INC): close 0.43, 5d -15.7%, C$185k a day
 
 ## TSX: flagged at last close (2+ of: above 50-day avg, volume spike >2x, new 52-week high)
 
-- ALK.TO (ALKANE RESOURCES LIMITED): 2/3, close 1.74, rel vol 2.09x, 20d +0.6%, -14.3% vs 52w high
+- HLS.TO (HLS THERAPEUTICS INC): 2/3, close 4.05, rel vol 9.95x, 20d -3.3%, -19.0% vs 52w high
+- ALK.TO (ALKANE RESOURCES LIMITED): 2/3, close 1.77, rel vol 7.48x, 20d -0.6%, -12.8% vs 52w high
+- WGX.TO (WESTGOLD RESOURCES LIMITED): 2/3, close 5.9, rel vol 2.98x, 20d +4.6%, -23.3% vs 52w high
+- HSTR.TO (HELIOSTAR METALS LTD): 2/3, close 2.72, rel vol 2.56x, 20d +18.3%, -17.1% vs 52w high
+- PRL.TO (PROPEL HOLDINGS INC): 2/3, close 29.65, rel vol 2.56x, 20d +10.2%, -2.9% vs 52w high
+- GAU.TO (GALIANO GOLD INC): 2/3, close 3.25, rel vol 2.27x, 20d -4.7%, -33.7% vs 52w high
+- XLY.TO (AUXLY CANNABIS GROUP INC): 2/3, close 4.28, rel vol 0.46x, 20d +20.6%, +0.0% vs 52w high
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
@@ -117,16 +124,16 @@ Market: S&P/TSX Composite 35,425.11 on 2026-12-08 (day +0.4%, month -2.8%, year 
 
 ## TSX: top by relative volume at last close
 
-- EPRX.TO (EUPRAXIA PHARMACEUTICALS INC): rel vol 6.07x, close 4.03, 20d -62.9%
-- GRA.TO (NANOXPLORE INC): rel vol 3.75x, close 1.29, 20d -0.8%
-- MCB.TO (MCCOY GLOBAL INC): rel vol 2.46x, close 2.21, 20d -12.0%
-- ALK.TO (ALKANE RESOURCES LIMITED): rel vol 2.09x, close 1.74, 20d +0.6%
-- AVL.TO (AVALON ADVANCED MATERIALS INC): rel vol 2.0x, close 3.66, 20d -33.0%
-- GASX.TO (NG ENERGY INTERNATIONAL CORP): rel vol 1.96x, close 1.06, 20d +2.9%
-- IFA.TO (IFABRIC CORP): rel vol 1.7x, close 3.62, 20d -14.2%
-- MOLY.TO (GREENLAND RESOURCES INC): rel vol 1.7x, close 1.25, 20d -9.4%
-- URE.TO (UR-ENERGY INC.): rel vol 1.69x, close 0.58, 20d -39.6%
-- DCM.TO (DATA COMMUNICATIONS MGMT CORP): rel vol 1.64x, close 2.23, 20d -5.5%
+- HLS.TO (HLS THERAPEUTICS INC): rel vol 9.95x, close 4.05, 20d -3.3%
+- ALK.TO (ALKANE RESOURCES LIMITED): rel vol 7.48x, close 1.77, 20d -0.6%
+- AVL.TO (AVALON ADVANCED MATERIALS INC): rel vol 3.47x, close 3.7, 20d -39.8%
+- FVL.TO (FREEGOLD LIMITED): rel vol 3.4x, close 0.71, 20d -13.4%
+- SVI.TO (STORAGEVAULT CANADA INC): rel vol 3.16x, close 4.13, 20d -0.2%
+- WGX.TO (WESTGOLD RESOURCES LIMITED): rel vol 2.98x, close 5.9, 20d +4.6%
+- PGIC.TO (PREMIUM GLOBAL INCOME SPLIT FUN): rel vol 2.97x, close 5.18, 20d -16.6%
+- HSTR.TO (HELIOSTAR METALS LTD): rel vol 2.56x, close 2.72, 20d +18.3%
+- PRL.TO (PROPEL HOLDINGS INC): rel vol 2.56x, close 29.65, 20d +10.2%
+- XTRA.TO (XTRACT ONE TECHNOLGIES INC): rel vol 2.32x, close 0.365, 20d -15.1%
 
 ## TSX: top gainers in latest intraday pass
 
