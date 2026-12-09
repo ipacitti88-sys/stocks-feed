@@ -1,4 +1,4 @@
-# Stock feed — 2026-12-09T14:01-07:00
+# Stock feed — 2026-12-09T14:06-07:00
 
 Tracking 739 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-08. Intraday data as of: 2026-12-09T21:00:00+00:00 (Yahoo, ~15 min delayed).
 
@@ -134,9 +134,9 @@ Market: S&P/TSX Composite 35,425.11 on 2026-12-08 (day +0.4%, month -2.8%, year 
 - FLT.TO (VOLATUS AEROSPACE INC): +14.5% at 0.395, volume pace 1.22x
 - HIVE.TO (HIVE DIGITAL TECHNOLOGIES LTD): +12.2% at 2.02, volume pace 1.04x
 - HSTR.TO (HELIOSTAR METALS LTD): +11.3% at 2.75, volume pace 2.49x
+- TSK.TO (TALISKER RESOURCES LTD): +8.8% at 0.62, volume pace 1.12x
 - KEEL.TO (KEEL INFRASTRUCTURE CORP): +8.4% at 2.06, volume pace 1.02x
 - LUC.TO (LUCARA DIAMOND CORP): +8.0% at 0.135, volume pace 0.15x
 - BSX.TO (BELO SUN MINING CORP): +7.9% at 0.68, volume pace 1.46x
-- NOU.TO (NOUVEAU MONDE GRAPHITE INC): +7.8% at 1.11, volume pace 0.52x
 - HLS.TO (HLS THERAPEUTICS INC): +7.6% at 4.09, volume pace 18.69x
 - ITH.TO (INTERNATIONAL TOWER HILL MINES ): +7.6% at 1.99, volume pace 0.6x

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T14:01-07:00",
+ "generated": "2026-12-09T14:06-07:00",
  "last_close_day": "2026-12-08",
  "tracked": 739,
  "tracked_by_market": {
@@ -800,6 +800,17 @@
    "rising_since": "2026-12-09T20:50:00+00:00"
   },
   {
+   "ticker": "TSK.TO",
+   "name": "TALISKER RESOURCES LTD",
+   "as_of": "2026-12-09T21:00:00+00:00",
+   "last": 0.62,
+   "pct_day": 8.77,
+   "pct_30m": 5.98,
+   "volume_pace": 1.12,
+   "rising": false,
+   "rising_since": null
+  },
+  {
    "ticker": "KEEL.TO",
    "name": "KEEL INFRASTRUCTURE CORP",
    "as_of": "2026-12-09T21:00:00+00:00",
@@ -829,17 +840,6 @@
    "pct_day": 7.94,
    "pct_30m": 4.62,
    "volume_pace": 1.46,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "NOU.TO",
-   "name": "NOUVEAU MONDE GRAPHITE INC",
-   "as_of": "2026-12-09T21:00:00+00:00",
-   "last": 1.11,
-   "pct_day": 7.77,
-   "pct_30m": 3.26,
-   "volume_pace": 0.52,
    "rising": false,
    "rising_since": null
   },
