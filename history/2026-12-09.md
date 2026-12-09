@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-09T09:31-07:00
+# Stock feed — 2026-12-09T10:01-07:00
 
-Tracking 739 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-08. Intraday data as of: 2026-12-09T16:35:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 739 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-08. Intraday data as of: 2026-12-09T17:05:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 757.07 on 2026-12-08 (day -0.4%, month -9.4%, year -19.4%, downtrend); live +0.6% at 16:35
-Market: S&P/TSX Composite 35,425.11 on 2026-12-08 (day +0.4%, month -2.8%, year +13.1%, uptrend); live +0.5% at 16:35
+Market: S&P/TSX Venture Composite 757.07 on 2026-12-08 (day -0.4%, month -9.4%, year -19.4%, downtrend); live +0.2% at 17:05
+Market: S&P/TSX Composite 35,425.11 on 2026-12-08 (day +0.4%, month -2.8%, year +13.1%, uptrend); live +0.5% at 17:05
 
 # TSX Venture
 
@@ -35,11 +35,11 @@ Market: S&P/TSX Composite 35,425.11 on 2026-12-08 (day +0.4%, month -2.8%, year 
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- SIG.V (SITKA GOLD CORP): +9.8% today at 1.01, last 30m +2.0%, volume pace 3.68x, rising since 2026-12-09T15:20:00+00:00
+- RDU.V (RADIUS GOLD INC.): +37.1% today at 0.425, last 30m +3.7%, volume pace 15.55x, rising since 2026-12-09T16:40:00+00:00
+- SIG.V (SITKA GOLD CORP): +12.0% today at 1.03, last 30m +2.0%, volume pace 4.69x, rising since 2026-12-09T15:20:00+00:00
 - SEI.V (SINTANA ENERGY INC): +8.1% today at 0.335, last 30m +1.5%, volume pace 2.35x, rising since 2026-12-09T14:50:00+00:00
-- GGO.V (GALLEON GOLD CORP): +6.9% today at 1.165, last 30m +0.4%, volume pace 2.68x, rising since 2026-12-09T16:00:00+00:00
-- KTN.V (KOOTENAY SILVER INC): +5.3% today at 0.79, last 30m +1.3%, volume pace 1.84x, rising since 2026-12-09T16:10:00+00:00
-- GPH.V (GRAPHITE ONE INC): +3.6% today at 0.57, last 30m +1.8%, volume pace 2.08x, rising since 2026-12-09T16:20:00+00:00
+- BIG.V (HERCULES METALS CORP): +5.9% today at 1.25, last 30m +2.5%, volume pace 2.12x, rising since 2026-12-09T16:50:00+00:00
+- GPH.V (GRAPHITE ONE INC): +3.6% today at 0.57, last 30m +1.8%, volume pace 2.21x, rising since 2026-12-09T16:20:00+00:00
 
 ## TSX Venture: top by relative volume at last close
 
@@ -56,16 +56,16 @@ Market: S&P/TSX Composite 35,425.11 on 2026-12-08 (day +0.4%, month -2.8%, year 
 
 ## TSX Venture: top gainers in latest intraday pass
 
-- RDU.V (RADIUS GOLD INC.): +32.3% at 0.41, volume pace 18.58x
+- RDU.V (RADIUS GOLD INC.): +37.1% at 0.425, volume pace 15.55x
 - GPS.V (GREAT PLAINS METALS CORP): +25.8% at 0.195, volume pace 3.21x
-- COCO.V (COAST COPPER CORP): +20.4% at 0.325, volume pace 3.55x
+- NAIA.V (NAIA RELIEF INC): +25.0% at 0.2, volume pace 0.76x
 - PX.V (PELANGIO EXPLORATION INC.): +20.0% at 0.12, volume pace 1.14x
-- NAIA.V (NAIA RELIEF INC): +18.8% at 0.19, volume pace 1.14x
+- ALTU.V (ALTURA ENERGY CORP): +20.0% at 0.12, volume pace 0.89x
 - AUX.V (GOLDEN CROSS RESOURCES INC): +16.7% at 0.07, volume pace 0.74x
 - VUL.V (VULCAN MINERALS INC): +15.6% at 0.37, volume pace 2.64x
-- HPQ.V (HPQ SILICON INC): +15.4% at 0.075, volume pace 3.9x
-- FOR.V (FORTUNE BAY CORP): +14.9% at 0.54, volume pace 3.29x
-- TGOL.V (THUNDER GOLD CORP): +12.5% at 0.135, volume pace 0.29x
+- HPQ.V (HPQ SILICON INC): +15.4% at 0.075, volume pace 2.93x
+- FOR.V (FORTUNE BAY CORP): +14.9% at 0.54, volume pace 3.89x
+- TGOL.V (THUNDER GOLD CORP): +14.6% at 0.1375, volume pace 0.43x
 
 # TSX
 
@@ -93,10 +93,9 @@ Market: S&P/TSX Composite 35,425.11 on 2026-12-08 (day +0.4%, month -2.8%, year 
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- HIVE.TO (HIVE DIGITAL TECHNOLOGIES LTD): +12.2% today at 2.02, last 30m +1.0%, volume pace 1.84x, rising since 2026-12-09T16:15:00+00:00
-- PRL.TO (PROPEL HOLDINGS INC): +3.6% today at 28.71, last 30m +0.1%, volume pace 1.83x, rising since 2026-12-09T16:00:00+00:00
-- STLR.TO (STLLR GOLD INC): +3.4% today at 1.21, last 30m +2.5%, volume pace 1.81x, rising since 2026-12-09T16:30:00+00:00
-- HLS.TO (HLS THERAPEUTICS INC): +3.4% today at 3.93, last 30m +0.3%, volume pace 7.2x, rising since 2026-12-09T16:25:00+00:00
+- XTRA.TO (XTRACT ONE TECHNOLGIES INC): +5.9% today at 0.36, last 30m +2.9%, volume pace 4.21x, rising since 2026-12-09T16:55:00+00:00
+- HLS.TO (HLS THERAPEUTICS INC): +5.3% today at 4.0, last 30m +1.8%, volume pace 10.83x, rising since 2026-12-09T17:00:00+00:00
+- PRL.TO (PROPEL HOLDINGS INC): +3.8% today at 28.75, last 30m +0.0%, volume pace 1.77x, rising since 2026-12-09T17:00:00+00:00
 - DCM.TO (DATA COMMUNICATIONS MGMT CORP): +3.1% today at 2.3, last 30m +2.2%, volume pace 7.01x, rising since 2026-12-09T16:15:00+00:00
 
 ## TSX: top by relative volume at last close
@@ -114,13 +113,13 @@ Market: S&P/TSX Composite 35,425.11 on 2026-12-08 (day +0.4%, month -2.8%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- FLT.TO (VOLATUS AEROSPACE INC): +13.0% at 0.39, volume pace 2.42x
-- HIVE.TO (HIVE DIGITAL TECHNOLOGIES LTD): +12.2% at 2.02, volume pace 1.84x
-- SAM.TO (STARCORE INTERNATIONAL MINES LT): +10.0% at 0.33, volume pace 0.24x
-- KEEL.TO (KEEL INFRASTRUCTURE CORP): +7.1% at 2.035, volume pace 1.34x
-- HSTR.TO (HELIOSTAR METALS LTD): +6.9% at 2.64, volume pace 2.27x
+- FLT.TO (VOLATUS AEROSPACE INC): +13.0% at 0.39, volume pace 1.95x
+- HIVE.TO (HIVE DIGITAL TECHNOLOGIES LTD): +9.2% at 1.965, volume pace 1.69x
+- HSTR.TO (HELIOSTAR METALS LTD): +7.3% at 2.65, volume pace 1.91x
+- SAM.TO (STARCORE INTERNATIONAL MINES LT): +6.7% at 0.32, volume pace 0.17x
 - DYA.TO (DYNACERT INC): +6.7% at 0.08, volume pace 0.0x
-- ELVA.TO (ELECTROVAYA INC): +6.6% at 5.52, volume pace 1.16x
-- SVA.TO (SERNOVA BIOTHERAPEUTICS INC): +5.9% at 0.09, volume pace 3.85x
-- TSK.TO (TALISKER RESOURCES LTD): +5.3% at 0.6, volume pace 0.65x
+- XTRA.TO (XTRACT ONE TECHNOLGIES INC): +5.9% at 0.36, volume pace 4.21x
+- SVA.TO (SERNOVA BIOTHERAPEUTICS INC): +5.9% at 0.09, volume pace 2.26x
+- KEEL.TO (KEEL INFRASTRUCTURE CORP): +5.3% at 2.0, volume pace 1.11x
+- HLS.TO (HLS THERAPEUTICS INC): +5.3% at 4.0, volume pace 10.83x
 - CFF.TO (CONIFEX TIMBER INC): +5.0% at 0.105, volume pace 0.0x
