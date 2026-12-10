@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-09T15:28-07:00
+# Stock feed — 2026-12-10T08:01-07:00
 
-Tracking 739 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-09. Intraday data as of: 2026-12-09T21:00:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 739 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-09. Intraday data as of: 2026-12-10T15:05:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 768.82 on 2026-12-09 (day +1.6%, month -6.5%, year -16.9%, downtrend)
-Market: S&P/TSX Composite 35,679.24 on 2026-12-09 (day +0.7%, month -1.4%, year +14.5%, uptrend)
+Market: S&P/TSX Venture Composite 768.82 on 2026-12-09 (day +1.6%, month -6.5%, year -16.9%, downtrend); live -1.1% at 15:05
+Market: S&P/TSX Composite 35,679.24 on 2026-12-09 (day +0.7%, month -1.4%, year +14.5%, uptrend); live -0.8% at 15:05
 
 # TSX Venture
 
@@ -39,20 +39,10 @@ Market: S&P/TSX Composite 35,679.24 on 2026-12-09 (day +0.7%, month -1.4%, year 
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- RDU.V (RADIUS GOLD INC.): +54.8% today at 0.48, last 30m +3.2%, volume pace 7.61x, rising since 2026-12-09T20:55:00+00:00
-- MGG.V (MINAURUM SILVER INC): +17.3% today at 0.305, last 30m +7.0%, volume pace 3.86x, rising since 2026-12-09T20:55:00+00:00
-- SIG.V (SITKA GOLD CORP): +12.0% today at 1.03, last 30m +2.0%, volume pace 2.81x, rising since 2026-12-09T20:50:00+00:00
-- GGO.V (GALLEON GOLD CORP): +9.2% today at 1.19, last 30m +3.5%, volume pace 3.36x, rising since 2026-12-09T20:55:00+00:00
-- TUF.V (HONEY BADGER SILVER INC): +9.0% today at 0.73, last 30m +5.0%, volume pace 1.76x, rising since 2026-12-09T21:00:00+00:00
-- AGX.V (SILVER X MINING CORP): +8.1% today at 0.47, last 30m +9.3%, volume pace 1.94x, rising since 2026-12-09T21:00:00+00:00
-- BZ.V (BENZ MINING CORP): +7.1% today at 4.24, last 30m +1.7%, volume pace 2.19x, rising since 2026-12-09T20:50:00+00:00
-- TAU.V (THESIS GOLD AND SILVER INC): +7.0% today at 2.14, last 30m +4.4%, volume pace 4.33x, rising since 2026-12-09T20:55:00+00:00
-- GSKR.V (GOLDSKY RESOURCES CORP): +6.0% today at 2.46, last 30m +5.6%, volume pace 2.31x, rising since 2026-12-09T21:00:00+00:00
-- CANX.V (CANEX METALS INC): +5.5% today at 0.29, last 30m +3.6%, volume pace 1.84x, rising since 2026-12-09T20:05:00+00:00
-- FPC.V (FALCO RESOURCES LTD): +4.8% today at 0.3825, last 30m +0.7%, volume pace 2.38x, rising since 2026-12-09T20:50:00+00:00
-- TTS.V (TINTINA MINES LTD): +3.7% today at 1.67, last 30m +3.1%, volume pace 1.51x, rising since 2026-12-09T21:00:00+00:00
-- WSTR.V (WELLSTAR TECHNOLOGIES CORP): +3.6% today at 4.65, last 30m +2.2%, volume pace 3.56x, rising since 2026-12-09T21:00:00+00:00
-- PGLD.V (P2 GOLD INC): +3.1% today at 1.0, last 30m +2.0%, volume pace 1.61x, rising since 2026-12-09T20:50:00+00:00
+- GSR.V (GOLD STRIKE RESOURCES CORP): +12.9% today at 0.35, last 30m +9.4%, volume pace 15.59x, rising since 2026-12-10T14:45:00+00:00
+- COV.V (COVALON TECHNOLOGIES LTD): +11.0% today at 4.44, last 30m +2.1%, volume pace 31.1x, rising since 2026-12-10T14:45:00+00:00
+- SHL.V (HOMELAND NICKEL INC): +8.1% today at 0.335, last 30m +1.5%, volume pace 2.24x, rising since 2026-12-10T14:35:00+00:00
+- QNC.V (QUANTUM EMOTION CORP): +6.7% today at 2.24, last 30m +4.4%, volume pace 1.99x, rising since 2026-12-10T15:05:00+00:00
 
 ## TSX Venture: top by relative volume at last close
 
@@ -69,16 +59,16 @@ Market: S&P/TSX Composite 35,679.24 on 2026-12-09 (day +0.7%, month -1.4%, year 
 
 ## TSX Venture: top gainers in latest intraday pass
 
-- RDU.V (RADIUS GOLD INC.): +54.8% at 0.48, volume pace 7.61x
-- NAIA.V (NAIA RELIEF INC): +31.2% at 0.21, volume pace 2.42x
-- GPS.V (GREAT PLAINS METALS CORP): +29.0% at 0.2, volume pace 1.23x
-- PX.V (PELANGIO EXPLORATION INC.): +25.0% at 0.125, volume pace 1.24x
-- COCO.V (COAST COPPER CORP): +20.4% at 0.325, volume pace 4.83x
-- ALTU.V (ALTURA ENERGY CORP): +20.0% at 0.12, volume pace 0.46x
-- YARR.V (PIRATE GOLD CORP): +17.4% at 0.135, volume pace 1.56x
-- MGG.V (MINAURUM SILVER INC): +17.3% at 0.305, volume pace 3.86x
-- IMR.V (IMETAL RESOURCES INC): +16.7% at 0.14, volume pace 0.5x
-- OCI.V (ORECAP INVEST CORP): +16.0% at 0.145, volume pace 0.0x
+- NBM.V (NEO BATTERY MATERIALS LTD): +35.7% at 0.19, volume pace 9.66x
+- MRVL.V (MARVEL BIOSCIENCES CORP): +19.1% at 0.125, volume pace 0.0x
+- GPUS.V (ALSET AI VENTURES INC): +15.4% at 0.15, volume pace 0.33x
+- DAU.V (DESERT GOLD VENTURES INC.): +13.0% at 0.13, volume pace 9.98x
+- GSR.V (GOLD STRIKE RESOURCES CORP): +12.9% at 0.35, volume pace 15.59x
+- STUD.V (STALLION URANIUM CORP): +12.5% at 0.09, volume pace 0.0x
+- EPL.V (Eagle Plains Resources Ltd.): +12.1% at 0.185, volume pace 0.0x
+- COV.V (COVALON TECHNOLOGIES LTD): +11.0% at 4.44, volume pace 31.1x
+- PER.V (PERUVIAN METALS CORP): +10.5% at 0.105, volume pace 0.0x
+- PGZ.V (PAN GLOBAL RESOURCES INC.): +10.0% at 0.11, volume pace 0.0x
 
 # TSX
 
@@ -109,18 +99,7 @@ Market: S&P/TSX Composite 35,679.24 on 2026-12-09 (day +0.7%, month -1.4%, year 
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- HSTR.TO (HELIOSTAR METALS LTD): +11.3% today at 2.75, last 30m +5.4%, volume pace 2.49x, rising since 2026-12-09T20:50:00+00:00
-- HLS.TO (HLS THERAPEUTICS INC): +7.6% today at 4.09, last 30m +1.0%, volume pace 18.69x, rising since 2026-12-09T20:45:00+00:00
-- STGO.TO (STEPPE GOLD LTD): +7.5% today at 1.29, last 30m +4.9%, volume pace 2.92x, rising since 2026-12-09T20:50:00+00:00
-- XTRA.TO (XTRACT ONE TECHNOLGIES INC): +7.3% today at 0.365, last 30m +4.3%, volume pace 4.21x, rising since 2026-12-09T20:55:00+00:00
-- GAU.TO (GALIANO GOLD INC): +7.3% today at 3.25, last 30m +4.5%, volume pace 3.68x, rising since 2026-12-09T20:50:00+00:00
-- PRL.TO (PROPEL HOLDINGS INC): +7.0% today at 29.65, last 30m +1.2%, volume pace 2.4x, rising since 2026-12-09T20:45:00+00:00
-- STLR.TO (STLLR GOLD INC): +6.0% today at 1.24, last 30m +3.3%, volume pace 1.57x, rising since 2026-12-09T20:50:00+00:00
-- ELVA.TO (ELECTROVAYA INC): +5.8% today at 5.48, last 30m +2.4%, volume pace 1.61x, rising since 2026-12-09T20:50:00+00:00
-- DCM.TO (DATA COMMUNICATIONS MGMT CORP): +4.9% today at 2.34, last 30m +0.4%, volume pace 2.07x, rising since 2026-12-09T20:55:00+00:00
-- FVL.TO (FREEGOLD LIMITED): +4.3% today at 0.72, last 30m +4.3%, volume pace 1.91x, rising since 2026-12-09T21:00:00+00:00
-- ESI.TO (ENSIGN ENERGY SERVICES INC.): +4.0% today at 4.64, last 30m +1.1%, volume pace 1.76x, rising since 2026-12-09T20:40:00+00:00
-- ALK.TO (ALKANE RESOURCES LIMITED): +3.5% today at 1.8, last 30m +3.1%, volume pace 7.11x, rising since 2026-12-09T21:00:00+00:00
+- none
 
 ## TSX: top by relative volume at last close
 
@@ -137,13 +116,13 @@ Market: S&P/TSX Composite 35,679.24 on 2026-12-09 (day +0.7%, month -1.4%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- CFF.TO (CONIFEX TIMBER INC): +15.0% at 0.115, volume pace 0.86x
-- FLT.TO (VOLATUS AEROSPACE INC): +14.5% at 0.395, volume pace 1.22x
-- HIVE.TO (HIVE DIGITAL TECHNOLOGIES LTD): +12.2% at 2.02, volume pace 1.04x
-- HSTR.TO (HELIOSTAR METALS LTD): +11.3% at 2.75, volume pace 2.49x
-- TSK.TO (TALISKER RESOURCES LTD): +8.8% at 0.62, volume pace 1.12x
-- KEEL.TO (KEEL INFRASTRUCTURE CORP): +8.4% at 2.06, volume pace 1.02x
-- LUC.TO (LUCARA DIAMOND CORP): +8.0% at 0.135, volume pace 0.15x
-- BSX.TO (BELO SUN MINING CORP): +7.9% at 0.68, volume pace 1.46x
-- HLS.TO (HLS THERAPEUTICS INC): +7.6% at 4.09, volume pace 18.69x
-- ITH.TO (INTERNATIONAL TOWER HILL MINES ): +7.6% at 1.99, volume pace 0.6x
+- NCF.TO (NORTHCLIFF RESOURCES LTD): +7.3% at 0.295, volume pace 10.69x
+- DYA.TO (DYNACERT INC): +6.7% at 0.08, volume pace 0.0x
+- XNDU.TO (XANADU QUANTUM TECHNOLOGIES LIM): +3.2% at 3.55, volume pace 0.49x
+- AMC.TO (ARIZONA METALS CORP): +3.0% at 0.17, volume pace 0.0x
+- CVVY.TO (CAVVY ENERGY LTD): +2.8% at 1.83, volume pace 1.67x
+- QTRH.TO (QUARTERHILL INC): +2.6% at 2.35, volume pace 2.04x
+- MDP.TO (MEDEXUS PHARMACEUTICALS INC): +2.5% at 6.85, volume pace 0.34x
+- HAI.TO (HAIVISION SYSTEMS INC): +2.4% at 3.9, volume pace 0.0x
+- HOT-UN.TO (AMERICAN HOTEL INCOME PROPERTIE): +2.0% at 0.5, volume pace 0.0x
+- EDCU.TO (EDGE COPPER CORPORATION): +1.8% at 0.28, volume pace 0.0x
