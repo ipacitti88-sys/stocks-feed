@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T11:01-07:00",
+ "generated": "2026-12-10T11:31-07:00",
  "last_close_day": "2026-12-09",
  "tracked": 739,
  "tracked_by_market": {
@@ -535,27 +535,27 @@
    "added": "2026-10-11"
   }
  ],
- "live_as_of": "2026-12-10T18:05:00+00:00",
+ "live_as_of": "2026-12-10T18:35:00+00:00",
  "rising": [
   {
    "ticker": "COV.V",
    "name": "COVALON TECHNOLOGIES LTD",
-   "as_of": "2026-12-10T18:00:00+00:00",
+   "as_of": "2026-12-10T18:05:00+00:00",
    "last": 4.55,
    "pct_day": 13.75,
    "pct_30m": 1.11,
-   "volume_pace": 6.84,
+   "volume_pace": 6.81,
    "rising": true,
    "rising_since": "2026-12-10T17:20:00+00:00"
   },
   {
    "ticker": "PESO.V",
    "name": "PESORAMA INC",
-   "as_of": "2026-12-10T18:00:00+00:00",
-   "last": 0.67,
-   "pct_day": 3.08,
-   "pct_30m": 3.08,
-   "volume_pace": 2.29,
+   "as_of": "2026-12-10T18:15:00+00:00",
+   "last": 0.68,
+   "pct_day": 4.62,
+   "pct_30m": 1.49,
+   "volume_pace": 2.16,
    "rising": true,
    "rising_since": "2026-12-10T17:45:00+00:00"
   }
@@ -564,11 +564,11 @@
   {
    "ticker": "GPUS.V",
    "name": "ALSET AI VENTURES INC",
-   "as_of": "2026-12-10T17:00:00+00:00",
+   "as_of": "2026-12-10T18:15:00+00:00",
    "last": 0.175,
    "pct_day": 34.62,
-   "pct_30m": -2.78,
-   "volume_pace": 31.81,
+   "pct_30m": 0.0,
+   "volume_pace": 21.21,
    "rising": false,
    "rising_since": null
   },
@@ -579,7 +579,7 @@
    "last": 0.19,
    "pct_day": 15.15,
    "pct_30m": 2.7,
-   "volume_pace": 1.0,
+   "volume_pace": 1.49,
    "rising": false,
    "rising_since": null
   },
@@ -597,22 +597,22 @@
   {
    "ticker": "COV.V",
    "name": "COVALON TECHNOLOGIES LTD",
-   "as_of": "2026-12-10T18:00:00+00:00",
+   "as_of": "2026-12-10T18:05:00+00:00",
    "last": 4.55,
    "pct_day": 13.75,
    "pct_30m": 1.11,
-   "volume_pace": 6.84,
+   "volume_pace": 6.81,
    "rising": true,
    "rising_since": "2026-12-10T17:20:00+00:00"
   },
   {
    "ticker": "GSR.V",
    "name": "GOLD STRIKE RESOURCES CORP",
-   "as_of": "2026-12-10T17:55:00+00:00",
+   "as_of": "2026-12-10T18:20:00+00:00",
    "last": 0.35,
    "pct_day": 12.9,
-   "pct_30m": -1.41,
-   "volume_pace": 3.95,
+   "pct_30m": -2.78,
+   "volume_pace": 3.87,
    "rising": false,
    "rising_since": null
   },
@@ -645,18 +645,7 @@
    "last": 0.22,
    "pct_day": 10.0,
    "pct_30m": -6.38,
-   "volume_pace": 6.91,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "ADE.V",
-   "name": "ADEX MINING INC.",
-   "as_of": "2026-12-10T14:40:00+00:00",
-   "last": 0.165,
-   "pct_day": 10.0,
-   "pct_30m": 0.0,
-   "volume_pace": 0.0,
+   "volume_pace": 7.08,
    "rising": false,
    "rising_since": null
   },
@@ -668,6 +657,28 @@
    "pct_day": 9.52,
    "pct_30m": -8.0,
    "volume_pace": 0.67,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "VZZ.V",
+   "name": "VAL DOR MINING CORPORATION",
+   "as_of": "2026-12-10T15:15:00+00:00",
+   "last": 0.115,
+   "pct_day": 9.52,
+   "pct_30m": 0.0,
+   "volume_pace": 2.72,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "XTRA.TO",
+   "name": "XTRACT ONE TECHNOLGIES INC",
+   "as_of": "2026-12-10T18:30:00+00:00",
+   "last": 0.405,
+   "pct_day": 10.96,
+   "pct_30m": 9.46,
+   "volume_pace": 0.23,
    "rising": false,
    "rising_since": null
   },
@@ -696,11 +707,11 @@
   {
    "ticker": "AMC.TO",
    "name": "ARIZONA METALS CORP",
-   "as_of": "2026-12-10T17:55:00+00:00",
+   "as_of": "2026-12-10T18:35:00+00:00",
    "last": 0.175,
    "pct_day": 6.06,
    "pct_30m": 0.0,
-   "volume_pace": 0.93,
+   "volume_pace": 1.01,
    "rising": false,
    "rising_since": null
   },
@@ -718,11 +729,11 @@
   {
    "ticker": "XNDU.TO",
    "name": "XANADU QUANTUM TECHNOLOGIES LIM",
-   "as_of": "2026-12-10T18:00:00+00:00",
-   "last": 3.57,
-   "pct_day": 3.78,
-   "pct_30m": -3.51,
-   "volume_pace": 0.86,
+   "as_of": "2026-12-10T18:35:00+00:00",
+   "last": 3.59,
+   "pct_day": 4.36,
+   "pct_30m": 0.28,
+   "volume_pace": 0.76,
    "rising": false,
    "rising_since": null
   },
@@ -740,33 +751,11 @@
   {
    "ticker": "HLS.TO",
    "name": "HLS THERAPEUTICS INC",
-   "as_of": "2026-12-10T17:00:00+00:00",
-   "last": 4.17,
-   "pct_day": 2.96,
-   "pct_30m": 1.71,
-   "volume_pace": 3.35,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "MAXQ.TO",
-   "name": "Maritime Launch Services Inc.",
-   "as_of": "2026-12-10T17:55:00+00:00",
-   "last": 0.37,
-   "pct_day": 2.78,
-   "pct_30m": 1.37,
-   "volume_pace": 0.42,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "AVL.TO",
-   "name": "AVALON ADVANCED MATERIALS INC",
-   "as_of": "2026-12-10T17:55:00+00:00",
-   "last": 3.79,
-   "pct_day": 2.43,
-   "pct_30m": -0.26,
-   "volume_pace": 17.94,
+   "as_of": "2026-12-10T18:30:00+00:00",
+   "last": 4.15,
+   "pct_day": 2.47,
+   "pct_30m": -0.48,
+   "volume_pace": 2.1,
    "rising": false,
    "rising_since": null
   },
@@ -778,6 +767,17 @@
    "pct_day": 2.04,
    "pct_30m": 0.0,
    "volume_pace": 0.28,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "EDT.TO",
+   "name": "SPECTRAL MEDICAL INC",
+   "as_of": "2026-12-10T18:30:00+00:00",
+   "last": 1.02,
+   "pct_day": 2.0,
+   "pct_30m": 0.0,
+   "volume_pace": 0.82,
    "rising": false,
    "rising_since": null
   }
@@ -1381,9 +1381,9 @@
    "ma200": 924.91,
    "above_ma200": false,
    "live": {
-    "as_of": "2026-12-10T18:05:00+00:00",
-    "last": 751.39,
-    "pct_day": -2.27
+    "as_of": "2026-12-10T18:35:00+00:00",
+    "last": 749.48,
+    "pct_day": -2.52
    }
   },
   "^GSPTSE": {
@@ -1984,9 +1984,9 @@
    "ma200": 34900.83,
    "above_ma200": true,
    "live": {
-    "as_of": "2026-12-10T18:05:00+00:00",
-    "last": 35000.43,
-    "pct_day": -1.9
+    "as_of": "2026-12-10T18:35:00+00:00",
+    "last": 34963.17,
+    "pct_day": -2.01
    }
   }
  },
