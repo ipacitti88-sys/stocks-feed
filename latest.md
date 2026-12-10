@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-10T09:31-07:00
+# Stock feed — 2026-12-10T10:01-07:00
 
-Tracking 739 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-09. Intraday data as of: 2026-12-10T16:35:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 739 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-09. Intraday data as of: 2026-12-10T17:05:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 768.82 on 2026-12-09 (day +1.6%, month -6.5%, year -16.9%, downtrend); live -2.2% at 16:35
-Market: S&P/TSX Composite 35,679.24 on 2026-12-09 (day +0.7%, month -1.4%, year +14.5%, uptrend); live -1.6% at 16:35
+Market: S&P/TSX Venture Composite 768.82 on 2026-12-09 (day +1.6%, month -6.5%, year -16.9%, downtrend); live -2.1% at 17:05
+Market: S&P/TSX Composite 35,679.24 on 2026-12-09 (day +0.7%, month -1.4%, year +14.5%, uptrend); live -1.5% at 17:05
 
 # TSX Venture
 
@@ -39,8 +39,8 @@ Market: S&P/TSX Composite 35,679.24 on 2026-12-09 (day +0.7%, month -1.4%, year 
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- COV.V (COVALON TECHNOLOGIES LTD): +11.5% today at 4.46, last 30m +3.5%, volume pace 12.01x, rising since 2026-12-10T16:10:00+00:00
-- QNC.V (QUANTUM EMOTION CORP): +6.2% today at 2.23, last 30m +3.2%, volume pace 1.52x, rising since 2026-12-10T16:20:00+00:00
+- GSR.V (GOLD STRIKE RESOURCES CORP): +16.1% today at 0.36, last 30m +1.4%, volume pace 5.29x, rising since 2026-12-10T16:40:00+00:00
+- KCP.V (KING COPPER DISCOVERY CORP): +4.0% today at 0.52, last 30m +1.0%, volume pace 1.94x, rising since 2026-12-10T16:40:00+00:00
 
 ## TSX Venture: top by relative volume at last close
 
@@ -57,16 +57,16 @@ Market: S&P/TSX Composite 35,679.24 on 2026-12-09 (day +0.7%, month -1.4%, year 
 
 ## TSX Venture: top gainers in latest intraday pass
 
-- GPUS.V (ALSET AI VENTURES INC): +38.5% at 0.18, volume pace 63.05x
-- MOGL.V (MOGUL MOUNTAIN VENTURES CORPORA): +20.0% at 0.24, volume pace 16.33x
-- NBM.V (NEO BATTERY MATERIALS LTD): +17.9% at 0.165, volume pace 9.75x
-- GSR.V (GOLD STRIKE RESOURCES CORP): +14.5% at 0.355, volume pace 6.35x
+- GPUS.V (ALSET AI VENTURES INC): +34.6% at 0.175, volume pace 31.8x
+- NBM.V (NEO BATTERY MATERIALS LTD): +21.4% at 0.17, volume pace 8.52x
+- MOGL.V (MOGUL MOUNTAIN VENTURES CORPORA): +17.5% at 0.235, volume pace 9.44x
+- GSR.V (GOLD STRIKE RESOURCES CORP): +16.1% at 0.36, volume pace 5.29x
 - EPL.V (Eagle Plains Resources Ltd.): +12.1% at 0.185, volume pace 0.0x
-- COV.V (COVALON TECHNOLOGIES LTD): +11.5% at 4.46, volume pace 12.01x
+- COV.V (COVALON TECHNOLOGIES LTD): +11.2% at 4.45, volume pace 10.09x
 - AZEM.V (ARIZONA EAGLE MINING CORP): +11.1% at 0.5, volume pace 0.56x
 - USCU.V (US COPPER CORP): +10.0% at 0.055, volume pace 9.27x
-- MANU.V (MANHATTAN URANIUM DISCOVERY COR): +10.0% at 0.165, volume pace 0.24x
 - ADE.V (ADEX MINING INC.): +10.0% at 0.165, volume pace 0.0x
+- MRVL.V (MARVEL BIOSCIENCES CORP): +9.5% at 0.115, volume pace 0.67x
 
 # TSX
 
@@ -114,13 +114,13 @@ Market: S&P/TSX Composite 35,679.24 on 2026-12-09 (day +0.7%, month -1.4%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- AMC.TO (ARIZONA METALS CORP): +9.1% at 0.18, volume pace 0.61x
+- AMC.TO (ARIZONA METALS CORP): +9.1% at 0.18, volume pace 0.63x
 - BYL.TO (BAYLIN TECHNOLOGIES INC): +8.3% at 0.13, volume pace 0.0x
+- XNDU.TO (XANADU QUANTUM TECHNOLOGIES LIM): +7.6% at 3.7, volume pace 0.85x
 - AVCN.TO (AVICANNA INC): +6.7% at 0.08, volume pace 10.47x
-- XNDU.TO (XANADU QUANTUM TECHNOLOGIES LIM): +5.5% at 3.63, volume pace 0.83x
-- NCF.TO (NORTHCLIFF RESOURCES LTD): +3.6% at 0.285, volume pace 9.6x
+- NCF.TO (NORTHCLIFF RESOURCES LTD): +3.6% at 0.285, volume pace 6.33x
 - GMX.TO (GLOBEX MINING ENTERPRISES INC): +3.4% at 1.84, volume pace 2.51x
 - GRN.TO (GREENLANE RENEWABLES INC): +3.0% at 0.17, volume pace 0.0x
-- MTEK.TO (METATEK GROUP LTD): +3.0% at 3.07, volume pace 0.92x
-- HAI.TO (HAIVISION SYSTEMS INC): +2.1% at 3.89, volume pace 0.1x
-- HOT-UN.TO (AMERICAN HOTEL INCOME PROPERTIE): +2.0% at 0.5, volume pace 0.0x
+- MTEK.TO (METATEK GROUP LTD): +3.0% at 3.07, volume pace 0.84x
+- HLS.TO (HLS THERAPEUTICS INC): +3.0% at 4.17, volume pace 2.31x
+- MAXQ.TO (Maritime Launch Services Inc.): +2.8% at 0.37, volume pace 0.49x
