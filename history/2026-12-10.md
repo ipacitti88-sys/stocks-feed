@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-10T08:01-07:00
+# Stock feed — 2026-12-10T08:31-07:00
 
-Tracking 739 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-09. Intraday data as of: 2026-12-10T15:05:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 739 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-09. Intraday data as of: 2026-12-10T15:35:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 768.82 on 2026-12-09 (day +1.6%, month -6.5%, year -16.9%, downtrend); live -1.1% at 15:05
-Market: S&P/TSX Composite 35,679.24 on 2026-12-09 (day +0.7%, month -1.4%, year +14.5%, uptrend); live -0.8% at 15:05
+Market: S&P/TSX Venture Composite 768.82 on 2026-12-09 (day +1.6%, month -6.5%, year -16.9%, downtrend); live -1.9% at 15:35
+Market: S&P/TSX Composite 35,679.24 on 2026-12-09 (day +0.7%, month -1.4%, year +14.5%, uptrend); live -1.3% at 15:35
 
 # TSX Venture
 
@@ -39,10 +39,8 @@ Market: S&P/TSX Composite 35,679.24 on 2026-12-09 (day +0.7%, month -1.4%, year 
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- GSR.V (GOLD STRIKE RESOURCES CORP): +12.9% today at 0.35, last 30m +9.4%, volume pace 15.59x, rising since 2026-12-10T14:45:00+00:00
-- COV.V (COVALON TECHNOLOGIES LTD): +11.0% today at 4.44, last 30m +2.1%, volume pace 31.1x, rising since 2026-12-10T14:45:00+00:00
-- SHL.V (HOMELAND NICKEL INC): +8.1% today at 0.335, last 30m +1.5%, volume pace 2.24x, rising since 2026-12-10T14:35:00+00:00
-- QNC.V (QUANTUM EMOTION CORP): +6.7% today at 2.24, last 30m +4.4%, volume pace 1.99x, rising since 2026-12-10T15:05:00+00:00
+- GSR.V (GOLD STRIKE RESOURCES CORP): +16.1% today at 0.36, last 30m +2.9%, volume pace 10.33x, rising since 2026-12-10T15:30:00+00:00
+- SOI.V (Sirios Resources Inc.): +10.2% today at 2.7, last 30m +10.2%, volume pace 4.44x, rising since 2026-12-10T15:15:00+00:00
 
 ## TSX Venture: top by relative volume at last close
 
@@ -59,15 +57,15 @@ Market: S&P/TSX Composite 35,679.24 on 2026-12-09 (day +0.7%, month -1.4%, year 
 
 ## TSX Venture: top gainers in latest intraday pass
 
-- NBM.V (NEO BATTERY MATERIALS LTD): +35.7% at 0.19, volume pace 9.66x
+- GPUS.V (ALSET AI VENTURES INC): +42.3% at 0.185, volume pace 68.88x
+- NBM.V (NEO BATTERY MATERIALS LTD): +32.1% at 0.185, volume pace 11.53x
+- MOGL.V (MOGUL MOUNTAIN VENTURES CORPORA): +25.0% at 0.25, volume pace 22.79x
 - MRVL.V (MARVEL BIOSCIENCES CORP): +19.1% at 0.125, volume pace 0.0x
-- GPUS.V (ALSET AI VENTURES INC): +15.4% at 0.15, volume pace 0.33x
-- DAU.V (DESERT GOLD VENTURES INC.): +13.0% at 0.13, volume pace 9.98x
-- GSR.V (GOLD STRIKE RESOURCES CORP): +12.9% at 0.35, volume pace 15.59x
+- GSR.V (GOLD STRIKE RESOURCES CORP): +16.1% at 0.36, volume pace 10.33x
 - STUD.V (STALLION URANIUM CORP): +12.5% at 0.09, volume pace 0.0x
 - EPL.V (Eagle Plains Resources Ltd.): +12.1% at 0.185, volume pace 0.0x
-- COV.V (COVALON TECHNOLOGIES LTD): +11.0% at 4.44, volume pace 31.1x
 - PER.V (PERUVIAN METALS CORP): +10.5% at 0.105, volume pace 0.0x
+- SOI.V (Sirios Resources Inc.): +10.2% at 2.7, volume pace 4.44x
 - PGZ.V (PAN GLOBAL RESOURCES INC.): +10.0% at 0.11, volume pace 0.0x
 
 # TSX
@@ -116,13 +114,13 @@ Market: S&P/TSX Composite 35,679.24 on 2026-12-09 (day +0.7%, month -1.4%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- NCF.TO (NORTHCLIFF RESOURCES LTD): +7.3% at 0.295, volume pace 10.69x
+- BYL.TO (BAYLIN TECHNOLOGIES INC): +8.3% at 0.13, volume pace 0.0x
+- NCF.TO (NORTHCLIFF RESOURCES LTD): +7.3% at 0.295, volume pace 19.33x
 - DYA.TO (DYNACERT INC): +6.7% at 0.08, volume pace 0.0x
-- XNDU.TO (XANADU QUANTUM TECHNOLOGIES LIM): +3.2% at 3.55, volume pace 0.49x
-- AMC.TO (ARIZONA METALS CORP): +3.0% at 0.17, volume pace 0.0x
-- CVVY.TO (CAVVY ENERGY LTD): +2.8% at 1.83, volume pace 1.67x
-- QTRH.TO (QUARTERHILL INC): +2.6% at 2.35, volume pace 2.04x
-- MDP.TO (MEDEXUS PHARMACEUTICALS INC): +2.5% at 6.85, volume pace 0.34x
-- HAI.TO (HAIVISION SYSTEMS INC): +2.4% at 3.9, volume pace 0.0x
+- AVCN.TO (AVICANNA INC): +6.7% at 0.08, volume pace 6.69x
+- XNDU.TO (XANADU QUANTUM TECHNOLOGIES LIM): +3.2% at 3.55, volume pace 0.88x
+- GRN.TO (GREENLANE RENEWABLES INC): +3.0% at 0.17, volume pace 0.0x
+- HLS.TO (HLS THERAPEUTICS INC): +2.8% at 4.165, volume pace 0.01x
+- MDP.TO (MEDEXUS PHARMACEUTICALS INC): +2.1% at 6.82, volume pace 0.39x
+- HAI.TO (HAIVISION SYSTEMS INC): +2.1% at 3.89, volume pace 0.0x
 - HOT-UN.TO (AMERICAN HOTEL INCOME PROPERTIE): +2.0% at 0.5, volume pace 0.0x
-- EDCU.TO (EDGE COPPER CORPORATION): +1.8% at 0.28, volume pace 0.0x
