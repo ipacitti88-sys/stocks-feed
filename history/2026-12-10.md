@@ -1,4 +1,4 @@
-# Stock feed — 2026-12-10T14:01-07:00
+# Stock feed — 2026-12-10T14:06-07:00
 
 Tracking 739 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-09. Intraday data as of: 2026-12-10T21:00:00+00:00 (Yahoo, ~15 min delayed).
 
@@ -59,12 +59,12 @@ Market: S&P/TSX Composite 35,679.24 on 2026-12-09 (day +0.7%, month -1.4%, year 
 ## TSX Venture: top gainers in latest intraday pass
 
 - GPUS.V (ALSET AI VENTURES INC): +38.5% at 0.18, volume pace 12.48x
-- ASE.V (ASANTE GOLD CORPORATION): +18.4% at 0.225, volume pace 0.2x
 - FROG.V (BULLFROG GOLD CORPORATION): +16.7% at 0.14, volume pace 0.18x
 - NBM.V (NEO BATTERY MATERIALS LTD): +14.3% at 0.16, volume pace 3.44x
 - VZZ.V (VAL DOR MINING CORPORATION): +14.3% at 0.12, volume pace 0.48x
+- ASE.V (ASANTE GOLD CORPORATION): +13.2% at 0.215, volume pace 0.2x
 - DAU.V (DESERT GOLD VENTURES INC.): +13.0% at 0.13, volume pace 4.19x
-- GSR.V (GOLD STRIKE RESOURCES CORP): +12.9% at 0.35, volume pace 2.93x
+- GSR.V (GOLD STRIKE RESOURCES CORP): +12.9% at 0.35, volume pace 2.9x
 - VLC.V (VELOCITY MINERALS LTD): +12.2% at 0.23, volume pace 1.14x
 - COV.V (COVALON TECHNOLOGIES LTD): +11.2% at 4.45, volume pace 4.17x
 - AZEM.V (ARIZONA EAGLE MINING CORP): +11.1% at 0.5, volume pace 0.56x
@@ -124,4 +124,4 @@ Market: S&P/TSX Composite 35,679.24 on 2026-12-09 (day +0.7%, month -1.4%, year 
 - MAXQ.TO (Maritime Launch Services Inc.): +2.8% at 0.37, volume pace 0.34x
 - XTRA.TO (XTRACT ONE TECHNOLGIES INC): +2.7% at 0.375, volume pace 0.77x
 - GMX.TO (GLOBEX MINING ENTERPRISES INC): +2.2% at 1.82, volume pace 1.42x
-- HOT-UN.TO (AMERICAN HOTEL INCOME PROPERTIE): +2.0% at 0.5, volume pace 0.43x
+- HOT-UN.TO (AMERICAN HOTEL INCOME PROPERTIE): +2.0% at 0.5, volume pace 0.44x

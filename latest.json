@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T14:01-07:00",
+ "generated": "2026-12-10T14:06-07:00",
  "last_close_day": "2026-12-09",
  "tracked": 739,
  "tracked_by_market": {
@@ -584,17 +584,6 @@
    "rising_since": null
   },
   {
-   "ticker": "ASE.V",
-   "name": "ASANTE GOLD CORPORATION",
-   "as_of": "2026-12-10T21:00:00+00:00",
-   "last": 0.225,
-   "pct_day": 18.42,
-   "pct_30m": 12.5,
-   "volume_pace": 0.2,
-   "rising": false,
-   "rising_since": null
-  },
-  {
    "ticker": "FROG.V",
    "name": "BULLFROG GOLD CORPORATION",
    "as_of": "2026-12-10T19:05:00+00:00",
@@ -619,11 +608,22 @@
   {
    "ticker": "VZZ.V",
    "name": "VAL DOR MINING CORPORATION",
-   "as_of": "2026-12-10T20:20:00+00:00",
+   "as_of": "2026-12-10T20:45:00+00:00",
    "last": 0.12,
    "pct_day": 14.29,
-   "pct_30m": 4.35,
+   "pct_30m": 0.0,
    "volume_pace": 0.48,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "ASE.V",
+   "name": "ASANTE GOLD CORPORATION",
+   "as_of": "2026-12-10T21:00:00+00:00",
+   "last": 0.215,
+   "pct_day": 13.16,
+   "pct_30m": 7.5,
+   "volume_pace": 0.2,
    "rising": false,
    "rising_since": null
   },
@@ -641,21 +641,21 @@
   {
    "ticker": "GSR.V",
    "name": "GOLD STRIKE RESOURCES CORP",
-   "as_of": "2026-12-10T20:45:00+00:00",
+   "as_of": "2026-12-10T20:50:00+00:00",
    "last": 0.35,
    "pct_day": 12.9,
    "pct_30m": 0.0,
-   "volume_pace": 2.93,
+   "volume_pace": 2.9,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "VLC.V",
    "name": "VELOCITY MINERALS LTD",
-   "as_of": "2026-12-10T20:05:00+00:00",
+   "as_of": "2026-12-10T20:45:00+00:00",
    "last": 0.23,
    "pct_day": 12.2,
-   "pct_30m": 4.55,
+   "pct_30m": 0.0,
    "volume_pace": 1.14,
    "rising": false,
    "rising_since": null
@@ -784,11 +784,11 @@
   {
    "ticker": "HOT-UN.TO",
    "name": "AMERICAN HOTEL INCOME PROPERTIE",
-   "as_of": "2026-12-10T20:30:00+00:00",
+   "as_of": "2026-12-10T20:45:00+00:00",
    "last": 0.5,
    "pct_day": 2.04,
    "pct_30m": 0.0,
-   "volume_pace": 0.43,
+   "volume_pace": 0.44,
    "rising": false,
    "rising_since": null
   }
