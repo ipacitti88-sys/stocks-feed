@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-10T10:31-07:00
+# Stock feed — 2026-12-10T11:01-07:00
 
-Tracking 739 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-09. Intraday data as of: 2026-12-10T17:35:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 739 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-09. Intraday data as of: 2026-12-10T18:05:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 768.82 on 2026-12-09 (day +1.6%, month -6.5%, year -16.9%, downtrend); live -2.3% at 17:35
-Market: S&P/TSX Composite 35,679.24 on 2026-12-09 (day +0.7%, month -1.4%, year +14.5%, uptrend); live -1.8% at 17:35
+Market: S&P/TSX Venture Composite 768.82 on 2026-12-09 (day +1.6%, month -6.5%, year -16.9%, downtrend); live -2.3% at 18:05
+Market: S&P/TSX Composite 35,679.24 on 2026-12-09 (day +0.7%, month -1.4%, year +14.5%, uptrend); live -1.9% at 18:05
 
 # TSX Venture
 
@@ -39,7 +39,8 @@ Market: S&P/TSX Composite 35,679.24 on 2026-12-09 (day +0.7%, month -1.4%, year 
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- COV.V (COVALON TECHNOLOGIES LTD): +12.5% today at 4.5, last 30m +1.1%, volume pace 8.42x, rising since 2026-12-10T17:20:00+00:00
+- COV.V (COVALON TECHNOLOGIES LTD): +13.8% today at 4.55, last 30m +1.1%, volume pace 6.84x, rising since 2026-12-10T17:20:00+00:00
+- PESO.V (PESORAMA INC): +3.1% today at 0.67, last 30m +3.1%, volume pace 2.29x, rising since 2026-12-10T17:45:00+00:00
 
 ## TSX Venture: top by relative volume at last close
 
@@ -57,15 +58,15 @@ Market: S&P/TSX Composite 35,679.24 on 2026-12-09 (day +0.7%, month -1.4%, year 
 ## TSX Venture: top gainers in latest intraday pass
 
 - GPUS.V (ALSET AI VENTURES INC): +34.6% at 0.175, volume pace 31.81x
-- MOGL.V (MOGUL MOUNTAIN VENTURES CORPORA): +17.5% at 0.235, volume pace 9.56x
-- GSR.V (GOLD STRIKE RESOURCES CORP): +14.5% at 0.355, volume pace 4.44x
-- NBM.V (NEO BATTERY MATERIALS LTD): +14.3% at 0.16, volume pace 6.92x
-- DAU.V (DESERT GOLD VENTURES INC.): +13.0% at 0.13, volume pace 8.08x
-- COV.V (COVALON TECHNOLOGIES LTD): +12.5% at 4.5, volume pace 8.42x
-- EPL.V (Eagle Plains Resources Ltd.): +12.1% at 0.185, volume pace 0.0x
+- EPL.V (Eagle Plains Resources Ltd.): +15.2% at 0.19, volume pace 1.0x
+- NBM.V (NEO BATTERY MATERIALS LTD): +14.3% at 0.16, volume pace 6.28x
+- COV.V (COVALON TECHNOLOGIES LTD): +13.8% at 4.55, volume pace 6.84x
+- GSR.V (GOLD STRIKE RESOURCES CORP): +12.9% at 0.35, volume pace 3.95x
 - AZEM.V (ARIZONA EAGLE MINING CORP): +11.1% at 0.5, volume pace 0.56x
 - USCU.V (US COPPER CORP): +10.0% at 0.055, volume pace 9.27x
+- MOGL.V (MOGUL MOUNTAIN VENTURES CORPORA): +10.0% at 0.22, volume pace 6.91x
 - ADE.V (ADEX MINING INC.): +10.0% at 0.165, volume pace 0.0x
+- MRVL.V (MARVEL BIOSCIENCES CORP): +9.5% at 0.115, volume pace 0.67x
 
 # TSX
 
@@ -113,13 +114,13 @@ Market: S&P/TSX Composite 35,679.24 on 2026-12-09 (day +0.7%, month -1.4%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- BYL.TO (BAYLIN TECHNOLOGIES INC): +8.3% at 0.13, volume pace 0.0x
-- XNDU.TO (XANADU QUANTUM TECHNOLOGIES LIM): +7.6% at 3.7, volume pace 0.9x
+- BYL.TO (BAYLIN TECHNOLOGIES INC): +8.3% at 0.13, volume pace 0.01x
 - AVCN.TO (AVICANNA INC): +6.7% at 0.08, volume pace 10.47x
-- AMC.TO (ARIZONA METALS CORP): +6.1% at 0.175, volume pace 0.91x
-- NCF.TO (NORTHCLIFF RESOURCES LTD): +3.6% at 0.285, volume pace 6.33x
+- AMC.TO (ARIZONA METALS CORP): +6.1% at 0.175, volume pace 0.93x
+- NCF.TO (NORTHCLIFF RESOURCES LTD): +5.5% at 0.29, volume pace 5.53x
+- XNDU.TO (XANADU QUANTUM TECHNOLOGIES LIM): +3.8% at 3.57, volume pace 0.86x
 - GRN.TO (GREENLANE RENEWABLES INC): +3.0% at 0.17, volume pace 0.0x
 - HLS.TO (HLS THERAPEUTICS INC): +3.0% at 4.17, volume pace 3.35x
-- LAM.TO (LARAMIDE RESOURCES LTD.): +2.5% at 0.41, volume pace 0.19x
+- MAXQ.TO (Maritime Launch Services Inc.): +2.8% at 0.37, volume pace 0.42x
+- AVL.TO (AVALON ADVANCED MATERIALS INC): +2.4% at 3.79, volume pace 17.94x
 - HOT-UN.TO (AMERICAN HOTEL INCOME PROPERTIE): +2.0% at 0.5, volume pace 0.28x
-- EDT.TO (SPECTRAL MEDICAL INC): +2.0% at 1.02, volume pace 0.29x
