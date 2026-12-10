@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T09:01-07:00",
+ "generated": "2026-12-10T09:31-07:00",
  "last_close_day": "2026-12-09",
  "tracked": 739,
  "tracked_by_market": {
@@ -535,29 +535,40 @@
    "added": "2026-10-11"
   }
  ],
- "live_as_of": "2026-12-10T16:05:00+00:00",
+ "live_as_of": "2026-12-10T16:35:00+00:00",
  "rising": [
   {
-   "ticker": "GSR.V",
-   "name": "GOLD STRIKE RESOURCES CORP",
-   "as_of": "2026-12-10T15:40:00+00:00",
-   "last": 0.36,
-   "pct_day": 16.13,
-   "pct_30m": 2.86,
-   "volume_pace": 9.36,
+   "ticker": "COV.V",
+   "name": "COVALON TECHNOLOGIES LTD",
+   "as_of": "2026-12-10T16:25:00+00:00",
+   "last": 4.46,
+   "pct_day": 11.5,
+   "pct_30m": 3.48,
+   "volume_pace": 12.01,
    "rising": true,
-   "rising_since": "2026-12-10T15:30:00+00:00"
+   "rising_since": "2026-12-10T16:10:00+00:00"
   },
   {
-   "ticker": "KLD.V",
-   "name": "KENORLAND MINERALS LTD",
-   "as_of": "2026-12-10T15:35:00+00:00",
-   "last": 2.06,
+   "ticker": "QNC.V",
+   "name": "QUANTUM EMOTION CORP",
+   "as_of": "2026-12-10T16:30:00+00:00",
+   "last": 2.23,
    "pct_day": 6.19,
-   "pct_30m": 2.49,
-   "volume_pace": 1.87,
+   "pct_30m": 3.24,
+   "volume_pace": 1.52,
    "rising": true,
-   "rising_since": "2026-12-10T15:35:00+00:00"
+   "rising_since": "2026-12-10T16:20:00+00:00"
+  },
+  {
+   "ticker": "GMX.TO",
+   "name": "GLOBEX MINING ENTERPRISES INC",
+   "as_of": "2026-12-10T16:15:00+00:00",
+   "last": 1.84,
+   "pct_day": 3.37,
+   "pct_30m": 0.55,
+   "volume_pace": 2.51,
+   "rising": true,
+   "rising_since": "2026-12-10T16:15:00+00:00"
   }
  ],
  "top_gainers_today": [
@@ -568,18 +579,7 @@
    "last": 0.18,
    "pct_day": 38.46,
    "pct_30m": -7.69,
-   "volume_pace": 62.5,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "NBM.V",
-   "name": "NEO BATTERY MATERIALS LTD",
-   "as_of": "2026-12-10T16:00:00+00:00",
-   "last": 0.18,
-   "pct_day": 28.57,
-   "pct_30m": -2.7,
-   "volume_pace": 9.51,
+   "volume_pace": 63.05,
    "rising": false,
    "rising_since": null
   },
@@ -590,31 +590,31 @@
    "last": 0.24,
    "pct_day": 20.0,
    "pct_30m": -4.0,
-   "volume_pace": 16.12,
+   "volume_pace": 16.33,
    "rising": false,
    "rising_since": null
   },
   {
-   "ticker": "MRVL.V",
-   "name": "MARVEL BIOSCIENCES CORP",
-   "as_of": "2026-12-10T14:35:00+00:00",
-   "last": 0.125,
-   "pct_day": 19.05,
-   "pct_30m": 0.0,
-   "volume_pace": 0.0,
+   "ticker": "NBM.V",
+   "name": "NEO BATTERY MATERIALS LTD",
+   "as_of": "2026-12-10T16:30:00+00:00",
+   "last": 0.165,
+   "pct_day": 17.86,
+   "pct_30m": -8.33,
+   "volume_pace": 9.75,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "GSR.V",
    "name": "GOLD STRIKE RESOURCES CORP",
-   "as_of": "2026-12-10T15:40:00+00:00",
-   "last": 0.36,
-   "pct_day": 16.13,
-   "pct_30m": 2.86,
-   "volume_pace": 9.36,
-   "rising": true,
-   "rising_since": "2026-12-10T15:30:00+00:00"
+   "as_of": "2026-12-10T16:30:00+00:00",
+   "last": 0.355,
+   "pct_day": 14.52,
+   "pct_30m": -1.39,
+   "volume_pace": 6.35,
+   "rising": false,
+   "rising_since": null
   },
   {
    "ticker": "EPL.V",
@@ -628,6 +628,17 @@
    "rising_since": null
   },
   {
+   "ticker": "COV.V",
+   "name": "COVALON TECHNOLOGIES LTD",
+   "as_of": "2026-12-10T16:25:00+00:00",
+   "last": 4.46,
+   "pct_day": 11.5,
+   "pct_30m": 3.48,
+   "volume_pace": 12.01,
+   "rising": true,
+   "rising_since": "2026-12-10T16:10:00+00:00"
+  },
+  {
    "ticker": "AZEM.V",
    "name": "ARIZONA EAGLE MINING CORP",
    "as_of": "2026-12-10T15:40:00+00:00",
@@ -635,28 +646,6 @@
    "pct_day": 11.11,
    "pct_30m": 0.0,
    "volume_pace": 0.56,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "TTS.V",
-   "name": "TINTINA MINES LTD",
-   "as_of": "2026-12-10T15:50:00+00:00",
-   "last": 1.85,
-   "pct_day": 10.78,
-   "pct_30m": 2.78,
-   "volume_pace": 1.0,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "PER.V",
-   "name": "PERUVIAN METALS CORP",
-   "as_of": "2026-12-10T14:45:00+00:00",
-   "last": 0.105,
-   "pct_day": 10.53,
-   "pct_30m": 0.0,
-   "volume_pace": 0.0,
    "rising": false,
    "rising_since": null
   },
@@ -672,13 +661,35 @@
    "rising_since": null
   },
   {
+   "ticker": "MANU.V",
+   "name": "MANHATTAN URANIUM DISCOVERY COR",
+   "as_of": "2026-12-10T16:00:00+00:00",
+   "last": 0.165,
+   "pct_day": 10.0,
+   "pct_30m": 0.0,
+   "volume_pace": 0.24,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "ADE.V",
+   "name": "ADEX MINING INC.",
+   "as_of": "2026-12-10T14:40:00+00:00",
+   "last": 0.165,
+   "pct_day": 10.0,
+   "pct_30m": 0.0,
+   "volume_pace": 0.0,
+   "rising": false,
+   "rising_since": null
+  },
+  {
    "ticker": "AMC.TO",
    "name": "ARIZONA METALS CORP",
-   "as_of": "2026-12-10T16:05:00+00:00",
+   "as_of": "2026-12-10T16:35:00+00:00",
    "last": 0.18,
    "pct_day": 9.09,
-   "pct_30m": 9.09,
-   "volume_pace": 0.46,
+   "pct_30m": 0.0,
+   "volume_pace": 0.61,
    "rising": false,
    "rising_since": null
   },
@@ -696,11 +707,22 @@
   {
    "ticker": "AVCN.TO",
    "name": "AVICANNA INC",
-   "as_of": "2026-12-10T15:40:00+00:00",
+   "as_of": "2026-12-10T16:05:00+00:00",
    "last": 0.08,
    "pct_day": 6.67,
    "pct_30m": 0.0,
-   "volume_pace": 11.09,
+   "volume_pace": 10.47,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "XNDU.TO",
+   "name": "XANADU QUANTUM TECHNOLOGIES LIM",
+   "as_of": "2026-12-10T16:30:00+00:00",
+   "last": 3.63,
+   "pct_day": 5.52,
+   "pct_30m": 2.54,
+   "volume_pace": 0.83,
    "rising": false,
    "rising_since": null
   },
@@ -711,9 +733,20 @@
    "last": 0.285,
    "pct_day": 3.64,
    "pct_30m": -3.39,
-   "volume_pace": 9.52,
+   "volume_pace": 9.6,
    "rising": false,
    "rising_since": null
+  },
+  {
+   "ticker": "GMX.TO",
+   "name": "GLOBEX MINING ENTERPRISES INC",
+   "as_of": "2026-12-10T16:15:00+00:00",
+   "last": 1.84,
+   "pct_day": 3.37,
+   "pct_30m": 0.55,
+   "volume_pace": 2.51,
+   "rising": true,
+   "rising_since": "2026-12-10T16:15:00+00:00"
   },
   {
    "ticker": "GRN.TO",
@@ -727,35 +760,13 @@
    "rising_since": null
   },
   {
-   "ticker": "XNDU.TO",
-   "name": "XANADU QUANTUM TECHNOLOGIES LIM",
-   "as_of": "2026-12-10T16:00:00+00:00",
-   "last": 3.54,
-   "pct_day": 2.91,
-   "pct_30m": 0.0,
-   "volume_pace": 0.87,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "GMX.TO",
-   "name": "GLOBEX MINING ENTERPRISES INC",
-   "as_of": "2026-12-10T16:00:00+00:00",
-   "last": 1.82,
-   "pct_day": 2.25,
-   "pct_30m": 0.55,
-   "volume_pace": 2.34,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "HLS.TO",
-   "name": "HLS THERAPEUTICS INC",
-   "as_of": "2026-12-10T15:50:00+00:00",
-   "last": 4.14,
-   "pct_day": 2.22,
-   "pct_30m": 1.97,
-   "volume_pace": 3.94,
+   "ticker": "MTEK.TO",
+   "name": "METATEK GROUP LTD",
+   "as_of": "2026-12-10T16:25:00+00:00",
+   "last": 3.07,
+   "pct_day": 3.02,
+   "pct_30m": 5.14,
+   "volume_pace": 0.92,
    "rising": false,
    "rising_since": null
   },
@@ -1381,9 +1392,9 @@
    "ma200": 924.91,
    "above_ma200": false,
    "live": {
-    "as_of": "2026-12-10T16:05:00+00:00",
-    "last": 750.39,
-    "pct_day": -2.4
+    "as_of": "2026-12-10T16:35:00+00:00",
+    "last": 751.55,
+    "pct_day": -2.25
    }
   },
   "^GSPTSE": {
@@ -1984,9 +1995,9 @@
    "ma200": 34900.83,
    "above_ma200": true,
    "live": {
-    "as_of": "2026-12-10T16:05:00+00:00",
-    "last": 35077.88,
-    "pct_day": -1.69
+    "as_of": "2026-12-10T16:35:00+00:00",
+    "last": 35090.25,
+    "pct_day": -1.65
    }
   }
  },
