@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-11T08:31-07:00
+# Stock feed — 2026-12-11T09:01-07:00
 
-Tracking 740 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-10. Intraday data as of: 2026-12-11T15:35:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 740 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-10. Intraday data as of: 2026-12-11T16:05:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 746.27 on 2026-12-10 (day -2.9%, month -8.7%, year -20.6%, downtrend); live -0.6% at 15:35
-Market: S&P/TSX Composite 34,845.65 on 2026-12-10 (day -2.3%, month -4.3%, year +11.5%, downtrend); live -0.3% at 15:35
+Market: S&P/TSX Venture Composite 746.27 on 2026-12-10 (day -2.9%, month -8.7%, year -20.6%, downtrend); live -0.5% at 16:05
+Market: S&P/TSX Composite 34,845.65 on 2026-12-10 (day -2.3%, month -4.3%, year +11.5%, downtrend); live -0.2% at 16:05
 
 # TSX Venture
 
@@ -66,15 +66,15 @@ Market: S&P/TSX Composite 34,845.65 on 2026-12-10 (day -2.3%, month -4.3%, year 
 ## TSX Venture: top gainers in latest intraday pass
 
 - VZZ.V (VAL DOR MINING CORPORATION): +16.7% at 0.14, volume pace 0.0x
-- MGMA.V (MAGMA SILVER CORP): +15.4% at 0.075, volume pace 0.0x
-- GPH.V (GRAPHITE ONE INC): +13.7% at 0.58, volume pace 0.06x
 - LPS.V (LEGEND POWER SYSTEMS INC.): +13.3% at 0.085, volume pace 16.94x
-- CYBE.V (CYBERCATCH HOLDINGS INC): +13.3% at 1.28, volume pace 6.52x
-- JG.V (JAPAN GOLD CORP): +10.5% at 0.105, volume pace 0.0x
+- CYBE.V (CYBERCATCH HOLDINGS INC): +13.3% at 1.28, volume pace 5.17x
+- NAIA.V (NAIA RELIEF INC): +12.2% at 0.23, volume pace 0.27x
+- LIB.V (LIBERTYSTREAM INFRASTRUCTURE PA): +10.4% at 13.08, volume pace 1.07x
 - DMCU.V (DOMESTIC METALS CORP): +10.0% at 0.11, volume pace 0.0x
+- ENW.V (ENWAVE CORP): +9.4% at 0.175, volume pace 2.27x
+- YARR.V (PIRATE GOLD CORP): +8.7% at 0.125, volume pace 1.39x
 - ALTU.V (ALTURA ENERGY CORP): +8.7% at 0.125, volume pace 1.34x
 - DEFN.V (DEFENSE METALS CORP): +8.3% at 0.065, volume pace 0.0x
-- LIB.V (LIBERTYSTREAM INFRASTRUCTURE PA): +8.0% at 12.8, volume pace 1.27x
 
 # TSX
 
@@ -110,7 +110,7 @@ Market: S&P/TSX Composite 34,845.65 on 2026-12-10 (day -2.3%, month -4.3%, year 
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- none
+- CMG.TO (COMPUTER MODELLING GROUP LTD): +5.3% today at 4.59, last 30m +0.2%, volume pace 1.64x, rising since 2026-12-11T16:00:00+00:00
 
 ## TSX: top by relative volume at last close
 
@@ -127,13 +127,13 @@ Market: S&P/TSX Composite 34,845.65 on 2026-12-10 (day -2.3%, month -4.3%, year 
 
 ## TSX: top gainers in latest intraday pass
 
+- AMAP.TO (AMAPA MINERALS HOLDINGS INC): +10.0% at 0.77, volume pace 0.26x
 - ELR.TO (EASTERN PLATINUM LIMITED): +5.9% at 0.18, volume pace 0.0x
-- CMG.TO (COMPUTER MODELLING GROUP LTD): +5.0% at 4.58, volume pace 1.69x
-- TSND.TO (TERRASCEND CORP): +4.8% at 0.54, volume pace 0.32x
-- TLRY.TO (TILRAY BRANDS INC): +4.5% at 2.76, volume pace 0.83x
-- AMAP.TO (AMAPA MINERALS HOLDINGS INC): +4.3% at 0.73, volume pace 0.0x
+- CMG.TO (COMPUTER MODELLING GROUP LTD): +5.3% at 4.59, volume pace 1.64x
+- MDNA.TO (MEDICENNA THERAPEUTICS CORP): +5.3% at 0.2, volume pace 0.11x
 - NAU.TO (Nevgold Corp.): +3.9% at 0.53, volume pace 0.06x
-- ILLM.TO (iLLUMIN HOLDINGS INC): +3.4% at 0.46, volume pace 0.04x
-- MXG.TO (MAXIM POWER CORP.): +2.6% at 4.64, volume pace 0.26x
-- XTRA.TO (XTRACT ONE TECHNOLGIES INC): +2.6% at 0.39, volume pace 5.23x
-- MDNA.TO (MEDICENNA THERAPEUTICS CORP): +2.6% at 0.195, volume pace 0.0x
+- TLRY.TO (TILRAY BRANDS INC): +3.8% at 2.74, volume pace 0.69x
+- BOIL.TO (BEYOND OIL LTD): +3.0% at 1.73, volume pace 1.15x
+- TSND.TO (TERRASCEND CORP): +2.9% at 0.53, volume pace 0.26x
+- PRL.TO (PROPEL HOLDINGS INC): +2.8% at 28.89, volume pace 1.05x
+- MXG.TO (MAXIM POWER CORP.): +2.4% at 4.63, volume pace 0.12x
