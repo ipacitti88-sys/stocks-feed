@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-11T09:01-07:00
+# Stock feed — 2026-12-11T09:31-07:00
 
-Tracking 740 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-10. Intraday data as of: 2026-12-11T16:05:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 740 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-10. Intraday data as of: 2026-12-11T16:35:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 746.27 on 2026-12-10 (day -2.9%, month -8.7%, year -20.6%, downtrend); live -0.5% at 16:05
-Market: S&P/TSX Composite 34,845.65 on 2026-12-10 (day -2.3%, month -4.3%, year +11.5%, downtrend); live -0.2% at 16:05
+Market: S&P/TSX Venture Composite 746.27 on 2026-12-10 (day -2.9%, month -8.7%, year -20.6%, downtrend); live -0.1% at 16:35
+Market: S&P/TSX Composite 34,845.65 on 2026-12-10 (day -2.3%, month -4.3%, year +11.5%, downtrend); live +0.0% at 16:35
 
 # TSX Venture
 
@@ -48,7 +48,8 @@ Market: S&P/TSX Composite 34,845.65 on 2026-12-10 (day -2.3%, month -4.3%, year 
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- none
+- IFOS.V (ITAFOS INC): +4.3% today at 1.45, last 30m +1.4%, volume pace 2.85x, rising since 2026-12-11T16:25:00+00:00
+- UCU.V (UCORE RARE METALS INC): +4.0% today at 1.8, last 30m +1.1%, volume pace 1.64x, rising since 2026-12-11T16:25:00+00:00
 
 ## TSX Venture: top by relative volume at last close
 
@@ -66,15 +67,15 @@ Market: S&P/TSX Composite 34,845.65 on 2026-12-10 (day -2.3%, month -4.3%, year 
 ## TSX Venture: top gainers in latest intraday pass
 
 - VZZ.V (VAL DOR MINING CORPORATION): +16.7% at 0.14, volume pace 0.0x
+- EML.V (ELECTRIC METALS USA LIMITED): +15.4% at 0.075, volume pace 0.0x
+- INXS.V (GOLDINXS MINING CORP): +14.3% at 0.08, volume pace 0.0x
 - LPS.V (LEGEND POWER SYSTEMS INC.): +13.3% at 0.085, volume pace 16.94x
 - CYBE.V (CYBERCATCH HOLDINGS INC): +13.3% at 1.28, volume pace 5.17x
+- LIB.V (LIBERTYSTREAM INFRASTRUCTURE PA): +12.2% at 13.3, volume pace 0.89x
 - NAIA.V (NAIA RELIEF INC): +12.2% at 0.23, volume pace 0.27x
-- LIB.V (LIBERTYSTREAM INFRASTRUCTURE PA): +10.4% at 13.08, volume pace 1.07x
 - DMCU.V (DOMESTIC METALS CORP): +10.0% at 0.11, volume pace 0.0x
-- ENW.V (ENWAVE CORP): +9.4% at 0.175, volume pace 2.27x
-- YARR.V (PIRATE GOLD CORP): +8.7% at 0.125, volume pace 1.39x
-- ALTU.V (ALTURA ENERGY CORP): +8.7% at 0.125, volume pace 1.34x
-- DEFN.V (DEFENSE METALS CORP): +8.3% at 0.065, volume pace 0.0x
+- ENW.V (ENWAVE CORP): +9.4% at 0.175, volume pace 2.45x
+- DEFN.V (DEFENSE METALS CORP): +8.3% at 0.065, volume pace 0.35x
 
 # TSX
 
@@ -110,7 +111,7 @@ Market: S&P/TSX Composite 34,845.65 on 2026-12-10 (day -2.3%, month -4.3%, year 
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- CMG.TO (COMPUTER MODELLING GROUP LTD): +5.3% today at 4.59, last 30m +0.2%, volume pace 1.64x, rising since 2026-12-11T16:00:00+00:00
+- CRDL.TO (CARDIOL THERAPEUTICS INC): +7.0% today at 1.23, last 30m +8.8%, volume pace 3.34x, rising since 2026-12-11T16:20:00+00:00
 
 ## TSX: top by relative volume at last close
 
@@ -127,13 +128,13 @@ Market: S&P/TSX Composite 34,845.65 on 2026-12-10 (day -2.3%, month -4.3%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- AMAP.TO (AMAPA MINERALS HOLDINGS INC): +10.0% at 0.77, volume pace 0.26x
+- AMAP.TO (AMAPA MINERALS HOLDINGS INC): +10.0% at 0.77, volume pace 0.42x
+- CRDL.TO (CARDIOL THERAPEUTICS INC): +7.0% at 1.23, volume pace 3.34x
 - ELR.TO (EASTERN PLATINUM LIMITED): +5.9% at 0.18, volume pace 0.0x
-- CMG.TO (COMPUTER MODELLING GROUP LTD): +5.3% at 4.59, volume pace 1.64x
-- MDNA.TO (MEDICENNA THERAPEUTICS CORP): +5.3% at 0.2, volume pace 0.11x
+- CMG.TO (COMPUTER MODELLING GROUP LTD): +5.5% at 4.6, volume pace 1.32x
+- MDNA.TO (MEDICENNA THERAPEUTICS CORP): +5.3% at 0.2, volume pace 0.49x
+- ESM.TO (EURO SUN MINING INC): +4.0% at 0.13, volume pace 0.15x
 - NAU.TO (Nevgold Corp.): +3.9% at 0.53, volume pace 0.06x
-- TLRY.TO (TILRAY BRANDS INC): +3.8% at 2.74, volume pace 0.69x
-- BOIL.TO (BEYOND OIL LTD): +3.0% at 1.73, volume pace 1.15x
-- TSND.TO (TERRASCEND CORP): +2.9% at 0.53, volume pace 0.26x
-- PRL.TO (PROPEL HOLDINGS INC): +2.8% at 28.89, volume pace 1.05x
-- MXG.TO (MAXIM POWER CORP.): +2.4% at 4.63, volume pace 0.12x
+- TLRY.TO (TILRAY BRANDS INC): +3.8% at 2.74, volume pace 0.6x
+- BOIL.TO (BEYOND OIL LTD): +3.6% at 1.74, volume pace 1.06x
+- IMP.TO (INTERMAP TECHNOLOGIES CORPORATI): +3.5% at 0.6, volume pace 0.13x
