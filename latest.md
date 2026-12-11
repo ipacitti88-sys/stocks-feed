@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-10T15:27-07:00
+# Stock feed — 2026-12-11T08:01-07:00
 
-Tracking 740 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-10. Intraday data as of: 2026-12-10T21:00:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 740 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-10. Intraday data as of: 2026-12-11T15:05:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 746.27 on 2026-12-10 (day -2.9%, month -8.7%, year -20.6%, downtrend)
-Market: S&P/TSX Composite 34,845.65 on 2026-12-10 (day -2.3%, month -4.3%, year +11.5%, downtrend)
+Market: S&P/TSX Venture Composite 746.27 on 2026-12-10 (day -2.9%, month -8.7%, year -20.6%, downtrend); live -1.1% at 15:05
+Market: S&P/TSX Composite 34,845.65 on 2026-12-10 (day -2.3%, month -4.3%, year +11.5%, downtrend); live -0.9% at 15:05
 
 # TSX Venture
 
@@ -48,9 +48,7 @@ Market: S&P/TSX Composite 34,845.65 on 2026-12-10 (day -2.3%, month -4.3%, year 
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- PESO.V (PESORAMA INC): +6.2% today at 0.69, last 30m +1.5%, volume pace 1.61x, rising since 2026-12-10T20:15:00+00:00
-- RDU.V (RADIUS GOLD INC.): +4.2% today at 0.5, last 30m +3.1%, volume pace 4.31x, rising since 2026-12-10T20:45:00+00:00
-- LCX.V (LYCOS ENERGY INC): +3.3% today at 1.55, last 30m +1.3%, volume pace 7.92x, rising since 2026-12-10T20:55:00+00:00
+- none
 
 ## TSX Venture: top by relative volume at last close
 
@@ -67,16 +65,16 @@ Market: S&P/TSX Composite 34,845.65 on 2026-12-10 (day -2.3%, month -4.3%, year 
 
 ## TSX Venture: top gainers in latest intraday pass
 
-- GPUS.V (ALSET AI VENTURES INC): +38.5% at 0.18, volume pace 12.48x
-- FROG.V (BULLFROG GOLD CORPORATION): +16.7% at 0.14, volume pace 0.18x
-- NBM.V (NEO BATTERY MATERIALS LTD): +14.3% at 0.16, volume pace 3.44x
-- VZZ.V (VAL DOR MINING CORPORATION): +14.3% at 0.12, volume pace 0.48x
-- ASE.V (ASANTE GOLD CORPORATION): +13.2% at 0.215, volume pace 0.2x
-- DAU.V (DESERT GOLD VENTURES INC.): +13.0% at 0.13, volume pace 4.19x
-- GSR.V (GOLD STRIKE RESOURCES CORP): +12.9% at 0.35, volume pace 2.9x
-- VLC.V (VELOCITY MINERALS LTD): +12.2% at 0.23, volume pace 1.14x
-- COV.V (COVALON TECHNOLOGIES LTD): +11.2% at 4.45, volume pace 4.17x
-- AZEM.V (ARIZONA EAGLE MINING CORP): +11.1% at 0.5, volume pace 0.56x
+- GRG.V (GRG RESOURCES CORP): +23.5% at 0.105, volume pace 14.69x
+- MGMA.V (MAGMA SILVER CORP): +15.4% at 0.075, volume pace 0.0x
+- LPS.V (LEGEND POWER SYSTEMS INC.): +13.3% at 0.085, volume pace 16.94x
+- CYBE.V (CYBERCATCH HOLDINGS INC): +12.4% at 1.27, volume pace 8.21x
+- JG.V (JAPAN GOLD CORP): +10.5% at 0.105, volume pace 0.0x
+- DMCU.V (DOMESTIC METALS CORP): +10.0% at 0.11, volume pace 0.0x
+- W.V (SPARTAN METALS CORP): +9.5% at 0.23, volume pace 4.46x
+- DEFN.V (DEFENSE METALS CORP): +8.3% at 0.065, volume pace 0.0x
+- IRR.V (IRRUPTIVE METALS CORP): +7.9% at 0.68, volume pace 0.0x
+- NICN.V (NICAN LIMITED): +7.1% at 0.075, volume pace 0.0x
 
 # TSX
 
@@ -112,7 +110,7 @@ Market: S&P/TSX Composite 34,845.65 on 2026-12-10 (day -2.3%, month -4.3%, year 
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- none
+- CMG.TO (COMPUTER MODELLING GROUP LTD): +5.3% today at 4.59, last 30m +3.6%, volume pace 2.21x, rising since 2026-12-11T14:50:00+00:00
 
 ## TSX: top by relative volume at last close
 
@@ -129,13 +127,13 @@ Market: S&P/TSX Composite 34,845.65 on 2026-12-10 (day -2.3%, month -4.3%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- AVCN.TO (AVICANNA INC): +6.7% at 0.08, volume pace 10.47x
-- NCF.TO (NORTHCLIFF RESOURCES LTD): +5.5% at 0.29, volume pace 5.53x
-- SAU.TO (ST AUGUSTINE GOLD AND COPPER LT): +5.0% at 0.105, volume pace 0.0x
-- BYL.TO (BAYLIN TECHNOLOGIES INC): +4.2% at 0.125, volume pace 0.01x
-- XNDU.TO (XANADU QUANTUM TECHNOLOGIES LIM): +3.2% at 3.55, volume pace 1.18x
-- AMC.TO (ARIZONA METALS CORP): +3.0% at 0.17, volume pace 0.96x
-- MAXQ.TO (Maritime Launch Services Inc.): +2.8% at 0.37, volume pace 0.34x
-- XTRA.TO (XTRACT ONE TECHNOLGIES INC): +2.7% at 0.375, volume pace 0.77x
-- GMX.TO (GLOBEX MINING ENTERPRISES INC): +2.2% at 1.82, volume pace 1.42x
-- HOT-UN.TO (AMERICAN HOTEL INCOME PROPERTIE): +2.0% at 0.5, volume pace 0.44x
+- MDNA.TO (MEDICENNA THERAPEUTICS CORP): +7.9% at 0.205, volume pace 0.0x
+- ELR.TO (EASTERN PLATINUM LIMITED): +5.9% at 0.18, volume pace 0.0x
+- ARA.TO (ACLARA RESOURCES INC): +5.7% at 2.23, volume pace 12.4x
+- CMG.TO (COMPUTER MODELLING GROUP LTD): +5.3% at 4.59, volume pace 2.21x
+- XTRA.TO (XTRACT ONE TECHNOLGIES INC): +5.3% at 0.4, volume pace 7.69x
+- ILLM.TO (iLLUMIN HOLDINGS INC): +4.5% at 0.465, volume pace 0.0x
+- NAU.TO (Nevgold Corp.): +3.9% at 0.53, volume pace 0.0x
+- URE.TO (UR-ENERGY INC.): +3.6% at 0.57, volume pace 0.21x
+- FLT.TO (VOLATUS AEROSPACE INC): +2.6% at 0.395, volume pace 0.15x
+- MCB.TO (MCCOY GLOBAL INC): +1.9% at 2.19, volume pace 0.0x
