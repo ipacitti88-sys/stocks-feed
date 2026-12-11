@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-11T12:31-07:00
+# Stock feed — 2026-12-11T13:01-07:00
 
-Tracking 740 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-10. Intraday data as of: 2026-12-11T19:30:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 740 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-10. Intraday data as of: 2026-12-11T20:05:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 746.27 on 2026-12-10 (day -2.9%, month -8.7%, year -20.6%, downtrend); live +0.1% at 19:30
-Market: S&P/TSX Composite 34,845.65 on 2026-12-10 (day -2.3%, month -4.3%, year +11.5%, downtrend); live -0.3% at 19:30
+Market: S&P/TSX Venture Composite 746.27 on 2026-12-10 (day -2.9%, month -8.7%, year -20.6%, downtrend); live -0.0% at 20:05
+Market: S&P/TSX Composite 34,845.65 on 2026-12-10 (day -2.3%, month -4.3%, year +11.5%, downtrend); live -0.4% at 20:05
 
 # TSX Venture
 
@@ -48,10 +48,12 @@ Market: S&P/TSX Composite 34,845.65 on 2026-12-10 (day -2.3%, month -4.3%, year 
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- V.V (VERDERA ENERGY CORP): +7.7% today at 0.21, last 30m +1.2%, volume pace 1.78x, rising since 2026-12-11T18:20:00+00:00
-- PESO.V (PESORAMA INC): +5.8% today at 0.73, last 30m +1.4%, volume pace 1.79x, rising since 2026-12-11T19:00:00+00:00
-- FEO.V (OCEANIC IRON ORE CORP): +4.9% today at 0.43, last 30m +4.9%, volume pace 2.55x, rising since 2026-12-11T18:30:00+00:00
+- SALT.V (ATLAS SALT INC): +18.3% today at 1.68, last 30m +2.4%, volume pace 5.56x, rising since 2026-12-11T19:45:00+00:00
+- SKP.V (STRIKEPOINT GOLD INC): +6.9% today at 1.55, last 30m +2.0%, volume pace 1.72x, rising since 2026-12-11T19:40:00+00:00
+- GPH.V (GRAPHITE ONE INC): +5.9% today at 0.54, last 30m +3.9%, volume pace 1.67x, rising since 2026-12-11T17:40:00+00:00
+- FEO.V (OCEANIC IRON ORE CORP): +4.9% today at 0.43, last 30m +4.9%, volume pace 4.83x, rising since 2026-12-11T18:30:00+00:00
 - LIO.V (LION ONE METALS LIMITED): +3.9% today at 0.135, last 30m +3.9%, volume pace 1.54x, rising since 2026-12-11T18:45:00+00:00
+- BZ.V (BENZ MINING CORP): +3.3% today at 4.38, last 30m +0.5%, volume pace 2.52x, rising since 2026-12-11T19:45:00+00:00
 
 ## TSX Venture: top by relative volume at last close
 
@@ -68,16 +70,16 @@ Market: S&P/TSX Composite 34,845.65 on 2026-12-10 (day -2.3%, month -4.3%, year 
 
 ## TSX Venture: top gainers in latest intraday pass
 
-- VUL.V (VULCAN MINERALS INC): +23.9% at 0.44, volume pace 17.8x
-- NAIA.V (NAIA RELIEF INC): +21.9% at 0.25, volume pace 1.42x
-- VZZ.V (VAL DOR MINING CORPORATION): +20.8% at 0.145, volume pace 0.12x
-- FCLX.V (FCL X FIRE AND SAFETY INC): +15.6% at 0.185, volume pace 2.32x
-- EML.V (ELECTRIC METALS USA LIMITED): +15.4% at 0.075, volume pace 4.18x
-- SILV.V (SILVER VALLEY METALS CORP): +15.4% at 0.075, volume pace 0.74x
-- SALT.V (ATLAS SALT INC): +14.8% at 1.63, volume pace 5.36x
-- INXS.V (GOLDINXS MINING CORP): +14.3% at 0.08, volume pace 0.09x
-- LPS.V (LEGEND POWER SYSTEMS INC.): +13.3% at 0.085, volume pace 3.3x
-- WIL.V (WILTON RESOURCES INC): +12.0% at 0.14, volume pace 2.93x
+- VUL.V (VULCAN MINERALS INC): +26.8% at 0.45, volume pace 17.8x
+- WIL.V (WILTON RESOURCES INC): +24.0% at 0.155, volume pace 3.44x
+- WHY.V (WEST HIGH YIELD RESOURCES LTD): +23.8% at 0.26, volume pace 0.8x
+- CGM.V (CANADIAN GOLDFIELDS DISCOVERY C): +20.8% at 0.145, volume pace 2.65x
+- VZZ.V (VAL DOR MINING CORPORATION): +20.8% at 0.145, volume pace 0.21x
+- BEEP.V (GEIGER ENERGY CORPORATION): +20.0% at 0.12, volume pace 0.72x
+- SALT.V (ATLAS SALT INC): +18.3% at 1.68, volume pace 5.56x
+- NAIA.V (NAIA RELIEF INC): +17.1% at 0.24, volume pace 1.12x
+- FCLX.V (FCL X FIRE AND SAFETY INC): +15.6% at 0.185, volume pace 5.3x
+- EML.V (ELECTRIC METALS USA LIMITED): +15.4% at 0.075, volume pace 6.47x
 
 # TSX
 
@@ -130,13 +132,13 @@ Market: S&P/TSX Composite 34,845.65 on 2026-12-10 (day -2.3%, month -4.3%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- CRDL.TO (CARDIOL THERAPEUTICS INC): +7.0% at 1.23, volume pace 2.71x
-- ELR.TO (EASTERN PLATINUM LIMITED): +5.9% at 0.18, volume pace 0.0x
+- ELR.TO (EASTERN PLATINUM LIMITED): +5.9% at 0.18, volume pace 0.48x
 - AMAP.TO (AMAPA MINERALS HOLDINGS INC): +5.7% at 0.74, volume pace 0.24x
-- ATX.TO (ATEX RESOURCES INC): +4.9% at 1.51, volume pace 1.0x
-- NANO.TO (NANO ONE MATERIALS CORP): +4.8% at 0.65, volume pace 0.35x
-- CMG.TO (COMPUTER MODELLING GROUP LTD): +4.6% at 4.56, volume pace 0.94x
-- VZLA.TO (VIZSLA SILVER CORP): +4.1% at 4.57, volume pace 0.74x
-- FDY.TO (FARADAY COPPER CORP): +4.0% at 3.235, volume pace 1.23x
-- ESM.TO (EURO SUN MINING INC): +4.0% at 0.13, volume pace 0.09x
-- BYL.TO (BAYLIN TECHNOLOGIES INC): +4.0% at 0.13, volume pace 0.0x
+- ATX.TO (ATEX RESOURCES INC): +5.6% at 1.52, volume pace 0.92x
+- ECO.TO (ECOSYNTHETIX INC): +5.3% at 1.38, volume pace 0.55x
+- NANO.TO (NANO ONE MATERIALS CORP): +4.8% at 0.65, volume pace 0.71x
+- FDY.TO (FARADAY COPPER CORP): +4.3% at 3.245, volume pace 1.17x
+- CMG.TO (COMPUTER MODELLING GROUP LTD): +4.2% at 4.545, volume pace 0.89x
+- BOIL.TO (BEYOND OIL LTD): +4.2% at 1.75, volume pace 0.81x
+- ESM.TO (EURO SUN MINING INC): +4.0% at 0.13, volume pace 0.18x
+- LUC.TO (LUCARA DIAMOND CORP): +3.9% at 0.135, volume pace 0.27x
