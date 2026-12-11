@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T08:01-07:00",
+ "generated": "2026-12-11T08:31-07:00",
  "last_close_day": "2026-12-10",
  "tracked": 740,
  "tracked_by_market": {
@@ -415,29 +415,17 @@
    "added": "2026-10-14"
   }
  ],
- "live_as_of": "2026-12-11T15:05:00+00:00",
- "rising": [
-  {
-   "ticker": "CMG.TO",
-   "name": "COMPUTER MODELLING GROUP LTD",
-   "as_of": "2026-12-11T15:00:00+00:00",
-   "last": 4.59,
-   "pct_day": 5.28,
-   "pct_30m": 3.61,
-   "volume_pace": 2.21,
-   "rising": true,
-   "rising_since": "2026-12-11T14:50:00+00:00"
-  }
- ],
+ "live_as_of": "2026-12-11T15:35:00+00:00",
+ "rising": [],
  "top_gainers_today": [
   {
-   "ticker": "GRG.V",
-   "name": "GRG RESOURCES CORP",
-   "as_of": "2026-12-11T14:35:00+00:00",
-   "last": 0.105,
-   "pct_day": 23.53,
-   "pct_30m": 10.53,
-   "volume_pace": 14.69,
+   "ticker": "VZZ.V",
+   "name": "VAL DOR MINING CORPORATION",
+   "as_of": "2026-12-11T14:45:00+00:00",
+   "last": 0.14,
+   "pct_day": 16.67,
+   "pct_30m": 0.0,
+   "volume_pace": 0.0,
    "rising": false,
    "rising_since": null
   },
@@ -449,6 +437,17 @@
    "pct_day": 15.38,
    "pct_30m": 0.0,
    "volume_pace": 0.0,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "GPH.V",
+   "name": "GRAPHITE ONE INC",
+   "as_of": "2026-12-11T15:30:00+00:00",
+   "last": 0.58,
+   "pct_day": 13.73,
+   "pct_30m": 13.73,
+   "volume_pace": 0.06,
    "rising": false,
    "rising_since": null
   },
@@ -466,11 +465,11 @@
   {
    "ticker": "CYBE.V",
    "name": "CYBERCATCH HOLDINGS INC",
-   "as_of": "2026-12-11T14:50:00+00:00",
-   "last": 1.27,
-   "pct_day": 12.39,
-   "pct_30m": 9.48,
-   "volume_pace": 8.21,
+   "as_of": "2026-12-11T15:20:00+00:00",
+   "last": 1.28,
+   "pct_day": 13.27,
+   "pct_30m": 0.79,
+   "volume_pace": 6.52,
    "rising": false,
    "rising_since": null
   },
@@ -497,13 +496,13 @@
    "rising_since": null
   },
   {
-   "ticker": "W.V",
-   "name": "SPARTAN METALS CORP",
-   "as_of": "2026-12-11T14:40:00+00:00",
-   "last": 0.23,
-   "pct_day": 9.52,
-   "pct_30m": 6.98,
-   "volume_pace": 4.46,
+   "ticker": "ALTU.V",
+   "name": "ALTURA ENERGY CORP",
+   "as_of": "2026-12-11T15:20:00+00:00",
+   "last": 0.125,
+   "pct_day": 8.7,
+   "pct_30m": 4.17,
+   "volume_pace": 1.34,
    "rising": false,
    "rising_since": null
   },
@@ -519,35 +518,13 @@
    "rising_since": null
   },
   {
-   "ticker": "IRR.V",
-   "name": "IRRUPTIVE METALS CORP",
-   "as_of": "2026-12-11T14:45:00+00:00",
-   "last": 0.68,
-   "pct_day": 7.94,
-   "pct_30m": 0.0,
-   "volume_pace": 0.0,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "NICN.V",
-   "name": "NICAN LIMITED",
-   "as_of": "2026-12-11T14:35:00+00:00",
-   "last": 0.075,
-   "pct_day": 7.14,
-   "pct_30m": 0.0,
-   "volume_pace": 0.0,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "MDNA.TO",
-   "name": "MEDICENNA THERAPEUTICS CORP",
-   "as_of": "2026-12-11T14:35:00+00:00",
-   "last": 0.205,
-   "pct_day": 7.89,
-   "pct_30m": 0.0,
-   "volume_pace": 0.0,
+   "ticker": "LIB.V",
+   "name": "LIBERTYSTREAM INFRASTRUCTURE PA",
+   "as_of": "2026-12-11T15:30:00+00:00",
+   "last": 12.8,
+   "pct_day": 8.02,
+   "pct_30m": 3.23,
+   "volume_pace": 1.27,
    "rising": false,
    "rising_since": null
   },
@@ -563,45 +540,45 @@
    "rising_since": null
   },
   {
-   "ticker": "ARA.TO",
-   "name": "ACLARA RESOURCES INC",
-   "as_of": "2026-12-11T15:00:00+00:00",
-   "last": 2.23,
-   "pct_day": 5.69,
-   "pct_30m": -0.89,
-   "volume_pace": 12.4,
-   "rising": false,
-   "rising_since": null
-  },
-  {
    "ticker": "CMG.TO",
    "name": "COMPUTER MODELLING GROUP LTD",
-   "as_of": "2026-12-11T15:00:00+00:00",
-   "last": 4.59,
-   "pct_day": 5.28,
-   "pct_30m": 3.61,
-   "volume_pace": 2.21,
-   "rising": true,
-   "rising_since": "2026-12-11T14:50:00+00:00"
-  },
-  {
-   "ticker": "XTRA.TO",
-   "name": "XTRACT ONE TECHNOLGIES INC",
-   "as_of": "2026-12-11T15:00:00+00:00",
-   "last": 0.4,
-   "pct_day": 5.26,
-   "pct_30m": -11.11,
-   "volume_pace": 7.69,
+   "as_of": "2026-12-11T15:30:00+00:00",
+   "last": 4.58,
+   "pct_day": 5.05,
+   "pct_30m": -0.22,
+   "volume_pace": 1.69,
    "rising": false,
    "rising_since": null
   },
   {
-   "ticker": "ILLM.TO",
-   "name": "iLLUMIN HOLDINGS INC",
-   "as_of": "2026-12-11T14:55:00+00:00",
-   "last": 0.465,
-   "pct_day": 4.49,
-   "pct_30m": 0.0,
+   "ticker": "TSND.TO",
+   "name": "TERRASCEND CORP",
+   "as_of": "2026-12-11T15:20:00+00:00",
+   "last": 0.54,
+   "pct_day": 4.85,
+   "pct_30m": 1.89,
+   "volume_pace": 0.32,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "TLRY.TO",
+   "name": "TILRAY BRANDS INC",
+   "as_of": "2026-12-11T15:30:00+00:00",
+   "last": 2.76,
+   "pct_day": 4.55,
+   "pct_30m": 5.14,
+   "volume_pace": 0.83,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "AMAP.TO",
+   "name": "AMAPA MINERALS HOLDINGS INC",
+   "as_of": "2026-12-11T15:15:00+00:00",
+   "last": 0.73,
+   "pct_day": 4.29,
+   "pct_30m": 2.82,
    "volume_pace": 0.0,
    "rising": false,
    "rising_since": null
@@ -613,39 +590,50 @@
    "last": 0.53,
    "pct_day": 3.92,
    "pct_30m": 0.0,
-   "volume_pace": 0.0,
+   "volume_pace": 0.06,
    "rising": false,
    "rising_since": null
   },
   {
-   "ticker": "URE.TO",
-   "name": "UR-ENERGY INC.",
-   "as_of": "2026-12-11T14:55:00+00:00",
-   "last": 0.57,
-   "pct_day": 3.64,
-   "pct_30m": 3.64,
-   "volume_pace": 0.21,
+   "ticker": "ILLM.TO",
+   "name": "iLLUMIN HOLDINGS INC",
+   "as_of": "2026-12-11T15:20:00+00:00",
+   "last": 0.46,
+   "pct_day": 3.37,
+   "pct_30m": -1.08,
+   "volume_pace": 0.04,
    "rising": false,
    "rising_since": null
   },
   {
-   "ticker": "FLT.TO",
-   "name": "VOLATUS AEROSPACE INC",
-   "as_of": "2026-12-11T15:00:00+00:00",
-   "last": 0.395,
-   "pct_day": 2.6,
-   "pct_30m": 1.28,
-   "volume_pace": 0.15,
+   "ticker": "MXG.TO",
+   "name": "MAXIM POWER CORP.",
+   "as_of": "2026-12-11T15:10:00+00:00",
+   "last": 4.64,
+   "pct_day": 2.65,
+   "pct_30m": 1.53,
+   "volume_pace": 0.26,
    "rising": false,
    "rising_since": null
   },
   {
-   "ticker": "MCB.TO",
-   "name": "MCCOY GLOBAL INC",
-   "as_of": "2026-12-11T15:00:00+00:00",
-   "last": 2.19,
-   "pct_day": 1.86,
-   "pct_30m": 1.39,
+   "ticker": "XTRA.TO",
+   "name": "XTRACT ONE TECHNOLGIES INC",
+   "as_of": "2026-12-11T15:20:00+00:00",
+   "last": 0.39,
+   "pct_day": 2.63,
+   "pct_30m": -1.27,
+   "volume_pace": 5.23,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "MDNA.TO",
+   "name": "MEDICENNA THERAPEUTICS CORP",
+   "as_of": "2026-12-11T15:30:00+00:00",
+   "last": 0.195,
+   "pct_day": 2.63,
+   "pct_30m": -4.88,
    "volume_pace": 0.0,
    "rising": false,
    "rising_since": null
@@ -1250,9 +1238,9 @@
    "ma200": 923.2,
    "above_ma200": false,
    "live": {
-    "as_of": "2026-12-11T15:05:00+00:00",
-    "last": 737.7,
-    "pct_day": -1.15
+    "as_of": "2026-12-11T15:35:00+00:00",
+    "last": 741.49,
+    "pct_day": -0.64
    }
   },
   "^GSPTSE": {
@@ -1853,9 +1841,9 @@
    "ma200": 34904.42,
    "above_ma200": false,
    "live": {
-    "as_of": "2026-12-11T15:05:00+00:00",
-    "last": 34517.28,
-    "pct_day": -0.94
+    "as_of": "2026-12-11T15:35:00+00:00",
+    "last": 34745.44,
+    "pct_day": -0.29
    }
   }
  },
