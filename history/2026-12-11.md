@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-11T10:01-07:00
+# Stock feed — 2026-12-11T10:31-07:00
 
-Tracking 740 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-10. Intraday data as of: 2026-12-11T17:05:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 740 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-10. Intraday data as of: 2026-12-11T17:35:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 746.27 on 2026-12-10 (day -2.9%, month -8.7%, year -20.6%, downtrend); live -0.1% at 17:05
-Market: S&P/TSX Composite 34,845.65 on 2026-12-10 (day -2.3%, month -4.3%, year +11.5%, downtrend); live -0.0% at 17:05
+Market: S&P/TSX Venture Composite 746.27 on 2026-12-10 (day -2.9%, month -8.7%, year -20.6%, downtrend); live -0.1% at 17:35
+Market: S&P/TSX Composite 34,845.65 on 2026-12-10 (day -2.3%, month -4.3%, year +11.5%, downtrend); live -0.1% at 17:35
 
 # TSX Venture
 
@@ -48,7 +48,7 @@ Market: S&P/TSX Composite 34,845.65 on 2026-12-10 (day -2.3%, month -4.3%, year 
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- none
+- SALT.V (ATLAS SALT INC): +6.3% today at 1.51, last 30m +1.3%, volume pace 1.77x, rising since 2026-12-11T17:05:00+00:00
 
 ## TSX Venture: top by relative volume at last close
 
@@ -65,15 +65,15 @@ Market: S&P/TSX Composite 34,845.65 on 2026-12-10 (day -2.3%, month -4.3%, year 
 
 ## TSX Venture: top gainers in latest intraday pass
 
-- NAIA.V (NAIA RELIEF INC): +17.1% at 0.24, volume pace 0.25x
+- NAIA.V (NAIA RELIEF INC): +17.1% at 0.24, volume pace 0.75x
 - VZZ.V (VAL DOR MINING CORPORATION): +16.7% at 0.14, volume pace 0.0x
-- FCLX.V (FCL X FIRE AND SAFETY INC): +15.6% at 0.185, volume pace 3.21x
 - EML.V (ELECTRIC METALS USA LIMITED): +15.4% at 0.075, volume pace 1.65x
 - INXS.V (GOLDINXS MINING CORP): +14.3% at 0.08, volume pace 0.0x
 - LPS.V (LEGEND POWER SYSTEMS INC.): +13.3% at 0.085, volume pace 16.94x
 - CYBE.V (CYBERCATCH HOLDINGS INC): +13.3% at 1.28, volume pace 5.17x
-- FOR.V (FORTUNE BAY CORP): +12.3% at 0.595, volume pace 1.08x
-- LIB.V (LIBERTYSTREAM INFRASTRUCTURE PA): +12.2% at 13.3, volume pace 0.9x
+- FCLX.V (FCL X FIRE AND SAFETY INC): +12.5% at 0.18, volume pace 3.15x
+- WIL.V (WILTON RESOURCES INC): +12.0% at 0.14, volume pace 2.92x
+- FOR.V (FORTUNE BAY CORP): +11.3% at 0.59, volume pace 1.39x
 - DMCU.V (DOMESTIC METALS CORP): +10.0% at 0.11, volume pace 0.0x
 
 # TSX
@@ -110,8 +110,7 @@ Market: S&P/TSX Composite 34,845.65 on 2026-12-10 (day -2.3%, month -4.3%, year 
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- CRDL.TO (CARDIOL THERAPEUTICS INC): +8.7% today at 1.25, last 30m +1.6%, volume pace 3.81x, rising since 2026-12-11T16:20:00+00:00
-- ATX.TO (ATEX RESOURCES INC): +3.1% today at 1.485, last 30m +2.4%, volume pace 1.59x, rising since 2026-12-11T16:55:00+00:00
+- FDY.TO (FARADAY COPPER CORP): +3.4% today at 3.215, last 30m +0.5%, volume pace 1.9x, rising since 2026-12-11T17:15:00+00:00
 
 ## TSX: top by relative volume at last close
 
@@ -128,13 +127,13 @@ Market: S&P/TSX Composite 34,845.65 on 2026-12-10 (day -2.3%, month -4.3%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- AMAP.TO (AMAPA MINERALS HOLDINGS INC): +10.0% at 0.77, volume pace 0.24x
-- CRDL.TO (CARDIOL THERAPEUTICS INC): +8.7% at 1.25, volume pace 3.81x
-- LUC.TO (LUCARA DIAMOND CORP): +7.7% at 0.14, volume pace 0.0x
+- AMAP.TO (AMAPA MINERALS HOLDINGS INC): +10.0% at 0.77, volume pace 0.29x
+- CRDL.TO (CARDIOL THERAPEUTICS INC): +8.7% at 1.25, volume pace 3.34x
+- LUC.TO (LUCARA DIAMOND CORP): +7.7% at 0.14, volume pace 0.01x
 - ELR.TO (EASTERN PLATINUM LIMITED): +5.9% at 0.18, volume pace 0.0x
 - MDNA.TO (MEDICENNA THERAPEUTICS CORP): +5.3% at 0.2, volume pace 0.49x
-- CMG.TO (COMPUTER MODELLING GROUP LTD): +4.6% at 4.56, volume pace 1.25x
-- TLRY.TO (TILRAY BRANDS INC): +4.4% at 2.755, volume pace 0.68x
-- BOIL.TO (BEYOND OIL LTD): +4.2% at 1.75, volume pace 0.74x
+- CMG.TO (COMPUTER MODELLING GROUP LTD): +4.4% at 4.55, volume pace 1.16x
+- ATX.TO (ATEX RESOURCES INC): +4.2% at 1.5, volume pace 1.45x
+- BOIL.TO (BEYOND OIL LTD): +4.2% at 1.75, volume pace 0.79x
 - ESM.TO (EURO SUN MINING INC): +4.0% at 0.13, volume pace 0.18x
-- FLT.TO (VOLATUS AEROSPACE INC): +3.9% at 0.4, volume pace 0.47x
+- FLT.TO (VOLATUS AEROSPACE INC): +3.9% at 0.4, volume pace 0.4x
