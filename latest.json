@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T08:31-07:00",
+ "generated": "2026-12-14T09:01-07:00",
  "last_close_day": "2026-12-11",
  "tracked": 743,
  "tracked_by_market": {
@@ -385,71 +385,38 @@
    "added": "2026-10-14"
   }
  ],
- "live_as_of": "2026-12-14T15:35:00+00:00",
+ "live_as_of": "2026-12-14T16:05:00+00:00",
  "rising": [
   {
-   "ticker": "QNC.V",
-   "name": "QUANTUM EMOTION CORP",
-   "as_of": "2026-12-14T15:30:00+00:00",
-   "last": 2.48,
-   "pct_day": 18.1,
-   "pct_30m": 1.22,
-   "volume_pace": 3.4,
+   "ticker": "XNDU.TO",
+   "name": "XANADU QUANTUM TECHNOLOGIES LIM",
+   "as_of": "2026-12-14T16:05:00+00:00",
+   "last": 4.06,
+   "pct_day": 15.34,
+   "pct_30m": 0.25,
+   "volume_pace": 2.41,
    "rising": true,
-   "rising_since": "2026-12-14T14:50:00+00:00"
+   "rising_since": "2026-12-14T16:05:00+00:00"
   },
   {
-   "ticker": "WHN.V",
-   "name": "WESTHAVEN GOLD CORP",
-   "as_of": "2026-12-14T15:00:00+00:00",
-   "last": 0.23,
-   "pct_day": 6.98,
-   "pct_30m": 2.22,
-   "volume_pace": 1.77,
+   "ticker": "ONE.V",
+   "name": "01 Quantum",
+   "as_of": "2026-12-14T15:45:00+00:00",
+   "last": 0.44,
+   "pct_day": 7.32,
+   "pct_30m": 7.32,
+   "volume_pace": 2.23,
    "rising": true,
-   "rising_since": "2026-12-14T15:00:00+00:00"
-  },
-  {
-   "ticker": "HIVE.TO",
-   "name": "HIVE DIGITAL TECHNOLOGIES LTD",
-   "as_of": "2026-12-14T15:35:00+00:00",
-   "last": 1.86,
-   "pct_day": 6.9,
-   "pct_30m": 2.48,
-   "volume_pace": 1.85,
-   "rising": true,
-   "rising_since": "2026-12-14T15:10:00+00:00"
-  },
-  {
-   "ticker": "CAPT.V",
-   "name": "CAPITAN SILVER CORP",
-   "as_of": "2026-12-14T15:20:00+00:00",
-   "last": 2.07,
-   "pct_day": 6.7,
-   "pct_30m": 0.49,
-   "volume_pace": 13.66,
-   "rising": true,
-   "rising_since": "2026-12-14T14:40:00+00:00"
-  },
-  {
-   "ticker": "DML.TO",
-   "name": "DENISON MINES CORP.",
-   "as_of": "2026-12-14T15:30:00+00:00",
-   "last": 2.78,
-   "pct_day": 4.12,
-   "pct_30m": 1.09,
-   "volume_pace": 1.7,
-   "rising": true,
-   "rising_since": "2026-12-14T15:25:00+00:00"
+   "rising_since": "2026-12-14T15:45:00+00:00"
   },
   {
    "ticker": "CRDL.TO",
    "name": "CARDIOL THERAPEUTICS INC",
-   "as_of": "2026-12-14T15:30:00+00:00",
-   "last": 1.32,
-   "pct_day": 3.94,
-   "pct_30m": 3.94,
-   "volume_pace": 1.82,
+   "as_of": "2026-12-14T16:00:00+00:00",
+   "last": 1.34,
+   "pct_day": 5.51,
+   "pct_30m": 1.52,
+   "volume_pace": 1.98,
    "rising": true,
    "rising_since": "2026-12-14T15:25:00+00:00"
   },
@@ -469,33 +436,44 @@
   {
    "ticker": "DEFN.V",
    "name": "DEFENSE METALS CORP",
-   "as_of": "2026-12-14T15:30:00+00:00",
+   "as_of": "2026-12-14T15:55:00+00:00",
    "last": 0.075,
    "pct_day": 25.0,
    "pct_30m": 0.0,
-   "volume_pace": 7.99,
+   "volume_pace": 5.67,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "SHL.V",
+   "name": "HOMELAND NICKEL INC",
+   "as_of": "2026-12-14T16:05:00+00:00",
+   "last": 0.33,
+   "pct_day": 17.86,
+   "pct_30m": 1.54,
+   "volume_pace": 1.25,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "CH.V",
+   "name": "CHARBONE CORPORATION",
+   "as_of": "2026-12-14T15:55:00+00:00",
+   "last": 0.11,
+   "pct_day": 15.79,
+   "pct_30m": 10.0,
+   "volume_pace": 4.39,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "QNC.V",
    "name": "QUANTUM EMOTION CORP",
-   "as_of": "2026-12-14T15:30:00+00:00",
-   "last": 2.48,
-   "pct_day": 18.1,
-   "pct_30m": 1.22,
-   "volume_pace": 3.4,
-   "rising": true,
-   "rising_since": "2026-12-14T14:50:00+00:00"
-  },
-  {
-   "ticker": "SHL.V",
-   "name": "HOMELAND NICKEL INC",
-   "as_of": "2026-12-14T15:30:00+00:00",
-   "last": 0.325,
-   "pct_day": 16.07,
-   "pct_30m": 0.0,
-   "volume_pace": 1.88,
+   "as_of": "2026-12-14T16:00:00+00:00",
+   "last": 2.43,
+   "pct_day": 15.71,
+   "pct_30m": -2.02,
+   "volume_pace": 2.58,
    "rising": false,
    "rising_since": null
   },
@@ -511,28 +489,6 @@
    "rising_since": null
   },
   {
-   "ticker": "TLT.V",
-   "name": "THERALASE TECHNOLOGIES INC.",
-   "as_of": "2026-12-14T14:35:00+00:00",
-   "last": 0.21,
-   "pct_day": 13.51,
-   "pct_30m": 0.0,
-   "volume_pace": 0.0,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "WATT.V",
-   "name": "Energen Canada Inc.",
-   "as_of": "2026-12-14T14:40:00+00:00",
-   "last": 0.68,
-   "pct_day": 13.33,
-   "pct_30m": 11.48,
-   "volume_pace": 2.38,
-   "rising": false,
-   "rising_since": null
-  },
-  {
    "ticker": "OPW.V",
    "name": "OPAWICA EXPLORATIONS INC",
    "as_of": "2026-12-14T14:35:00+00:00",
@@ -540,6 +496,17 @@
    "pct_day": 13.04,
    "pct_30m": 0.0,
    "volume_pace": 0.0,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "EDM.V",
+   "name": "EDM RESOURCES INC",
+   "as_of": "2026-12-14T15:35:00+00:00",
+   "last": 0.395,
+   "pct_day": 11.27,
+   "pct_30m": 12.86,
+   "volume_pace": 0.29,
    "rising": false,
    "rising_since": null
   },
@@ -555,37 +522,37 @@
    "rising_since": null
   },
   {
-   "ticker": "TMET.V",
-   "name": "TORR METALS INC",
-   "as_of": "2026-12-14T14:35:00+00:00",
-   "last": 0.12,
-   "pct_day": 9.09,
-   "pct_30m": 0.0,
-   "volume_pace": 0.0,
-   "rising": false,
-   "rising_since": null
-  },
-  {
    "ticker": "YARR.V",
    "name": "PIRATE GOLD CORP",
    "as_of": "2026-12-14T15:30:00+00:00",
    "last": 0.125,
    "pct_day": 8.7,
    "pct_30m": 4.17,
-   "volume_pace": 12.24,
+   "volume_pace": 12.46,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "MINE.V",
+   "name": "INOMIN MINES INC",
+   "as_of": "2026-12-14T14:35:00+00:00",
+   "last": 0.065,
+   "pct_day": 8.33,
+   "pct_30m": 0.0,
+   "volume_pace": 0.0,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "XNDU.TO",
    "name": "XANADU QUANTUM TECHNOLOGIES LIM",
-   "as_of": "2026-12-14T15:35:00+00:00",
-   "last": 4.07,
-   "pct_day": 15.63,
-   "pct_30m": -0.97,
-   "volume_pace": 2.72,
-   "rising": false,
-   "rising_since": null
+   "as_of": "2026-12-14T16:05:00+00:00",
+   "last": 4.06,
+   "pct_day": 15.34,
+   "pct_30m": 0.25,
+   "volume_pace": 2.41,
+   "rising": true,
+   "rising_since": "2026-12-14T16:05:00+00:00"
   },
   {
    "ticker": "SAU.TO",
@@ -599,46 +566,57 @@
    "rising_since": null
   },
   {
-   "ticker": "HIVE.TO",
-   "name": "HIVE DIGITAL TECHNOLOGIES LTD",
-   "as_of": "2026-12-14T15:35:00+00:00",
-   "last": 1.86,
-   "pct_day": 6.9,
-   "pct_30m": 2.48,
-   "volume_pace": 1.85,
-   "rising": true,
-   "rising_since": "2026-12-14T15:10:00+00:00"
-  },
-  {
    "ticker": "AVCN.TO",
    "name": "AVICANNA INC",
-   "as_of": "2026-12-14T15:20:00+00:00",
+   "as_of": "2026-12-14T16:00:00+00:00",
    "last": 0.08,
    "pct_day": 6.67,
-   "pct_30m": 6.67,
-   "volume_pace": 4.34,
+   "pct_30m": 0.0,
+   "volume_pace": 4.27,
    "rising": false,
    "rising_since": null
   },
   {
-   "ticker": "PGIC.TO",
-   "name": "PREMIUM GLOBAL INCOME SPLIT FUN",
-   "as_of": "2026-12-14T14:40:00+00:00",
-   "last": 5.27,
-   "pct_day": 5.82,
-   "pct_30m": 10.02,
-   "volume_pace": 0.2,
+   "ticker": "DML.TO",
+   "name": "DENISON MINES CORP.",
+   "as_of": "2026-12-14T16:05:00+00:00",
+   "last": 2.82,
+   "pct_day": 5.62,
+   "pct_30m": 0.71,
+   "volume_pace": 1.38,
    "rising": false,
    "rising_since": null
+  },
+  {
+   "ticker": "CRDL.TO",
+   "name": "CARDIOL THERAPEUTICS INC",
+   "as_of": "2026-12-14T16:00:00+00:00",
+   "last": 1.34,
+   "pct_day": 5.51,
+   "pct_30m": 1.52,
+   "volume_pace": 1.98,
+   "rising": true,
+   "rising_since": "2026-12-14T15:25:00+00:00"
   },
   {
    "ticker": "S.TO",
    "name": "SHERRITT INTL RV",
-   "as_of": "2026-12-14T15:25:00+00:00",
+   "as_of": "2026-12-14T15:55:00+00:00",
    "last": 0.2,
    "pct_day": 5.26,
    "pct_30m": 0.0,
-   "volume_pace": 0.74,
+   "volume_pace": 0.53,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "HIVE.TO",
+   "name": "HIVE DIGITAL TECHNOLOGIES LTD",
+   "as_of": "2026-12-14T16:00:00+00:00",
+   "last": 1.83,
+   "pct_day": 5.17,
+   "pct_30m": -1.08,
+   "volume_pace": 2.25,
    "rising": false,
    "rising_since": null
   },
@@ -649,40 +627,29 @@
    "last": 1.5,
    "pct_day": 4.9,
    "pct_30m": 0.0,
-   "volume_pace": 1.01,
+   "volume_pace": 1.12,
    "rising": false,
    "rising_since": null
   },
   {
-   "ticker": "DML.TO",
-   "name": "DENISON MINES CORP.",
-   "as_of": "2026-12-14T15:30:00+00:00",
-   "last": 2.78,
-   "pct_day": 4.12,
-   "pct_30m": 1.09,
-   "volume_pace": 1.7,
-   "rising": true,
-   "rising_since": "2026-12-14T15:25:00+00:00"
-  },
-  {
-   "ticker": "CRDL.TO",
-   "name": "CARDIOL THERAPEUTICS INC",
-   "as_of": "2026-12-14T15:30:00+00:00",
-   "last": 1.32,
-   "pct_day": 3.94,
-   "pct_30m": 3.94,
-   "volume_pace": 1.82,
-   "rising": true,
-   "rising_since": "2026-12-14T15:25:00+00:00"
-  },
-  {
    "ticker": "ANRG.TO",
    "name": "ANAERGIA INC",
-   "as_of": "2026-12-14T15:30:00+00:00",
-   "last": 1.63,
-   "pct_day": 2.52,
-   "pct_30m": 0.0,
-   "volume_pace": 0.77,
+   "as_of": "2026-12-14T16:00:00+00:00",
+   "last": 1.66,
+   "pct_day": 4.4,
+   "pct_30m": 1.84,
+   "volume_pace": 1.44,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "GLO.TO",
+   "name": "GLOBAL ATOMIC CORPORATION",
+   "as_of": "2026-12-14T16:00:00+00:00",
+   "last": 0.29,
+   "pct_day": 3.57,
+   "pct_30m": 2.65,
+   "volume_pace": 1.47,
    "rising": false,
    "rising_since": null
   }
@@ -1286,9 +1253,9 @@
    "ma200": 921.41,
    "above_ma200": false,
    "live": {
-    "as_of": "2026-12-14T15:35:00+00:00",
-    "last": 743.31,
-    "pct_day": -0.49
+    "as_of": "2026-12-14T16:05:00+00:00",
+    "last": 741.24,
+    "pct_day": -0.77
    }
   },
   "^GSPTSE": {
@@ -1889,9 +1856,9 @@
    "ma200": 34905.47,
    "above_ma200": false,
    "live": {
-    "as_of": "2026-12-14T15:35:00+00:00",
-    "last": 34682.03,
-    "pct_day": -0.09
+    "as_of": "2026-12-14T16:05:00+00:00",
+    "last": 34621.95,
+    "pct_day": -0.26
    }
   }
  },
