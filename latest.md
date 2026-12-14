@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-14T11:01-07:00
+# Stock feed — 2026-12-14T11:31-07:00
 
-Tracking 743 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-11. Intraday data as of: 2026-12-14T18:05:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 743 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-11. Intraday data as of: 2026-12-14T18:35:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 747.00 on 2026-12-11 (day +0.1%, month -7.0%, year -21.0%, downtrend); live -1.3% at 18:05
-Market: S&P/TSX Composite 34,711.97 on 2026-12-11 (day -0.4%, month -3.9%, year +10.2%, downtrend); live -0.7% at 18:05
+Market: S&P/TSX Venture Composite 747.00 on 2026-12-11 (day +0.1%, month -7.0%, year -21.0%, downtrend); live -1.4% at 18:35
+Market: S&P/TSX Composite 34,711.97 on 2026-12-11 (day -0.4%, month -3.9%, year +10.2%, downtrend); live -0.4% at 18:35
 
 # TSX Venture
 
@@ -46,7 +46,9 @@ Market: S&P/TSX Composite 34,711.97 on 2026-12-11 (day -0.4%, month -3.9%, year 
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- none
+- ONE.V (01 Quantum): +9.8% today at 0.45, last 30m +4.7%, volume pace 1.69x, rising since 2026-12-14T18:00:00+00:00
+- PESO.V (PESORAMA INC): +6.8% today at 0.78, last 30m +1.3%, volume pace 7.34x, rising since 2026-12-14T18:30:00+00:00
+- CAPT.V (CAPITAN SILVER CORP): +6.2% today at 2.06, last 30m +1.0%, volume pace 7.26x, rising since 2026-12-14T18:10:00+00:00
 
 ## TSX Venture: top by relative volume at last close
 
@@ -64,15 +66,15 @@ Market: S&P/TSX Composite 34,711.97 on 2026-12-11 (day -0.4%, month -3.9%, year 
 ## TSX Venture: top gainers in latest intraday pass
 
 - LXM.V (LUX METALS CORP): +18.2% at 0.13, volume pace 0.33x
-- DEFN.V (DEFENSE METALS CORP): +16.7% at 0.07, volume pace 4.33x
+- AVN.V (AVANTI HELIUM CORP): +17.1% at 0.41, volume pace 3.27x
+- DEFN.V (DEFENSE METALS CORP): +16.7% at 0.07, volume pace 3.44x
 - CH.V (CHARBONE CORPORATION): +15.8% at 0.11, volume pace 3.31x
-- SHL.V (HOMELAND NICKEL INC): +14.3% at 0.32, volume pace 0.72x
-- QNC.V (QUANTUM EMOTION CORP): +13.3% at 2.38, volume pace 1.4x
+- QNC.V (QUANTUM EMOTION CORP): +13.8% at 2.39, volume pace 1.21x
 - OPW.V (OPAWICA EXPLORATIONS INC): +13.0% at 0.13, volume pace 0.0x
-- PRG.V (PRECIPITATE GOLD CORP): +12.5% at 0.135, volume pace 5.07x
-- AVN.V (AVANTI HELIUM CORP): +11.4% at 0.39, volume pace 2.84x
+- SHL.V (HOMELAND NICKEL INC): +12.5% at 0.315, volume pace 0.68x
 - FCI.V (FIRST CANADIAN GRAPHITE INC): +11.3% at 0.59, volume pace 0.84x
 - EDM.V (EDM RESOURCES INC): +11.3% at 0.395, volume pace 0.29x
+- SAGE.V (SAGE POTASH CORP): +11.1% at 0.05, volume pace 1.04x
 
 # TSX
 
@@ -106,7 +108,7 @@ Market: S&P/TSX Composite 34,711.97 on 2026-12-11 (day -0.4%, month -3.9%, year 
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- URE.TO (UR-ENERGY INC.): +3.6% today at 0.57, last 30m +3.6%, volume pace 2.79x, rising since 2026-12-14T18:00:00+00:00
+- URE.TO (UR-ENERGY INC.): +7.3% today at 0.59, last 30m +3.5%, volume pace 3.39x, rising since 2026-12-14T18:00:00+00:00
 
 ## TSX: top by relative volume at last close
 
@@ -125,11 +127,11 @@ Market: S&P/TSX Composite 34,711.97 on 2026-12-11 (day -0.4%, month -3.9%, year 
 
 - AVCN.TO (AVICANNA INC): +13.3% at 0.085, volume pace 5.64x
 - SAU.TO (ST AUGUSTINE GOLD AND COPPER LT): +10.5% at 0.105, volume pace 3.88x
-- XNDU.TO (XANADU QUANTUM TECHNOLOGIES LIM): +9.1% at 3.84, volume pace 1.63x
-- ORIO.TO (ORION DIGITAL CORP): +7.0% at 1.53, volume pace 0.67x
-- AMC.TO (ARIZONA METALS CORP): +6.2% at 0.17, volume pace 0.87x
-- S.TO (SHERRITT INTL RV): +5.3% at 0.2, volume pace 0.25x
+- XNDU.TO (XANADU QUANTUM TECHNOLOGIES LIM): +9.4% at 3.85, volume pace 1.47x
+- ORIO.TO (ORION DIGITAL CORP): +9.1% at 1.56, volume pace 0.67x
+- URE.TO (UR-ENERGY INC.): +7.3% at 0.59, volume pace 3.39x
+- AMC.TO (ARIZONA METALS CORP): +6.2% at 0.17, volume pace 0.91x
+- DML.TO (DENISON MINES CORP.): +4.1% at 2.78, volume pace 0.8x
 - ESM.TO (EURO SUN MINING INC): +4.0% at 0.13, volume pace 0.04x
-- URE.TO (UR-ENERGY INC.): +3.6% at 0.57, volume pace 2.79x
-- DML.TO (DENISON MINES CORP.): +3.4% at 2.76, volume pace 0.87x
+- FT.TO (FORTUNE MNRL J): +3.9% at 0.0675, volume pace 0.79x
 - LOVE.TO (CANNARA BIOTECH INC): +3.3% at 1.86, volume pace 1.16x
