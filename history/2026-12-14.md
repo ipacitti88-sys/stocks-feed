@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-14T09:31-07:00
+# Stock feed — 2026-12-14T10:01-07:00
 
-Tracking 743 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-11. Intraday data as of: 2026-12-14T16:35:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 743 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-11. Intraday data as of: 2026-12-14T17:05:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 747.00 on 2026-12-11 (day +0.1%, month -7.0%, year -21.0%, downtrend); live -0.9% at 16:35
-Market: S&P/TSX Composite 34,711.97 on 2026-12-11 (day -0.4%, month -3.9%, year +10.2%, downtrend); live -0.4% at 16:35
+Market: S&P/TSX Venture Composite 747.00 on 2026-12-11 (day +0.1%, month -7.0%, year -21.0%, downtrend); live -1.2% at 17:05
+Market: S&P/TSX Composite 34,711.97 on 2026-12-11 (day -0.4%, month -3.9%, year +10.2%, downtrend); live -0.6% at 17:05
 
 # TSX Venture
 
@@ -46,9 +46,7 @@ Market: S&P/TSX Composite 34,711.97 on 2026-12-11 (day -0.4%, month -3.9%, year 
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- ONE.V (01 Quantum): +9.8% today at 0.45, last 30m +2.3%, volume pace 2.63x, rising since 2026-12-14T15:45:00+00:00
-- CAPT.V (CAPITAN SILVER CORP): +7.7% today at 2.09, last 30m +1.0%, volume pace 13.45x, rising since 2026-12-14T16:15:00+00:00
-- IFOS.V (ITAFOS INC): +5.6% today at 1.52, last 30m +0.7%, volume pace 2.09x, rising since 2026-12-14T16:20:00+00:00
+- QNC.V (QUANTUM EMOTION CORP): +14.8% today at 2.41, last 30m +0.4%, volume pace 1.67x, rising since 2026-12-14T17:05:00+00:00
 - GRZ.V (GOLD RESERVE LTD): +3.8% today at 5.96, last 30m +5.5%, volume pace 17.61x, rising since 2026-12-14T15:05:00+00:00
 
 ## TSX Venture: top by relative volume at last close
@@ -66,16 +64,16 @@ Market: S&P/TSX Composite 34,711.97 on 2026-12-11 (day -0.4%, month -3.9%, year 
 
 ## TSX Venture: top gainers in latest intraday pass
 
-- DEFN.V (DEFENSE METALS CORP): +25.0% at 0.075, volume pace 4.54x
-- SHL.V (HOMELAND NICKEL INC): +17.9% at 0.33, volume pace 1.26x
-- CH.V (CHARBONE CORPORATION): +15.8% at 0.11, volume pace 3.25x
-- QNC.V (QUANTUM EMOTION CORP): +14.8% at 2.41, volume pace 2.06x
-- INXS.V (GOLDINXS MINING CORP): +14.3% at 0.08, volume pace 0.0x
-- FCI.V (FIRST CANADIAN GRAPHITE INC): +13.2% at 0.6, volume pace 0.15x
+- LXM.V (LUX METALS CORP): +18.2% at 0.13, volume pace 0.03x
+- DEFN.V (DEFENSE METALS CORP): +16.7% at 0.07, volume pace 3.43x
+- SHL.V (HOMELAND NICKEL INC): +16.1% at 0.325, volume pace 0.82x
+- CH.V (CHARBONE CORPORATION): +15.8% at 0.11, volume pace 3.31x
+- QNC.V (QUANTUM EMOTION CORP): +14.8% at 2.41, volume pace 1.67x
+- FCI.V (FIRST CANADIAN GRAPHITE INC): +13.2% at 0.6, volume pace 1.02x
 - OPW.V (OPAWICA EXPLORATIONS INC): +13.0% at 0.13, volume pace 0.0x
 - EDM.V (EDM RESOURCES INC): +11.3% at 0.395, volume pace 0.29x
-- SAGE.V (SAGE POTASH CORP): +11.1% at 0.05, volume pace 0.36x
-- ONE.V (01 Quantum): +9.8% at 0.45, volume pace 2.63x
+- SAGE.V (SAGE POTASH CORP): +11.1% at 0.05, volume pace 0.84x
+- ROMJ.V (RUBICON ORGANICS INC): +9.1% at 0.36, volume pace 0.62x
 
 # TSX
 
@@ -109,7 +107,7 @@ Market: S&P/TSX Composite 34,711.97 on 2026-12-11 (day -0.4%, month -3.9%, year 
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- XNDU.TO (XANADU QUANTUM TECHNOLOGIES LIM): +16.8% today at 4.11, last 30m +1.5%, volume pace 2.16x, rising since 2026-12-14T16:20:00+00:00
+- none
 
 ## TSX: top by relative volume at last close
 
@@ -126,13 +124,13 @@ Market: S&P/TSX Composite 34,711.97 on 2026-12-11 (day -0.4%, month -3.9%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- XNDU.TO (XANADU QUANTUM TECHNOLOGIES LIM): +16.8% at 4.11, volume pace 2.16x
+- XNDU.TO (XANADU QUANTUM TECHNOLOGIES LIM): +11.9% at 3.94, volume pace 1.96x
 - SAU.TO (ST AUGUSTINE GOLD AND COPPER LT): +10.5% at 0.105, volume pace 3.88x
 - ORIO.TO (ORION DIGITAL CORP): +7.7% at 1.54, volume pace 0.78x
-- DYA.TO (DYNACERT INC): +7.1% at 0.075, volume pace 1.31x
+- DYA.TO (DYNACERT INC): +7.1% at 0.075, volume pace 1.36x
 - AVCN.TO (AVICANNA INC): +6.7% at 0.08, volume pace 9.36x
-- CRDL.TO (CARDIOL THERAPEUTICS INC): +5.5% at 1.34, volume pace 2.18x
 - S.TO (SHERRITT INTL RV): +5.3% at 0.2, volume pace 0.54x
-- DML.TO (DENISON MINES CORP.): +4.7% at 2.795, volume pace 1.28x
-- ANRG.TO (ANAERGIA INC): +4.4% at 1.66, volume pace 1.22x
-- HIVE.TO (HIVE DIGITAL TECHNOLOGIES LTD): +4.0% at 1.81, volume pace 1.89x
+- DML.TO (DENISON MINES CORP.): +4.1% at 2.78, volume pace 1.09x
+- QTRH.TO (QUARTERHILL INC): +3.2% at 2.27, volume pace 1.12x
+- AMC.TO (ARIZONA METALS CORP): +3.1% at 0.165, volume pace 0.85x
+- TAL.TO (PETROTAL CORP): +3.0% at 0.515, volume pace 0.29x
