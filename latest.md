@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-14T12:01-07:00
+# Stock feed — 2026-12-14T12:31-07:00
 
-Tracking 743 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-11. Intraday data as of: 2026-12-14T19:05:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 743 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-11. Intraday data as of: 2026-12-14T19:35:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 747.00 on 2026-12-11 (day +0.1%, month -7.0%, year -21.0%, downtrend); live -1.3% at 19:05
-Market: S&P/TSX Composite 34,711.97 on 2026-12-11 (day -0.4%, month -3.9%, year +10.2%, downtrend); live -0.4% at 19:05
+Market: S&P/TSX Venture Composite 747.00 on 2026-12-11 (day +0.1%, month -7.0%, year -21.0%, downtrend); live -1.4% at 19:35
+Market: S&P/TSX Composite 34,711.97 on 2026-12-11 (day -0.4%, month -3.9%, year +10.2%, downtrend); live -0.6% at 19:35
 
 # TSX Venture
 
@@ -47,7 +47,6 @@ Market: S&P/TSX Composite 34,711.97 on 2026-12-11 (day -0.4%, month -3.9%, year 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
 - ONE.V (01 Quantum): +9.8% today at 0.45, last 30m +4.7%, volume pace 1.69x, rising since 2026-12-14T18:00:00+00:00
-- CAPT.V (CAPITAN SILVER CORP): +6.7% today at 2.07, last 30m +1.0%, volume pace 6.71x, rising since 2026-12-14T18:10:00+00:00
 
 ## TSX Venture: top by relative volume at last close
 
@@ -64,16 +63,16 @@ Market: S&P/TSX Composite 34,711.97 on 2026-12-11 (day -0.4%, month -3.9%, year 
 
 ## TSX Venture: top gainers in latest intraday pass
 
-- DEFN.V (DEFENSE METALS CORP): +25.0% at 0.075, volume pace 3.4x
-- LXM.V (LUX METALS CORP): +18.2% at 0.13, volume pace 0.33x
-- AVN.V (AVANTI HELIUM CORP): +17.1% at 0.41, volume pace 3.22x
-- CH.V (CHARBONE CORPORATION): +15.8% at 0.11, volume pace 3.31x
-- QNC.V (QUANTUM EMOTION CORP): +14.8% at 2.41, volume pace 1.13x
+- LXM.V (LUX METALS CORP): +27.3% at 0.14, volume pace 0.17x
+- DEFN.V (DEFENSE METALS CORP): +25.0% at 0.075, volume pace 2.91x
+- GPS.V (GREAT PLAINS METALS CORP): +25.0% at 0.2, volume pace 0.73x
+- QNC.V (QUANTUM EMOTION CORP): +19.1% at 2.5, volume pace 1.14x
+- AVN.V (AVANTI HELIUM CORP): +15.7% at 0.405, volume pace 3.35x
 - OPW.V (OPAWICA EXPLORATIONS INC): +13.0% at 0.13, volume pace 0.0x
 - SHL.V (HOMELAND NICKEL INC): +12.5% at 0.315, volume pace 0.68x
 - FCI.V (FIRST CANADIAN GRAPHITE INC): +11.3% at 0.59, volume pace 0.84x
 - EDM.V (EDM RESOURCES INC): +11.3% at 0.395, volume pace 0.29x
-- SAGE.V (SAGE POTASH CORP): +11.1% at 0.05, volume pace 1.04x
+- SAGE.V (SAGE POTASH CORP): +11.1% at 0.05, volume pace 1.05x
 
 # TSX
 
@@ -125,12 +124,12 @@ Market: S&P/TSX Composite 34,711.97 on 2026-12-11 (day -0.4%, month -3.9%, year 
 ## TSX: top gainers in latest intraday pass
 
 - AVCN.TO (AVICANNA INC): +13.3% at 0.085, volume pace 5.64x
-- SAU.TO (ST AUGUSTINE GOLD AND COPPER LT): +10.5% at 0.105, volume pace 3.88x
-- XNDU.TO (XANADU QUANTUM TECHNOLOGIES LIM): +9.7% at 3.86, volume pace 1.34x
-- AMC.TO (ARIZONA METALS CORP): +9.4% at 0.175, volume pace 0.93x
+- S.TO (SHERRITT INTL RV): +10.5% at 0.21, volume pace 0.37x
+- SAU.TO (ST AUGUSTINE GOLD AND COPPER LT): +10.5% at 0.105, volume pace 0.4x
+- AMC.TO (ARIZONA METALS CORP): +9.4% at 0.175, volume pace 1.01x
 - ORIO.TO (ORION DIGITAL CORP): +9.1% at 1.56, volume pace 0.65x
-- S.TO (SHERRITT INTL RV): +7.9% at 0.205, volume pace 0.3x
-- URE.TO (UR-ENERGY INC.): +7.3% at 0.59, volume pace 3.1x
-- DML.TO (DENISON MINES CORP.): +4.1% at 2.78, volume pace 0.73x
-- ESM.TO (EURO SUN MINING INC): +4.0% at 0.13, volume pace 0.04x
-- GLO.TO (GLOBAL ATOMIC CORPORATION): +3.6% at 0.29, volume pace 1.18x
+- XNDU.TO (XANADU QUANTUM TECHNOLOGIES LIM): +8.5% at 3.82, volume pace 1.3x
+- URE.TO (UR-ENERGY INC.): +7.3% at 0.59, volume pace 2.93x
+- DML.TO (DENISON MINES CORP.): +4.5% at 2.79, volume pace 0.68x
+- LOVE.TO (CANNARA BIOTECH INC): +4.4% at 1.88, volume pace 1.11x
+- ESM.TO (EURO SUN MINING INC): +4.0% at 0.13, volume pace 0.05x
