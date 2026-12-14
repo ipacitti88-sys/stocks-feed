@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-14T13:01-07:00
+# Stock feed — 2026-12-14T13:31-07:00
 
-Tracking 743 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-11. Intraday data as of: 2026-12-14T20:05:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 743 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-11. Intraday data as of: 2026-12-14T20:35:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 747.00 on 2026-12-11 (day +0.1%, month -7.0%, year -21.0%, downtrend); live -1.3% at 20:05
-Market: S&P/TSX Composite 34,711.97 on 2026-12-11 (day -0.4%, month -3.9%, year +10.2%, downtrend); live -0.6% at 20:05
+Market: S&P/TSX Venture Composite 747.00 on 2026-12-11 (day +0.1%, month -7.0%, year -21.0%, downtrend); live -1.3% at 20:35
+Market: S&P/TSX Composite 34,711.97 on 2026-12-11 (day -0.4%, month -3.9%, year +10.2%, downtrend); live -0.7% at 20:35
 
 # TSX Venture
 
@@ -46,8 +46,8 @@ Market: S&P/TSX Composite 34,711.97 on 2026-12-11 (day -0.4%, month -3.9%, year 
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- ONE.V (01 Quantum): +9.8% today at 0.45, last 30m +4.7%, volume pace 1.69x, rising since 2026-12-14T18:00:00+00:00
-- DGC.V (DAURA GOLD CORP): +3.0% today at 0.34, last 30m +1.5%, volume pace 2.03x, rising since 2026-12-14T19:55:00+00:00
+- PESO.V (PESORAMA INC): +8.2% today at 0.79, last 30m +1.3%, volume pace 5.49x, rising since 2026-12-14T20:30:00+00:00
+- DGC.V (DAURA GOLD CORP): +3.0% today at 0.34, last 30m +1.5%, volume pace 2.06x, rising since 2026-12-14T19:55:00+00:00
 
 ## TSX Venture: top by relative volume at last close
 
@@ -64,15 +64,15 @@ Market: S&P/TSX Composite 34,711.97 on 2026-12-11 (day -0.4%, month -3.9%, year 
 
 ## TSX Venture: top gainers in latest intraday pass
 
-- LXM.V (LUX METALS CORP): +27.3% at 0.14, volume pace 0.3x
-- DEFN.V (DEFENSE METALS CORP): +25.0% at 0.075, volume pace 2.69x
+- LXM.V (LUX METALS CORP): +27.3% at 0.14, volume pace 0.41x
 - GPS.V (GREAT PLAINS METALS CORP): +25.0% at 0.2, volume pace 0.73x
+- FCI.V (FIRST CANADIAN GRAPHITE INC): +18.9% at 0.63, volume pace 1.11x
 - AVN.V (AVANTI HELIUM CORP): +18.6% at 0.415, volume pace 3.63x
-- QNC.V (QUANTUM EMOTION CORP): +17.1% at 2.46, volume pace 1.15x
-- SHL.V (HOMELAND NICKEL INC): +16.1% at 0.325, volume pace 0.5x
-- FCI.V (FIRST CANADIAN GRAPHITE INC): +13.2% at 0.6, volume pace 0.48x
+- QNC.V (QUANTUM EMOTION CORP): +16.7% at 2.45, volume pace 1.05x
+- DEFN.V (DEFENSE METALS CORP): +16.7% at 0.07, volume pace 3.09x
+- SHL.V (HOMELAND NICKEL INC): +16.1% at 0.325, volume pace 0.53x
+- MERG.V (METAL ENERGY CORP): +13.8% at 0.165, volume pace 0.16x
 - OPW.V (OPAWICA EXPLORATIONS INC): +13.0% at 0.13, volume pace 0.0x
-- EDM.V (EDM RESOURCES INC): +11.3% at 0.395, volume pace 0.29x
 - SAGE.V (SAGE POTASH CORP): +11.1% at 0.05, volume pace 1.05x
 
 # TSX
@@ -107,9 +107,7 @@ Market: S&P/TSX Composite 34,711.97 on 2026-12-11 (day -0.4%, month -3.9%, year 
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- URE.TO (UR-ENERGY INC.): +9.1% today at 0.6, last 30m +1.7%, volume pace 2.74x, rising since 2026-12-14T19:45:00+00:00
-- PRL.TO (PROPEL HOLDINGS INC): +3.3% today at 29.86, last 30m +0.1%, volume pace 2.88x, rising since 2026-12-14T20:05:00+00:00
-- WILD.TO (WILDBRAIN LTD): +3.3% today at 1.26, last 30m +0.8%, volume pace 1.58x, rising since 2026-12-14T19:55:00+00:00
+- WILD.TO (WILDBRAIN LTD): +4.1% today at 1.27, last 30m +1.6%, volume pace 1.78x, rising since 2026-12-14T19:55:00+00:00
 
 ## TSX: top by relative volume at last close
 
@@ -126,13 +124,13 @@ Market: S&P/TSX Composite 34,711.97 on 2026-12-11 (day -0.4%, month -3.9%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- SAU.TO (ST AUGUSTINE GOLD AND COPPER LT): +15.8% at 0.11, volume pace 0.42x
 - AVCN.TO (AVICANNA INC): +13.3% at 0.085, volume pace 5.64x
-- S.TO (SHERRITT INTL RV): +9.2% at 0.2075, volume pace 0.36x
-- URE.TO (UR-ENERGY INC.): +9.1% at 0.6, volume pace 2.74x
-- XNDU.TO (XANADU QUANTUM TECHNOLOGIES LIM): +8.8% at 3.83, volume pace 1.18x
-- ORIO.TO (ORION DIGITAL CORP): +8.4% at 1.55, volume pace 0.6x
-- AMC.TO (ARIZONA METALS CORP): +6.2% at 0.17, volume pace 0.84x
-- DML.TO (DENISON MINES CORP.): +5.6% at 2.82, volume pace 0.69x
-- LOVE.TO (CANNARA BIOTECH INC): +4.4% at 1.88, volume pace 1.07x
-- ESM.TO (EURO SUN MINING INC): +4.0% at 0.13, volume pace 0.07x
+- S.TO (SHERRITT INTL RV): +10.5% at 0.21, volume pace 0.35x
+- SAU.TO (ST AUGUSTINE GOLD AND COPPER LT): +10.5% at 0.105, volume pace 0.52x
+- URE.TO (UR-ENERGY INC.): +9.1% at 0.6, volume pace 2.86x
+- ORIO.TO (ORION DIGITAL CORP): +8.4% at 1.55, volume pace 0.64x
+- XNDU.TO (XANADU QUANTUM TECHNOLOGIES LIM): +8.0% at 3.8, volume pace 1.14x
+- DML.TO (DENISON MINES CORP.): +5.2% at 2.81, volume pace 0.67x
+- LOVE.TO (CANNARA BIOTECH INC): +4.4% at 1.88, volume pace 1.03x
+- WILD.TO (WILDBRAIN LTD): +4.1% at 1.27, volume pace 1.78x
+- NCF.TO (NORTHCLIFF RESOURCES LTD): +3.6% at 0.29, volume pace 0.9x
