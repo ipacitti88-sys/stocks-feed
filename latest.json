@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T08:31-07:00",
+ "generated": "2026-12-15T09:01-07:00",
  "last_close_day": "2026-12-14",
  "tracked": 743,
  "tracked_by_market": {
@@ -415,29 +415,51 @@
    "added": "2026-10-15"
   }
  ],
- "live_as_of": "2026-12-15T15:35:00+00:00",
+ "live_as_of": "2026-12-15T16:05:00+00:00",
  "rising": [
   {
    "ticker": "XNDU.TO",
    "name": "XANADU QUANTUM TECHNOLOGIES LIM",
-   "as_of": "2026-12-15T15:30:00+00:00",
-   "last": 4.13,
-   "pct_day": 10.13,
-   "pct_30m": 1.23,
-   "volume_pace": 2.62,
+   "as_of": "2026-12-15T16:00:00+00:00",
+   "last": 4.29,
+   "pct_day": 14.4,
+   "pct_30m": 3.87,
+   "volume_pace": 2.45,
    "rising": true,
    "rising_since": "2026-12-15T15:30:00+00:00"
   },
   {
-   "ticker": "ORIO.TO",
-   "name": "ORION DIGITAL CORP",
-   "as_of": "2026-12-15T15:10:00+00:00",
-   "last": 1.64,
-   "pct_day": 7.19,
-   "pct_30m": 2.5,
-   "volume_pace": 4.58,
+   "ticker": "NEXG.V",
+   "name": "NEXGOLD MINING CORP",
+   "as_of": "2026-12-15T15:55:00+00:00",
+   "last": 0.525,
+   "pct_day": 8.25,
+   "pct_30m": 2.94,
+   "volume_pace": 6.41,
    "rising": true,
-   "rising_since": "2026-12-15T14:45:00+00:00"
+   "rising_since": "2026-12-15T15:55:00+00:00"
+  },
+  {
+   "ticker": "BYN.V",
+   "name": "BANYAN GOLD CORP",
+   "as_of": "2026-12-15T15:55:00+00:00",
+   "last": 1.31,
+   "pct_day": 7.38,
+   "pct_30m": 0.77,
+   "volume_pace": 2.49,
+   "rising": true,
+   "rising_since": "2026-12-15T15:55:00+00:00"
+  },
+  {
+   "ticker": "KEEL.TO",
+   "name": "KEEL INFRASTRUCTURE CORP",
+   "as_of": "2026-12-15T16:00:00+00:00",
+   "last": 1.85,
+   "pct_day": 6.94,
+   "pct_30m": 2.78,
+   "volume_pace": 2.19,
+   "rising": true,
+   "rising_since": "2026-12-15T15:40:00+00:00"
   },
   {
    "ticker": "FRED.V",
@@ -446,42 +468,9 @@
    "last": 0.405,
    "pct_day": 6.58,
    "pct_30m": 3.85,
-   "volume_pace": 2.48,
+   "volume_pace": 3.14,
    "rising": true,
    "rising_since": "2026-12-15T15:15:00+00:00"
-  },
-  {
-   "ticker": "PESO.V",
-   "name": "PESORAMA INC",
-   "as_of": "2026-12-15T15:30:00+00:00",
-   "last": 0.84,
-   "pct_day": 6.33,
-   "pct_30m": 2.44,
-   "volume_pace": 10.06,
-   "rising": true,
-   "rising_since": "2026-12-15T15:10:00+00:00"
-  },
-  {
-   "ticker": "INTR.V",
-   "name": "INTREPID METALS CORP",
-   "as_of": "2026-12-15T15:30:00+00:00",
-   "last": 0.57,
-   "pct_day": 5.56,
-   "pct_30m": 1.79,
-   "volume_pace": 1.67,
-   "rising": true,
-   "rising_since": "2026-12-15T15:00:00+00:00"
-  },
-  {
-   "ticker": "RDS.V",
-   "name": "Radisson Mining Resources Inc.",
-   "as_of": "2026-12-15T15:30:00+00:00",
-   "last": 1.02,
-   "pct_day": 5.15,
-   "pct_30m": 0.99,
-   "volume_pace": 1.67,
-   "rising": true,
-   "rising_since": "2026-12-15T15:30:00+00:00"
   },
   {
    "ticker": "V.V",
@@ -490,31 +479,20 @@
    "last": 0.21,
    "pct_day": 5.0,
    "pct_30m": 2.44,
-   "volume_pace": 3.45,
+   "volume_pace": 4.13,
    "rising": true,
    "rising_since": "2026-12-15T15:20:00+00:00"
   },
   {
-   "ticker": "GGO.V",
-   "name": "GALLEON GOLD CORP",
-   "as_of": "2026-12-15T15:30:00+00:00",
-   "last": 1.13,
-   "pct_day": 4.63,
-   "pct_30m": 1.8,
-   "volume_pace": 3.46,
+   "ticker": "AXO.V",
+   "name": "AXO METALS CORP",
+   "as_of": "2026-12-15T15:40:00+00:00",
+   "last": 0.83,
+   "pct_day": 3.75,
+   "pct_30m": 1.22,
+   "volume_pace": 2.64,
    "rising": true,
-   "rising_since": "2026-12-15T15:30:00+00:00"
-  },
-  {
-   "ticker": "GLAD.V",
-   "name": "GLADIATOR METALS CORP",
-   "as_of": "2026-12-15T15:05:00+00:00",
-   "last": 1.21,
-   "pct_day": 4.31,
-   "pct_30m": 4.31,
-   "volume_pace": 3.66,
-   "rising": true,
-   "rising_since": "2026-12-15T14:55:00+00:00"
+   "rising_since": "2026-12-15T15:40:00+00:00"
   },
   {
    "ticker": "SEI.V",
@@ -523,42 +501,64 @@
    "last": 0.3,
    "pct_day": 3.45,
    "pct_30m": 1.69,
-   "volume_pace": 2.8,
+   "volume_pace": 2.85,
    "rising": true,
    "rising_since": "2026-12-15T15:30:00+00:00"
   },
   {
-   "ticker": "RVG.V",
-   "name": "REVIVAL GOLD INC",
-   "as_of": "2026-12-15T15:20:00+00:00",
-   "last": 0.65,
-   "pct_day": 3.17,
-   "pct_30m": 1.56,
-   "volume_pace": 1.77,
+   "ticker": "NICU.TO",
+   "name": "MAGNA MINING INC",
+   "as_of": "2026-12-15T16:05:00+00:00",
+   "last": 1.28,
+   "pct_day": 3.23,
+   "pct_30m": 1.59,
+   "volume_pace": 1.6,
    "rising": true,
-   "rising_since": "2026-12-15T15:20:00+00:00"
+   "rising_since": "2026-12-15T16:05:00+00:00"
+  },
+  {
+   "ticker": "SLVR.TO",
+   "name": "SILVER TIGER METALS INC",
+   "as_of": "2026-12-15T16:05:00+00:00",
+   "last": 0.66,
+   "pct_day": 3.13,
+   "pct_30m": 1.54,
+   "volume_pace": 1.99,
+   "rising": true,
+   "rising_since": "2026-12-15T15:55:00+00:00"
+  },
+  {
+   "ticker": "RDS.V",
+   "name": "Radisson Mining Resources Inc.",
+   "as_of": "2026-12-15T16:05:00+00:00",
+   "last": 1.0,
+   "pct_day": 3.09,
+   "pct_30m": 1.01,
+   "volume_pace": 1.57,
+   "rising": true,
+   "rising_since": "2026-12-15T16:05:00+00:00"
+  },
+  {
+   "ticker": "BRVO.V",
+   "name": "BRAVO MINING CORP",
+   "as_of": "2026-12-15T16:00:00+00:00",
+   "last": 1.67,
+   "pct_day": 3.09,
+   "pct_30m": 0.6,
+   "volume_pace": 2.82,
+   "rising": true,
+   "rising_since": "2026-12-15T16:00:00+00:00"
   }
  ],
  "top_gainers_today": [
   {
    "ticker": "OCI.V",
    "name": "ORECAP INVEST CORP",
-   "as_of": "2026-12-15T15:30:00+00:00",
-   "last": 0.155,
-   "pct_day": 34.78,
-   "pct_30m": 3.33,
-   "volume_pace": 13.27,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "EQTY.V",
-   "name": "EQUITY METALS CORPORATION",
-   "as_of": "2026-12-15T15:30:00+00:00",
-   "last": 0.07,
-   "pct_day": 27.27,
-   "pct_30m": 16.67,
-   "volume_pace": 9.94,
+   "as_of": "2026-12-15T16:00:00+00:00",
+   "last": 0.15,
+   "pct_day": 30.43,
+   "pct_30m": -3.23,
+   "volume_pace": 13.86,
    "rising": false,
    "rising_since": null
   },
@@ -576,11 +576,11 @@
   {
    "ticker": "UGD.V",
    "name": "UNIGOLD INC.",
-   "as_of": "2026-12-15T15:30:00+00:00",
+   "as_of": "2026-12-15T15:50:00+00:00",
    "last": 0.17,
    "pct_day": 25.93,
-   "pct_30m": 0.0,
-   "volume_pace": 1.46,
+   "pct_30m": -2.86,
+   "volume_pace": 1.66,
    "rising": false,
    "rising_since": null
   },
@@ -596,9 +596,42 @@
    "rising_since": null
   },
   {
+   "ticker": "EQTY.V",
+   "name": "EQUITY METALS CORPORATION",
+   "as_of": "2026-12-15T15:55:00+00:00",
+   "last": 0.065,
+   "pct_day": 18.18,
+   "pct_30m": 0.0,
+   "volume_pace": 7.41,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "CTRL.V",
+   "name": "EDGE TOTAL INTELLIGENCE INC",
+   "as_of": "2026-12-15T16:00:00+00:00",
+   "last": 0.3,
+   "pct_day": 17.65,
+   "pct_30m": 15.38,
+   "volume_pace": 2.89,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "HMR.V",
+   "name": "HOMERUN RESOURCES INC",
+   "as_of": "2026-12-15T16:00:00+00:00",
+   "last": 0.34,
+   "pct_day": 17.24,
+   "pct_30m": 13.33,
+   "volume_pace": 2.68,
+   "rising": false,
+   "rising_since": null
+  },
+  {
    "ticker": "CRG.V",
    "name": "CROSSROADS GOLD CORP",
-   "as_of": "2026-12-15T14:35:00+00:00",
+   "as_of": "2026-12-15T16:00:00+00:00",
    "last": 0.14,
    "pct_day": 16.67,
    "pct_30m": 0.0,
@@ -613,7 +646,7 @@
    "last": 0.075,
    "pct_day": 15.38,
    "pct_30m": 0.0,
-   "volume_pace": 0.0,
+   "volume_pace": 0.65,
    "rising": false,
    "rising_since": null
   },
@@ -629,134 +662,112 @@
    "rising_since": null
   },
   {
-   "ticker": "HPL.V",
-   "name": "HORIZON PETROLEUM LTD",
-   "as_of": "2026-12-15T14:35:00+00:00",
-   "last": 0.295,
-   "pct_day": 13.46,
-   "pct_30m": 0.0,
-   "volume_pace": 0.0,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "GIII.V",
-   "name": "REGEN III CORP",
-   "as_of": "2026-12-15T14:35:00+00:00",
-   "last": 0.095,
-   "pct_day": 11.76,
-   "pct_30m": 0.0,
-   "volume_pace": 0.0,
-   "rising": false,
-   "rising_since": null
-  },
-  {
    "ticker": "XNDU.TO",
    "name": "XANADU QUANTUM TECHNOLOGIES LIM",
-   "as_of": "2026-12-15T15:30:00+00:00",
-   "last": 4.13,
-   "pct_day": 10.13,
-   "pct_30m": 1.23,
-   "volume_pace": 2.62,
+   "as_of": "2026-12-15T16:00:00+00:00",
+   "last": 4.29,
+   "pct_day": 14.4,
+   "pct_30m": 3.87,
+   "volume_pace": 2.45,
    "rising": true,
    "rising_since": "2026-12-15T15:30:00+00:00"
   },
   {
    "ticker": "BOIL.TO",
    "name": "BEYOND OIL LTD",
-   "as_of": "2026-12-15T15:00:00+00:00",
-   "last": 1.47,
-   "pct_day": 8.89,
-   "pct_30m": 16.67,
-   "volume_pace": 10.51,
+   "as_of": "2026-12-15T15:50:00+00:00",
+   "last": 1.49,
+   "pct_day": 10.37,
+   "pct_30m": 1.36,
+   "volume_pace": 4.2,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "NAU.TO",
+   "name": "Nevgold Corp.",
+   "as_of": "2026-12-15T15:20:00+00:00",
+   "last": 0.51,
+   "pct_day": 7.37,
+   "pct_30m": 0.0,
+   "volume_pace": 0.0,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "ORIO.TO",
    "name": "ORION DIGITAL CORP",
-   "as_of": "2026-12-15T15:10:00+00:00",
+   "as_of": "2026-12-15T16:00:00+00:00",
    "last": 1.64,
    "pct_day": 7.19,
-   "pct_30m": 2.5,
-   "volume_pace": 4.58,
-   "rising": true,
-   "rising_since": "2026-12-15T14:45:00+00:00"
+   "pct_30m": 0.0,
+   "volume_pace": 2.03,
+   "rising": false,
+   "rising_since": null
   },
   {
-   "ticker": "S.TO",
-   "name": "SHERRITT INTL RV",
-   "as_of": "2026-12-15T14:50:00+00:00",
-   "last": 0.225,
-   "pct_day": 7.14,
-   "pct_30m": 2.27,
-   "volume_pace": 0.85,
+   "ticker": "KEEL.TO",
+   "name": "KEEL INFRASTRUCTURE CORP",
+   "as_of": "2026-12-15T16:00:00+00:00",
+   "last": 1.85,
+   "pct_day": 6.94,
+   "pct_30m": 2.78,
+   "volume_pace": 2.19,
+   "rising": true,
+   "rising_since": "2026-12-15T15:40:00+00:00"
+  },
+  {
+   "ticker": "BNKR.TO",
+   "name": "BUNKER HILL MINING CORP",
+   "as_of": "2026-12-15T16:00:00+00:00",
+   "last": 1.56,
+   "pct_day": 6.85,
+   "pct_30m": 1.96,
+   "volume_pace": 0.63,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "COPR.TO",
+   "name": "COPPERNICO METALS INC",
+   "as_of": "2026-12-15T15:45:00+00:00",
+   "last": 0.25,
+   "pct_day": 6.38,
+   "pct_30m": 4.17,
+   "volume_pace": 0.0,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "TAL.TO",
    "name": "PETROTAL CORP",
-   "as_of": "2026-12-15T15:25:00+00:00",
+   "as_of": "2026-12-15T15:55:00+00:00",
    "last": 0.53,
    "pct_day": 6.0,
    "pct_30m": 0.0,
-   "volume_pace": 2.72,
+   "volume_pace": 2.15,
    "rising": false,
    "rising_since": null
   },
   {
-   "ticker": "BSX.TO",
-   "name": "BELO SUN MINING CORP",
-   "as_of": "2026-12-15T15:25:00+00:00",
-   "last": 0.6,
-   "pct_day": 5.26,
-   "pct_30m": -0.83,
-   "volume_pace": 3.11,
+   "ticker": "SNDY.TO",
+   "name": "Sunday Lake Gold Corp.",
+   "as_of": "2026-12-15T16:00:00+00:00",
+   "last": 1.27,
+   "pct_day": 5.83,
+   "pct_30m": 1.6,
+   "volume_pace": 1.4,
    "rising": false,
    "rising_since": null
   },
   {
-   "ticker": "ECO.TO",
-   "name": "ECOSYNTHETIX INC",
-   "as_of": "2026-12-15T15:30:00+00:00",
-   "last": 1.45,
-   "pct_day": 5.07,
-   "pct_30m": 2.84,
-   "volume_pace": 1.36,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "BNKR.TO",
-   "name": "BUNKER HILL MINING CORP",
-   "as_of": "2026-12-15T15:30:00+00:00",
-   "last": 1.53,
-   "pct_day": 4.79,
-   "pct_30m": 2.0,
-   "volume_pace": 0.91,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "ALK.TO",
-   "name": "ALKANE RESOURCES LIMITED",
-   "as_of": "2026-12-15T15:30:00+00:00",
-   "last": 1.66,
-   "pct_day": 4.4,
-   "pct_30m": -0.6,
-   "volume_pace": 0.84,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "PDI.TO",
-   "name": "PDI GOLD LIMITED",
-   "as_of": "2026-12-15T15:15:00+00:00",
-   "last": 4.36,
-   "pct_day": 4.31,
-   "pct_30m": 2.11,
-   "volume_pace": 0.13,
+   "ticker": "SBI.TO",
+   "name": "SERABI GOLD PLC",
+   "as_of": "2026-12-15T15:55:00+00:00",
+   "last": 2.84,
+   "pct_day": 5.58,
+   "pct_30m": 4.03,
+   "volume_pace": 0.35,
    "rising": false,
    "rising_since": null
   }
@@ -1360,9 +1371,9 @@
    "ma200": 919.54,
    "above_ma200": false,
    "live": {
-    "as_of": "2026-12-15T15:35:00+00:00",
-    "last": 735.53,
-    "pct_day": 0.14
+    "as_of": "2026-12-15T16:05:00+00:00",
+    "last": 736.02,
+    "pct_day": 0.2
    }
   },
   "^GSPTSE": {
@@ -1963,9 +1974,9 @@
    "ma200": 34905.74,
    "above_ma200": false,
    "live": {
-    "as_of": "2026-12-15T15:35:00+00:00",
-    "last": 34368.74,
-    "pct_day": -0.07
+    "as_of": "2026-12-15T16:05:00+00:00",
+    "last": 34263.46,
+    "pct_day": -0.38
    }
   }
  },
