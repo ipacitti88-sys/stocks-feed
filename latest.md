@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-15T10:01-07:00
+# Stock feed — 2026-12-15T10:31-07:00
 
-Tracking 743 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-14. Intraday data as of: 2026-12-15T17:05:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 743 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-14. Intraday data as of: 2026-12-15T17:35:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 734.53 on 2026-12-14 (day -1.7%, month -8.0%, year -23.3%, downtrend); live +0.5% at 17:05
-Market: S&P/TSX Composite 34,393.97 on 2026-12-14 (day -0.9%, month -4.7%, year +8.6%, downtrend); live -0.3% at 17:05
+Market: S&P/TSX Venture Composite 734.53 on 2026-12-14 (day -1.7%, month -8.0%, year -23.3%, downtrend); live +0.3% at 17:35
+Market: S&P/TSX Composite 34,393.97 on 2026-12-14 (day -0.9%, month -4.7%, year +8.6%, downtrend); live -0.4% at 17:35
 
 # TSX Venture
 
@@ -63,12 +63,13 @@ Market: S&P/TSX Composite 34,393.97 on 2026-12-14 (day -0.9%, month -4.7%, year 
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- PESO.V (PESORAMA INC): +8.9% today at 0.86, last 30m +2.4%, volume pace 5.1x, rising since 2026-12-15T16:20:00+00:00
+- HART.V (GOLD HART COPPER CORP): +17.9% today at 0.165, last 30m +10.0%, volume pace 7.95x, rising since 2026-12-15T17:20:00+00:00
+- PESO.V (PESORAMA INC): +10.1% today at 0.87, last 30m +1.2%, volume pace 5.7x, rising since 2026-12-15T16:20:00+00:00
 - TGOL.V (THUNDER GOLD CORP): +8.3% today at 0.13, last 30m +8.3%, volume pace 5.18x, rising since 2026-12-15T16:20:00+00:00
-- FRED.V (FREDONIA MINING INC): +6.6% today at 0.405, last 30m +3.9%, volume pace 3.14x, rising since 2026-12-15T15:15:00+00:00
 - V.V (VERDERA ENERGY CORP): +5.0% today at 0.21, last 30m +2.4%, volume pace 4.14x, rising since 2026-12-15T15:20:00+00:00
-- AMT.V (AMERITRUST FINANCIAL TECHNOLOGI): +3.9% today at 0.135, last 30m +3.9%, volume pace 5.81x, rising since 2026-12-15T17:00:00+00:00
-- SEI.V (SINTANA ENERGY INC): +3.5% today at 0.3, last 30m +1.7%, volume pace 2.85x, rising since 2026-12-15T15:30:00+00:00
+- BUFF.V (BUFFALO POTASH CORPORATION): +4.9% today at 0.86, last 30m +3.6%, volume pace 2.98x, rising since 2026-12-15T17:10:00+00:00
+- GGO.V (GALLEON GOLD CORP): +3.7% today at 1.12, last 30m +0.9%, volume pace 2.15x, rising since 2026-12-15T17:30:00+00:00
+- CGNT.V (COPPER GIANT RESOURCES CORP): +3.3% today at 0.62, last 30m +2.5%, volume pace 1.63x, rising since 2026-12-15T17:05:00+00:00
 
 ## TSX Venture: top by relative volume at last close
 
@@ -85,15 +86,15 @@ Market: S&P/TSX Composite 34,393.97 on 2026-12-14 (day -0.9%, month -4.7%, year 
 
 ## TSX Venture: top gainers in latest intraday pass
 
-- OCI.V (ORECAP INVEST CORP): +30.4% at 0.15, volume pace 17.25x
 - STRM.V (STORM EXPLORATION INC): +26.9% at 0.33, volume pace 8.76x
-- UGD.V (UNIGOLD INC.): +25.9% at 0.17, volume pace 1.83x
-- EQTY.V (EQUITY METALS CORPORATION): +18.2% at 0.065, volume pace 4.39x
-- AZS.V (ARIZONA GOLD AND SILVER INC): +17.5% at 0.57, volume pace 21.15x
+- OCI.V (ORECAP INVEST CORP): +26.1% at 0.145, volume pace 13.8x
+- DMCU.V (DOMESTIC METALS CORP): +20.0% at 0.12, volume pace 1.11x
+- EQTY.V (EQUITY METALS CORPORATION): +18.2% at 0.065, volume pace 4.63x
+- HART.V (GOLD HART COPPER CORP): +17.9% at 0.165, volume pace 7.95x
+- AZS.V (ARIZONA GOLD AND SILVER INC): +17.5% at 0.57, volume pace 21.46x
 - PINK.V (PERIMETER MEDICAL IMAGING AI IN): +16.7% at 0.07, volume pace 0.0x
 - EXG.V (EXGEN RESOURCES INC): +15.4% at 0.075, volume pace 0.65x
-- VCV.V (VATIC VENTURES CORP): +15.4% at 0.075, volume pace 0.49x
-- DMCU.V (DOMESTIC METALS CORP): +15.0% at 0.115, volume pace 1.4x
+- VCV.V (VATIC VENTURES CORP): +15.4% at 0.075, volume pace 0.53x
 - KCP.V (KING COPPER DISCOVERY CORP): +14.9% at 0.5, volume pace 0.47x
 
 # TSX
@@ -133,12 +134,9 @@ Market: S&P/TSX Composite 34,393.97 on 2026-12-14 (day -0.9%, month -4.7%, year 
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- SNDY.TO (Sunday Lake Gold Corp.): +10.8% today at 1.33, last 30m +1.5%, volume pace 2.49x, rising since 2026-12-15T16:05:00+00:00
-- NAU.TO (Nevgold Corp.): +9.5% today at 0.52, last 30m +2.0%, volume pace 1.59x, rising since 2026-12-15T17:00:00+00:00
-- KEEL.TO (KEEL INFRASTRUCTURE CORP): +9.2% today at 1.89, last 30m +1.6%, volume pace 1.71x, rising since 2026-12-15T16:55:00+00:00
+- ELVA.TO (ELECTROVAYA INC): +8.3% today at 4.85, last 30m +3.0%, volume pace 5.69x, rising since 2026-12-15T16:55:00+00:00
 - ORIO.TO (ORION DIGITAL CORP): +7.8% today at 1.65, last 30m +0.6%, volume pace 2.01x, rising since 2026-12-15T16:15:00+00:00
-- ELVA.TO (ELECTROVAYA INC): +5.4% today at 4.72, last 30m +0.6%, volume pace 6.37x, rising since 2026-12-15T16:55:00+00:00
-- SLVR.TO (SILVER TIGER METALS INC): +3.9% today at 0.665, last 30m +0.8%, volume pace 1.5x, rising since 2026-12-15T17:05:00+00:00
+- AP-UN.TO (ALLIED PROPERTIES REAL ESTATE I): +3.2% today at 3.85, last 30m +1.3%, volume pace 3.16x, rising since 2026-12-15T17:20:00+00:00
 
 ## TSX: top by relative volume at last close
 
@@ -155,13 +153,13 @@ Market: S&P/TSX Composite 34,393.97 on 2026-12-14 (day -0.9%, month -4.7%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- XNDU.TO (XANADU QUANTUM TECHNOLOGIES LIM): +20.0% at 4.5, volume pace 2.38x
-- SNDY.TO (Sunday Lake Gold Corp.): +10.8% at 1.33, volume pace 2.49x
-- NAU.TO (Nevgold Corp.): +9.5% at 0.52, volume pace 1.59x
-- KEEL.TO (KEEL INFRASTRUCTURE CORP): +9.2% at 1.89, volume pace 1.71x
-- BOIL.TO (BEYOND OIL LTD): +8.2% at 1.46, volume pace 4.81x
+- XNDU.TO (XANADU QUANTUM TECHNOLOGIES LIM): +18.7% at 4.45, volume pace 2.28x
+- BOIL.TO (BEYOND OIL LTD): +12.6% at 1.52, volume pace 3.05x
+- SNDY.TO (Sunday Lake Gold Corp.): +10.8% at 1.33, volume pace 2.1x
+- NAU.TO (Nevgold Corp.): +9.5% at 0.52, volume pace 1.4x
+- OCG.TO (OUTCROP SILVER & GOLD CORPORATI): +9.1% at 0.18, volume pace 1.19x
+- KEEL.TO (KEEL INFRASTRUCTURE CORP): +8.7% at 1.88, volume pace 1.48x
+- ELVA.TO (ELECTROVAYA INC): +8.3% at 4.85, volume pace 5.69x
 - ORIO.TO (ORION DIGITAL CORP): +7.8% at 1.65, volume pace 2.01x
-- BNKR.TO (BUNKER HILL MINING CORP): +7.5% at 1.57, volume pace 0.44x
-- ELO.TO (ELORO RESOURCES LTD): +6.2% at 1.275, volume pace 0.39x
-- OCG.TO (OUTCROP SILVER & GOLD CORPORATI): +6.1% at 0.175, volume pace 0.41x
-- HIVE.TO (HIVE DIGITAL TECHNOLOGIES LTD): +6.0% at 1.865, volume pace 1.06x
+- BNKR.TO (BUNKER HILL MINING CORP): +6.8% at 1.56, volume pace 0.45x
+- FLT.TO (VOLATUS AEROSPACE INC): +6.6% at 0.405, volume pace 0.54x
