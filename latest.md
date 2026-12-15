@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-15T08:01-07:00
+# Stock feed — 2026-12-15T08:31-07:00
 
-Tracking 743 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-14. Intraday data as of: 2026-12-15T15:05:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 743 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-14. Intraday data as of: 2026-12-15T15:35:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 734.53 on 2026-12-14 (day -1.7%, month -8.0%, year -23.3%, downtrend); live +0.7% at 15:05
-Market: S&P/TSX Composite 34,393.97 on 2026-12-14 (day -0.9%, month -4.7%, year +8.6%, downtrend); live +0.1% at 15:05
+Market: S&P/TSX Venture Composite 734.53 on 2026-12-14 (day -1.7%, month -8.0%, year -23.3%, downtrend); live +0.1% at 15:35
+Market: S&P/TSX Composite 34,393.97 on 2026-12-14 (day -0.9%, month -4.7%, year +8.6%, downtrend); live -0.1% at 15:35
 
 # TSX Venture
 
@@ -63,13 +63,15 @@ Market: S&P/TSX Composite 34,393.97 on 2026-12-14 (day -0.9%, month -4.7%, year 
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- NEXG.V (NEXGOLD MINING CORP): +9.3% today at 0.53, last 30m +7.1%, volume pace 14.33x, rising since 2026-12-15T14:45:00+00:00
-- BYN.V (BANYAN GOLD CORP): +8.2% today at 1.32, last 30m +5.6%, volume pace 2.21x, rising since 2026-12-15T14:55:00+00:00
-- GLAD.V (GLADIATOR METALS CORP): +6.9% today at 1.24, last 30m +6.9%, volume pace 3.53x, rising since 2026-12-15T14:55:00+00:00
-- SVRS.V (SILVER STORM MINING LTD): +4.4% today at 0.355, last 30m +4.4%, volume pace 2.46x, rising since 2026-12-15T14:55:00+00:00
-- RDS.V (Radisson Mining Resources Inc.): +4.1% today at 1.01, last 30m +2.0%, volume pace 2.56x, rising since 2026-12-15T14:50:00+00:00
-- PESO.V (PESORAMA INC): +3.8% today at 0.82, last 30m +3.8%, volume pace 12.13x, rising since 2026-12-15T14:55:00+00:00
-- INTR.V (INTREPID METALS CORP): +3.7% today at 0.56, last 30m +3.7%, volume pace 3.18x, rising since 2026-12-15T15:00:00+00:00
+- FRED.V (FREDONIA MINING INC): +6.6% today at 0.405, last 30m +3.9%, volume pace 2.48x, rising since 2026-12-15T15:15:00+00:00
+- PESO.V (PESORAMA INC): +6.3% today at 0.84, last 30m +2.4%, volume pace 10.06x, rising since 2026-12-15T15:10:00+00:00
+- INTR.V (INTREPID METALS CORP): +5.6% today at 0.57, last 30m +1.8%, volume pace 1.67x, rising since 2026-12-15T15:00:00+00:00
+- RDS.V (Radisson Mining Resources Inc.): +5.2% today at 1.02, last 30m +1.0%, volume pace 1.67x, rising since 2026-12-15T15:30:00+00:00
+- V.V (VERDERA ENERGY CORP): +5.0% today at 0.21, last 30m +2.4%, volume pace 3.45x, rising since 2026-12-15T15:20:00+00:00
+- GGO.V (GALLEON GOLD CORP): +4.6% today at 1.13, last 30m +1.8%, volume pace 3.46x, rising since 2026-12-15T15:30:00+00:00
+- GLAD.V (GLADIATOR METALS CORP): +4.3% today at 1.21, last 30m +4.3%, volume pace 3.66x, rising since 2026-12-15T14:55:00+00:00
+- SEI.V (SINTANA ENERGY INC): +3.5% today at 0.3, last 30m +1.7%, volume pace 2.8x, rising since 2026-12-15T15:30:00+00:00
+- RVG.V (REVIVAL GOLD INC): +3.2% today at 0.65, last 30m +1.6%, volume pace 1.77x, rising since 2026-12-15T15:20:00+00:00
 
 ## TSX Venture: top by relative volume at last close
 
@@ -86,16 +88,16 @@ Market: S&P/TSX Composite 34,393.97 on 2026-12-14 (day -0.9%, month -4.7%, year 
 
 ## TSX Venture: top gainers in latest intraday pass
 
-- OCI.V (ORECAP INVEST CORP): +30.4% at 0.15, volume pace 13.62x
+- OCI.V (ORECAP INVEST CORP): +34.8% at 0.155, volume pace 13.27x
+- EQTY.V (EQUITY METALS CORPORATION): +27.3% at 0.07, volume pace 9.94x
 - STRM.V (STORM EXPLORATION INC): +26.9% at 0.33, volume pace 8.76x
-- UGD.V (UNIGOLD INC.): +25.9% at 0.17, volume pace 0.0x
+- UGD.V (UNIGOLD INC.): +25.9% at 0.17, volume pace 1.46x
+- TWR.V (TOWER RESOURCES LTD): +20.8% at 0.145, volume pace 4.59x
 - CRG.V (CROSSROADS GOLD CORP): +16.7% at 0.14, volume pace 0.0x
-- TWR.V (TOWER RESOURCES LTD): +16.7% at 0.14, volume pace 0.92x
 - EXG.V (EXGEN RESOURCES INC): +15.4% at 0.075, volume pace 0.0x
 - TMET.V (TORR METALS INC): +14.3% at 0.12, volume pace 0.0x
 - HPL.V (HORIZON PETROLEUM LTD): +13.5% at 0.295, volume pace 0.0x
 - GIII.V (REGEN III CORP): +11.8% at 0.095, volume pace 0.0x
-- QGR.V (Q GOLD RESOURCES LTD): +10.5% at 0.105, volume pace 0.0x
 
 # TSX
 
@@ -134,9 +136,8 @@ Market: S&P/TSX Composite 34,393.97 on 2026-12-14 (day -0.9%, month -4.7%, year 
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- ORIO.TO (ORION DIGITAL CORP): +5.9% today at 1.62, last 30m +3.9%, volume pace 5.79x, rising since 2026-12-15T14:45:00+00:00
-- SLVR.TO (SILVER TIGER METALS INC): +4.7% today at 0.67, last 30m +4.7%, volume pace 3.13x, rising since 2026-12-15T14:45:00+00:00
-- KEEL.TO (KEEL INFRASTRUCTURE CORP): +4.0% today at 1.8, last 30m +3.5%, volume pace 2.34x, rising since 2026-12-15T14:50:00+00:00
+- XNDU.TO (XANADU QUANTUM TECHNOLOGIES LIM): +10.1% today at 4.13, last 30m +1.2%, volume pace 2.62x, rising since 2026-12-15T15:30:00+00:00
+- ORIO.TO (ORION DIGITAL CORP): +7.2% today at 1.64, last 30m +2.5%, volume pace 4.58x, rising since 2026-12-15T14:45:00+00:00
 
 ## TSX: top by relative volume at last close
 
@@ -153,13 +154,13 @@ Market: S&P/TSX Composite 34,393.97 on 2026-12-14 (day -0.9%, month -4.7%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- XNDU.TO (XANADU QUANTUM TECHNOLOGIES LIM): +9.1% at 4.09, volume pace 3.09x
-- BOIL.TO (BEYOND OIL LTD): +8.9% at 1.47, volume pace 10.36x
-- S.TO (SHERRITT INTL RV): +7.1% at 0.225, volume pace 0.05x
-- BSX.TO (BELO SUN MINING CORP): +7.0% at 0.61, volume pace 4.09x
-- TAL.TO (PETROTAL CORP): +6.0% at 0.53, volume pace 0.26x
-- ORIO.TO (ORION DIGITAL CORP): +5.9% at 1.62, volume pace 5.79x
-- ALK.TO (ALKANE RESOURCES LIMITED): +5.0% at 1.67, volume pace 0.96x
-- ARA.TO (ACLARA RESOURCES INC): +4.8% at 1.97, volume pace 1.25x
-- PDI.TO (PDI GOLD LIMITED): +4.8% at 4.38, volume pace 0.14x
-- SLVR.TO (SILVER TIGER METALS INC): +4.7% at 0.67, volume pace 3.13x
+- XNDU.TO (XANADU QUANTUM TECHNOLOGIES LIM): +10.1% at 4.13, volume pace 2.62x
+- BOIL.TO (BEYOND OIL LTD): +8.9% at 1.47, volume pace 10.51x
+- ORIO.TO (ORION DIGITAL CORP): +7.2% at 1.64, volume pace 4.58x
+- S.TO (SHERRITT INTL RV): +7.1% at 0.225, volume pace 0.85x
+- TAL.TO (PETROTAL CORP): +6.0% at 0.53, volume pace 2.72x
+- BSX.TO (BELO SUN MINING CORP): +5.3% at 0.6, volume pace 3.11x
+- ECO.TO (ECOSYNTHETIX INC): +5.1% at 1.45, volume pace 1.36x
+- BNKR.TO (BUNKER HILL MINING CORP): +4.8% at 1.53, volume pace 0.91x
+- ALK.TO (ALKANE RESOURCES LIMITED): +4.4% at 1.66, volume pace 0.84x
+- PDI.TO (PDI GOLD LIMITED): +4.3% at 4.36, volume pace 0.13x
