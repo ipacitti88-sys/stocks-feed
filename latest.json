@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T14:01-07:00",
+ "generated": "2026-12-15T14:06-07:00",
  "last_close_day": "2026-12-14",
  "tracked": 743,
  "tracked_by_market": {
@@ -473,6 +473,28 @@
    "rising_since": "2026-12-15T20:45:00+00:00"
   },
   {
+   "ticker": "NEXG.V",
+   "name": "NEXGOLD MINING CORP",
+   "as_of": "2026-12-15T21:00:00+00:00",
+   "last": 0.52,
+   "pct_day": 7.22,
+   "pct_30m": 1.96,
+   "volume_pace": 1.95,
+   "rising": true,
+   "rising_since": "2026-12-15T21:00:00+00:00"
+  },
+  {
+   "ticker": "BYN.V",
+   "name": "BANYAN GOLD CORP",
+   "as_of": "2026-12-15T21:00:00+00:00",
+   "last": 1.3,
+   "pct_day": 6.56,
+   "pct_30m": 0.39,
+   "volume_pace": 1.76,
+   "rising": true,
+   "rising_since": "2026-12-15T21:00:00+00:00"
+  },
+  {
    "ticker": "PESO.V",
    "name": "PESORAMA INC",
    "as_of": "2026-12-15T20:55:00+00:00",
@@ -607,6 +629,17 @@
    "rising_since": null
   },
   {
+   "ticker": "MHUB.V",
+   "name": "MINEHUB TECHNOLOGIES INC",
+   "as_of": "2026-12-15T20:55:00+00:00",
+   "last": 0.24,
+   "pct_day": 17.07,
+   "pct_30m": 14.29,
+   "volume_pace": 0.09,
+   "rising": false,
+   "rising_since": null
+  },
+  {
    "ticker": "MGMA.V",
    "name": "MAGMA SILVER CORP",
    "as_of": "2026-12-15T20:10:00+00:00",
@@ -614,17 +647,6 @@
    "pct_day": 15.38,
    "pct_30m": 0.0,
    "volume_pace": 1.46,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "EXG.V",
-   "name": "EXGEN RESOURCES INC",
-   "as_of": "2026-12-15T15:30:00+00:00",
-   "last": 0.075,
-   "pct_day": 15.38,
-   "pct_30m": 0.0,
-   "volume_pace": 0.65,
    "rising": false,
    "rising_since": null
   },

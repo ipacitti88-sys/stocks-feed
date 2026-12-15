@@ -1,4 +1,4 @@
-# Stock feed — 2026-12-15T14:01-07:00
+# Stock feed — 2026-12-15T14:06-07:00
 
 Tracking 743 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-14. Intraday data as of: 2026-12-15T21:00:00+00:00 (Yahoo, ~15 min delayed).
 
@@ -64,6 +64,8 @@ Market: S&P/TSX Composite 34,393.97 on 2026-12-14 (day -0.9%, month -4.7%, year 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
 - HHH.V (HELIUS MINERALS LIMITED): +7.7% today at 3.34, last 30m +1.2%, volume pace 2.98x, rising since 2026-12-15T20:45:00+00:00
+- NEXG.V (NEXGOLD MINING CORP): +7.2% today at 0.52, last 30m +2.0%, volume pace 1.95x, rising since 2026-12-15T21:00:00+00:00
+- BYN.V (BANYAN GOLD CORP): +6.6% today at 1.3, last 30m +0.4%, volume pace 1.76x, rising since 2026-12-15T21:00:00+00:00
 - PESO.V (PESORAMA INC): +6.3% today at 0.84, last 30m +2.4%, volume pace 4.53x, rising since 2026-12-15T20:45:00+00:00
 - ECU.V (ELEMENT 29 RESOURCES INC): +3.4% today at 1.54, last 30m +0.3%, volume pace 2.57x, rising since 2026-12-15T21:00:00+00:00
 
@@ -90,8 +92,8 @@ Market: S&P/TSX Composite 34,393.97 on 2026-12-14 (day -0.9%, month -4.7%, year 
 - HMR.V (HOMERUN RESOURCES INC): +20.7% at 0.35, volume pace 1.18x
 - EQTY.V (EQUITY METALS CORPORATION): +18.2% at 0.065, volume pace 4.03x
 - ALTU.V (ALTURA ENERGY CORP): +18.2% at 0.13, volume pace 0.24x
+- MHUB.V (MINEHUB TECHNOLOGIES INC): +17.1% at 0.24, volume pace 0.09x
 - MGMA.V (MAGMA SILVER CORP): +15.4% at 0.075, volume pace 1.46x
-- EXG.V (EXGEN RESOURCES INC): +15.4% at 0.075, volume pace 0.65x
 
 # TSX
 
