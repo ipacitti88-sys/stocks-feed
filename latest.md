@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-15T13:31-07:00
+# Stock feed — 2026-12-15T14:01-07:00
 
-Tracking 743 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-14. Intraday data as of: 2026-12-15T20:35:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 743 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-14. Intraday data as of: 2026-12-15T21:00:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 734.53 on 2026-12-14 (day -1.7%, month -8.0%, year -23.3%, downtrend); live -0.3% at 20:35
-Market: S&P/TSX Composite 34,393.97 on 2026-12-14 (day -0.9%, month -4.7%, year +8.6%, downtrend); live -0.3% at 20:35
+Market: S&P/TSX Venture Composite 734.53 on 2026-12-14 (day -1.7%, month -8.0%, year -23.3%, downtrend); live -0.5% at 21:00
+Market: S&P/TSX Composite 34,393.97 on 2026-12-14 (day -0.9%, month -4.7%, year +8.6%, downtrend); live -0.5% at 21:00
 
 # TSX Venture
 
@@ -63,7 +63,9 @@ Market: S&P/TSX Composite 34,393.97 on 2026-12-14 (day -0.9%, month -4.7%, year 
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- none
+- HHH.V (HELIUS MINERALS LIMITED): +7.7% today at 3.34, last 30m +1.2%, volume pace 2.98x, rising since 2026-12-15T20:45:00+00:00
+- PESO.V (PESORAMA INC): +6.3% today at 0.84, last 30m +2.4%, volume pace 4.53x, rising since 2026-12-15T20:45:00+00:00
+- ECU.V (ELEMENT 29 RESOURCES INC): +3.4% today at 1.54, last 30m +0.3%, volume pace 2.57x, rising since 2026-12-15T21:00:00+00:00
 
 ## TSX Venture: top by relative volume at last close
 
@@ -81,13 +83,13 @@ Market: S&P/TSX Composite 34,393.97 on 2026-12-14 (day -0.9%, month -4.7%, year 
 ## TSX Venture: top gainers in latest intraday pass
 
 - VCV.V (VATIC VENTURES CORP): +30.8% at 0.085, volume pace 0.42x
-- OCI.V (ORECAP INVEST CORP): +30.4% at 0.15, volume pace 11.08x
 - STRM.V (STORM EXPLORATION INC): +26.9% at 0.33, volume pace 8.76x
-- AZS.V (ARIZONA GOLD AND SILVER INC): +23.7% at 0.6, volume pace 11.81x
-- KCP.V (KING COPPER DISCOVERY CORP): +21.8% at 0.53, volume pace 0.8x
+- OCI.V (ORECAP INVEST CORP): +26.1% at 0.145, volume pace 11.33x
+- AZS.V (ARIZONA GOLD AND SILVER INC): +25.8% at 0.61, volume pace 10.78x
+- KCP.V (KING COPPER DISCOVERY CORP): +21.8% at 0.53, volume pace 0.81x
+- HMR.V (HOMERUN RESOURCES INC): +20.7% at 0.35, volume pace 1.18x
 - EQTY.V (EQUITY METALS CORPORATION): +18.2% at 0.065, volume pace 4.03x
 - ALTU.V (ALTURA ENERGY CORP): +18.2% at 0.13, volume pace 0.24x
-- HMR.V (HOMERUN RESOURCES INC): +17.2% at 0.34, volume pace 1.49x
 - MGMA.V (MAGMA SILVER CORP): +15.4% at 0.075, volume pace 1.46x
 - EXG.V (EXGEN RESOURCES INC): +15.4% at 0.075, volume pace 0.65x
 
@@ -128,10 +130,12 @@ Market: S&P/TSX Composite 34,393.97 on 2026-12-14 (day -0.9%, month -4.7%, year 
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- XNDU.TO (XANADU QUANTUM TECHNOLOGIES LIM): +20.3% today at 4.51, last 30m +2.3%, volume pace 1.67x, rising since 2026-12-15T20:05:00+00:00
-- MAI.TO (MINING AMERICAS INC): +5.3% today at 2.77, last 30m +0.9%, volume pace 1.66x, rising since 2026-12-15T20:20:00+00:00
-- NICU.TO (MAGNA MINING INC): +5.2% today at 1.305, last 30m +0.4%, volume pace 1.97x, rising since 2026-12-15T20:05:00+00:00
-- FWZ.TO (Fireweed Metals Corp.): +4.7% today at 1.99, last 30m +0.5%, volume pace 1.54x, rising since 2026-12-15T19:35:00+00:00
+- NAU.TO (Nevgold Corp.): +11.6% today at 0.53, last 30m +1.9%, volume pace 1.58x, rising since 2026-12-15T21:00:00+00:00
+- ELVA.TO (ELECTROVAYA INC): +9.8% today at 4.92, last 30m +0.8%, volume pace 7.7x, rising since 2026-12-15T20:45:00+00:00
+- SNDY.TO (Sunday Lake Gold Corp.): +9.2% today at 1.31, last 30m +0.8%, volume pace 3.73x, rising since 2026-12-15T20:40:00+00:00
+- GASX.TO (NG ENERGY INTERNATIONAL CORP): +8.2% today at 1.05, last 30m +4.0%, volume pace 2.17x, rising since 2026-12-15T20:40:00+00:00
+- AP-UN.TO (ALLIED PROPERTIES REAL ESTATE I): +3.8% today at 3.87, last 30m +0.4%, volume pace 1.97x, rising since 2026-12-15T20:55:00+00:00
+- ANRG.TO (ANAERGIA INC): +3.1% today at 1.65, last 30m +3.1%, volume pace 1.51x, rising since 2026-12-15T21:00:00+00:00
 
 ## TSX: top by relative volume at last close
 
@@ -148,13 +152,13 @@ Market: S&P/TSX Composite 34,393.97 on 2026-12-14 (day -0.9%, month -4.7%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- XNDU.TO (XANADU QUANTUM TECHNOLOGIES LIM): +20.3% at 4.51, volume pace 1.67x
-- BOIL.TO (BEYOND OIL LTD): +12.6% at 1.52, volume pace 2.27x
-- KEEL.TO (KEEL INFRASTRUCTURE CORP): +10.4% at 1.91, volume pace 1.17x
-- HIVE.TO (HIVE DIGITAL TECHNOLOGIES LTD): +10.2% at 1.94, volume pace 1.05x
-- NAU.TO (Nevgold Corp.): +9.5% at 0.52, volume pace 1.63x
-- ELVA.TO (ELECTROVAYA INC): +8.9% at 4.88, volume pace 5.61x
-- SNDY.TO (Sunday Lake Gold Corp.): +8.3% at 1.3, volume pace 2.08x
+- XNDU.TO (XANADU QUANTUM TECHNOLOGIES LIM): +17.6% at 4.41, volume pace 1.87x
+- HIVE.TO (HIVE DIGITAL TECHNOLOGIES LTD): +11.9% at 1.97, volume pace 1.27x
+- NAU.TO (Nevgold Corp.): +11.6% at 0.53, volume pace 1.58x
+- KEEL.TO (KEEL INFRASTRUCTURE CORP): +11.6% at 1.93, volume pace 1.21x
+- ELVA.TO (ELECTROVAYA INC): +9.8% at 4.92, volume pace 7.7x
+- SNDY.TO (Sunday Lake Gold Corp.): +9.2% at 1.31, volume pace 3.73x
+- BOIL.TO (BEYOND OIL LTD): +8.5% at 1.465, volume pace 2.08x
+- GASX.TO (NG ENERGY INTERNATIONAL CORP): +8.2% at 1.05, volume pace 2.17x
 - PYR.TO (PYROGENESIS INC): +7.4% at 0.145, volume pace 0.97x
-- FVL.TO (FREEGOLD LIMITED): +6.7% at 0.64, volume pace 0.62x
-- ORIO.TO (ORION DIGITAL CORP): +6.5% at 1.63, volume pace 0.67x
+- FVL.TO (FREEGOLD LIMITED): +6.7% at 0.64, volume pace 0.76x
