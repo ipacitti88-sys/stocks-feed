@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T14:01-07:00",
+ "generated": "2026-12-16T14:06-07:00",
  "last_close_day": "2026-12-15",
  "tracked": 746,
  "tracked_by_market": {
@@ -634,11 +634,11 @@
   {
    "ticker": "NCF.TO",
    "name": "NORTHCLIFF RESOURCES LTD",
-   "as_of": "2026-12-16T20:40:00+00:00",
-   "last": 0.375,
-   "pct_day": 20.97,
-   "pct_30m": 0.0,
-   "volume_pace": 21.82,
+   "as_of": "2026-12-16T20:45:00+00:00",
+   "last": 0.38,
+   "pct_day": 22.58,
+   "pct_30m": 1.33,
+   "volume_pace": 21.55,
    "rising": false,
    "rising_since": null
   },

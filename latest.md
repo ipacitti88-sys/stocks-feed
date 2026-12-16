@@ -1,4 +1,4 @@
-# Stock feed — 2026-12-16T14:01-07:00
+# Stock feed — 2026-12-16T14:06-07:00
 
 Tracking 746 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-15. Intraday data as of: 2026-12-16T21:00:00+00:00 (Yahoo, ~15 min delayed).
 
@@ -131,7 +131,7 @@ Market: S&P/TSX Composite 34,220.90 on 2026-12-15 (day -0.5%, month -4.2%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- NCF.TO (NORTHCLIFF RESOURCES LTD): +21.0% at 0.375, volume pace 21.82x
+- NCF.TO (NORTHCLIFF RESOURCES LTD): +22.6% at 0.38, volume pace 21.55x
 - LAR.TO (LITHIUM ARGENTINA AG): +9.5% at 5.08, volume pace 2.63x
 - CWEB.TO (CHARLOTTES WEB HOLDINGS INC): +7.3% at 0.22, volume pace 0.17x
 - BRE.TO (BRIDGEMARQ REAL ESTATE SERVICES): +6.5% at 2.47, volume pace 0.66x
