@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-16T08:31-07:00
+# Stock feed — 2026-12-16T09:01-07:00
 
-Tracking 746 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-15. Intraday data as of: 2026-12-16T15:35:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 746 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-15. Intraday data as of: 2026-12-16T16:05:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 731.55 on 2026-12-15 (day -0.4%, month -5.8%, year -23.4%, downtrend); live -1.3% at 15:35
-Market: S&P/TSX Composite 34,220.90 on 2026-12-15 (day -0.5%, month -4.2%, year +8.5%, downtrend); live -0.5% at 15:35
+Market: S&P/TSX Venture Composite 731.55 on 2026-12-15 (day -0.4%, month -5.8%, year -23.4%, downtrend); live -1.4% at 16:05
+Market: S&P/TSX Composite 34,220.90 on 2026-12-15 (day -0.5%, month -4.2%, year +8.5%, downtrend); live -0.5% at 16:05
 
 # TSX Venture
 
@@ -47,8 +47,6 @@ Market: S&P/TSX Composite 34,220.90 on 2026-12-15 (day -0.5%, month -4.2%, year 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
 - ADY.V (ADYTON RESOURCES CORPORATION): +6.2% today at 0.345, last 30m +1.5%, volume pace 1.81x, rising since 2026-12-16T14:40:00+00:00
-- AMM.V (ALMADEN MINERALS LTD): +5.6% today at 0.19, last 30m +8.6%, volume pace 49.77x, rising since 2026-12-16T15:05:00+00:00
-- CUU.V (COPPER FOX METALS INC): +3.3% today at 0.465, last 30m +1.1%, volume pace 3.64x, rising since 2026-12-16T14:55:00+00:00
 
 ## TSX Venture: top by relative volume at last close
 
@@ -66,15 +64,15 @@ Market: S&P/TSX Composite 34,220.90 on 2026-12-15 (day -0.5%, month -4.2%, year 
 ## TSX Venture: top gainers in latest intraday pass
 
 - TORC.V (TINONE RESOURCES INC): +30.0% at 0.13, volume pace 0.0x
-- MTAU.V (Monteoro Minerals Ltd.): +16.7% at 0.35, volume pace 8.03x
+- MTAU.V (Monteoro Minerals Ltd.): +16.7% at 0.35, volume pace 10.04x
 - WIL.V (WILTON RESOURCES INC): +15.6% at 0.185, volume pace 0.0x
 - MYID.V (REKLAIM LTD): +12.9% at 0.35, volume pace 13.55x
-- SASK.V (ATHA ENERGY CORP): +11.7% at 0.86, volume pace 5.41x
+- ADZ.V (ADAMERA MINERALS CORP): +12.5% at 0.09, volume pace 0.0x
+- SASK.V (ATHA ENERGY CORP): +11.7% at 0.86, volume pace 3.53x
+- ARU.V (AURANIA RESOURCES LTD): +11.4% at 0.245, volume pace 0.53x
+- TTG.V (TRANS CANADA GOLD CORP): +10.0% at 0.11, volume pace 0.34x
 - SILV.V (SILVER VALLEY METALS CORP): +9.1% at 0.06, volume pace 0.0x
 - MTT.V (MAGNA TERRA MINERALS INC): +8.7% at 0.125, volume pace 3.58x
-- CRG.V (CROSSROADS GOLD CORP): +8.3% at 0.13, volume pace 5.04x
-- EQTY.V (EQUITY METALS CORPORATION): +7.7% at 0.07, volume pace 0.91x
-- STRM.V (STORM EXPLORATION INC): +7.6% at 0.355, volume pace 2.32x
 
 # TSX
 
@@ -106,8 +104,7 @@ Market: S&P/TSX Composite 34,220.90 on 2026-12-15 (day -0.5%, month -4.2%, year 
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- KEEL.TO (KEEL INFRASTRUCTURE CORP): +5.4% today at 2.035, last 30m +1.8%, volume pace 2.54x, rising since 2026-12-16T15:15:00+00:00
-- LUC.TO (LUCARA DIAMOND CORP): +3.6% today at 0.145, last 30m +3.6%, volume pace 3.72x, rising since 2026-12-16T15:30:00+00:00
+- LAR.TO (LITHIUM ARGENTINA AG): +5.4% today at 4.89, last 30m +1.2%, volume pace 3.39x, rising since 2026-12-16T15:35:00+00:00
 
 ## TSX: top by relative volume at last close
 
@@ -124,13 +121,13 @@ Market: S&P/TSX Composite 34,220.90 on 2026-12-15 (day -0.5%, month -4.2%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- KEEL.TO (KEEL INFRASTRUCTURE CORP): +5.4% at 2.035, volume pace 2.54x
+- NCF.TO (NORTHCLIFF RESOURCES LTD): +14.5% at 0.355, volume pace 43.85x
+- LAR.TO (LITHIUM ARGENTINA AG): +5.4% at 4.89, volume pace 3.39x
 - CWEB.TO (CHARLOTTES WEB HOLDINGS INC): +4.9% at 0.215, volume pace 0.63x
-- NCF.TO (NORTHCLIFF RESOURCES LTD): +4.8% at 0.325, volume pace 16.05x
-- LAR.TO (LITHIUM ARGENTINA AG): +4.1% at 4.83, volume pace 4.35x
-- FT.TO (FORTUNE MNRL J): +4.0% at 0.065, volume pace 0.0x
-- SAM.TO (STARCORE INTERNATIONAL MINES LT): +3.9% at 0.265, volume pace 1.24x
-- LUC.TO (LUCARA DIAMOND CORP): +3.6% at 0.145, volume pace 3.72x
+- S.TO (SHERRITT INTL RV): +4.7% at 0.225, volume pace 0.76x
+- FT.TO (FORTUNE MNRL J): +4.0% at 0.065, volume pace 0.26x
+- SAM.TO (STARCORE INTERNATIONAL MINES LT): +3.9% at 0.265, volume pace 0.87x
 - ELR.TO (EASTERN PLATINUM LIMITED): +3.5% at 0.15, volume pace 0.0x
-- S.TO (SHERRITT INTL RV): +2.3% at 0.22, volume pace 0.57x
-- SYZ.TO (SYLOGIST LTD): +2.3% at 2.66, volume pace 1.03x
+- GRA.TO (NANOXPLORE INC): +3.4% at 1.22, volume pace 0.99x
+- KEEL.TO (KEEL INFRASTRUCTURE CORP): +2.9% at 1.985, volume pace 2.24x
+- NEXT.TO (NEXTSOURCE MATERIALS INC): +2.8% at 0.185, volume pace 0.41x

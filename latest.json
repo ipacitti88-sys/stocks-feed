@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T08:31-07:00",
+ "generated": "2026-12-16T09:01-07:00",
  "last_close_day": "2026-12-15",
  "tracked": 746,
  "tracked_by_market": {
@@ -385,7 +385,7 @@
    "added": "2026-10-14"
   }
  ],
- "live_as_of": "2026-12-16T15:35:00+00:00",
+ "live_as_of": "2026-12-16T16:05:00+00:00",
  "rising": [
   {
    "ticker": "ADY.V",
@@ -399,48 +399,15 @@
    "rising_since": "2026-12-16T14:40:00+00:00"
   },
   {
-   "ticker": "AMM.V",
-   "name": "ALMADEN MINERALS LTD",
-   "as_of": "2026-12-16T15:05:00+00:00",
-   "last": 0.19,
-   "pct_day": 5.56,
-   "pct_30m": 8.57,
-   "volume_pace": 49.77,
+   "ticker": "LAR.TO",
+   "name": "LITHIUM ARGENTINA AG",
+   "as_of": "2026-12-16T16:00:00+00:00",
+   "last": 4.89,
+   "pct_day": 5.39,
+   "pct_30m": 1.24,
+   "volume_pace": 3.39,
    "rising": true,
-   "rising_since": "2026-12-16T15:05:00+00:00"
-  },
-  {
-   "ticker": "KEEL.TO",
-   "name": "KEEL INFRASTRUCTURE CORP",
-   "as_of": "2026-12-16T15:30:00+00:00",
-   "last": 2.035,
-   "pct_day": 5.44,
-   "pct_30m": 1.75,
-   "volume_pace": 2.54,
-   "rising": true,
-   "rising_since": "2026-12-16T15:15:00+00:00"
-  },
-  {
-   "ticker": "LUC.TO",
-   "name": "LUCARA DIAMOND CORP",
-   "as_of": "2026-12-16T15:30:00+00:00",
-   "last": 0.145,
-   "pct_day": 3.57,
-   "pct_30m": 3.57,
-   "volume_pace": 3.72,
-   "rising": true,
-   "rising_since": "2026-12-16T15:30:00+00:00"
-  },
-  {
-   "ticker": "CUU.V",
-   "name": "COPPER FOX METALS INC",
-   "as_of": "2026-12-16T14:55:00+00:00",
-   "last": 0.465,
-   "pct_day": 3.33,
-   "pct_30m": 1.09,
-   "volume_pace": 3.64,
-   "rising": true,
-   "rising_since": "2026-12-16T14:55:00+00:00"
+   "rising_since": "2026-12-16T15:35:00+00:00"
   }
  ],
  "top_gainers_today": [
@@ -462,7 +429,7 @@
    "last": 0.35,
    "pct_day": 16.67,
    "pct_30m": 0.0,
-   "volume_pace": 8.03,
+   "volume_pace": 10.04,
    "rising": false,
    "rising_since": null
   },
@@ -489,13 +456,46 @@
    "rising_since": null
   },
   {
+   "ticker": "ADZ.V",
+   "name": "ADAMERA MINERALS CORP",
+   "as_of": "2026-12-16T15:45:00+00:00",
+   "last": 0.09,
+   "pct_day": 12.5,
+   "pct_30m": 12.5,
+   "volume_pace": 0.0,
+   "rising": false,
+   "rising_since": null
+  },
+  {
    "ticker": "SASK.V",
    "name": "ATHA ENERGY CORP",
-   "as_of": "2026-12-16T15:25:00+00:00",
+   "as_of": "2026-12-16T16:00:00+00:00",
    "last": 0.86,
    "pct_day": 11.69,
-   "pct_30m": -2.27,
-   "volume_pace": 5.41,
+   "pct_30m": 0.0,
+   "volume_pace": 3.53,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "ARU.V",
+   "name": "AURANIA RESOURCES LTD",
+   "as_of": "2026-12-16T15:55:00+00:00",
+   "last": 0.245,
+   "pct_day": 11.36,
+   "pct_30m": 6.52,
+   "volume_pace": 0.53,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "TTG.V",
+   "name": "TRANS CANADA GOLD CORP",
+   "as_of": "2026-12-16T15:55:00+00:00",
+   "last": 0.11,
+   "pct_day": 10.0,
+   "pct_30m": 10.0,
+   "volume_pace": 0.34,
    "rising": false,
    "rising_since": null
   },
@@ -522,48 +522,26 @@
    "rising_since": null
   },
   {
-   "ticker": "CRG.V",
-   "name": "CROSSROADS GOLD CORP",
-   "as_of": "2026-12-16T15:15:00+00:00",
-   "last": 0.13,
-   "pct_day": 8.33,
-   "pct_30m": 0.0,
-   "volume_pace": 5.04,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "EQTY.V",
-   "name": "EQUITY METALS CORPORATION",
-   "as_of": "2026-12-16T14:55:00+00:00",
-   "last": 0.07,
-   "pct_day": 7.69,
-   "pct_30m": 0.0,
-   "volume_pace": 0.91,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "STRM.V",
-   "name": "STORM EXPLORATION INC",
-   "as_of": "2026-12-16T14:40:00+00:00",
+   "ticker": "NCF.TO",
+   "name": "NORTHCLIFF RESOURCES LTD",
+   "as_of": "2026-12-16T15:50:00+00:00",
    "last": 0.355,
-   "pct_day": 7.58,
-   "pct_30m": 0.0,
-   "volume_pace": 2.32,
+   "pct_day": 14.52,
+   "pct_30m": 7.58,
+   "volume_pace": 43.85,
    "rising": false,
    "rising_since": null
   },
   {
-   "ticker": "KEEL.TO",
-   "name": "KEEL INFRASTRUCTURE CORP",
-   "as_of": "2026-12-16T15:30:00+00:00",
-   "last": 2.035,
-   "pct_day": 5.44,
-   "pct_30m": 1.75,
-   "volume_pace": 2.54,
+   "ticker": "LAR.TO",
+   "name": "LITHIUM ARGENTINA AG",
+   "as_of": "2026-12-16T16:00:00+00:00",
+   "last": 4.89,
+   "pct_day": 5.39,
+   "pct_30m": 1.24,
+   "volume_pace": 3.39,
    "rising": true,
-   "rising_since": "2026-12-16T15:15:00+00:00"
+   "rising_since": "2026-12-16T15:35:00+00:00"
   },
   {
    "ticker": "CWEB.TO",
@@ -577,24 +555,13 @@
    "rising_since": null
   },
   {
-   "ticker": "NCF.TO",
-   "name": "NORTHCLIFF RESOURCES LTD",
-   "as_of": "2026-12-16T15:25:00+00:00",
-   "last": 0.325,
-   "pct_day": 4.84,
-   "pct_30m": 3.17,
-   "volume_pace": 16.05,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "LAR.TO",
-   "name": "LITHIUM ARGENTINA AG",
-   "as_of": "2026-12-16T15:30:00+00:00",
-   "last": 4.83,
-   "pct_day": 4.09,
-   "pct_30m": 0.0,
-   "volume_pace": 4.35,
+   "ticker": "S.TO",
+   "name": "SHERRITT INTL RV",
+   "as_of": "2026-12-16T16:00:00+00:00",
+   "last": 0.225,
+   "pct_day": 4.65,
+   "pct_30m": 2.27,
+   "volume_pace": 0.76,
    "rising": false,
    "rising_since": null
   },
@@ -605,31 +572,20 @@
    "last": 0.065,
    "pct_day": 4.0,
    "pct_30m": 0.0,
-   "volume_pace": 0.0,
+   "volume_pace": 0.26,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "SAM.TO",
    "name": "STARCORE INTERNATIONAL MINES LT",
-   "as_of": "2026-12-16T15:15:00+00:00",
+   "as_of": "2026-12-16T15:35:00+00:00",
    "last": 0.265,
    "pct_day": 3.92,
    "pct_30m": 0.0,
-   "volume_pace": 1.24,
+   "volume_pace": 0.87,
    "rising": false,
    "rising_since": null
-  },
-  {
-   "ticker": "LUC.TO",
-   "name": "LUCARA DIAMOND CORP",
-   "as_of": "2026-12-16T15:30:00+00:00",
-   "last": 0.145,
-   "pct_day": 3.57,
-   "pct_30m": 3.57,
-   "volume_pace": 3.72,
-   "rising": true,
-   "rising_since": "2026-12-16T15:30:00+00:00"
   },
   {
    "ticker": "ELR.TO",
@@ -643,24 +599,35 @@
    "rising_since": null
   },
   {
-   "ticker": "S.TO",
-   "name": "SHERRITT INTL RV",
-   "as_of": "2026-12-16T15:30:00+00:00",
-   "last": 0.22,
-   "pct_day": 2.33,
-   "pct_30m": 0.0,
-   "volume_pace": 0.57,
+   "ticker": "GRA.TO",
+   "name": "NANOXPLORE INC",
+   "as_of": "2026-12-16T15:50:00+00:00",
+   "last": 1.22,
+   "pct_day": 3.39,
+   "pct_30m": 2.52,
+   "volume_pace": 0.99,
    "rising": false,
    "rising_since": null
   },
   {
-   "ticker": "SYZ.TO",
-   "name": "SYLOGIST LTD",
-   "as_of": "2026-12-16T15:05:00+00:00",
-   "last": 2.66,
-   "pct_day": 2.31,
-   "pct_30m": 1.53,
-   "volume_pace": 1.03,
+   "ticker": "KEEL.TO",
+   "name": "KEEL INFRASTRUCTURE CORP",
+   "as_of": "2026-12-16T16:05:00+00:00",
+   "last": 1.985,
+   "pct_day": 2.85,
+   "pct_30m": -1.49,
+   "volume_pace": 2.24,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "NEXT.TO",
+   "name": "NEXTSOURCE MATERIALS INC",
+   "as_of": "2026-12-16T15:45:00+00:00",
+   "last": 0.185,
+   "pct_day": 2.78,
+   "pct_30m": 2.78,
+   "volume_pace": 0.41,
    "rising": false,
    "rising_since": null
   }
@@ -1264,9 +1231,9 @@
    "ma200": 917.61,
    "above_ma200": false,
    "live": {
-    "as_of": "2026-12-16T15:35:00+00:00",
-    "last": 722.35,
-    "pct_day": -1.26
+    "as_of": "2026-12-16T16:05:00+00:00",
+    "last": 721.18,
+    "pct_day": -1.42
    }
   },
   "^GSPTSE": {
@@ -1867,9 +1834,9 @@
    "ma200": 34904.14,
    "above_ma200": false,
    "live": {
-    "as_of": "2026-12-16T15:35:00+00:00",
-    "last": 34046.14,
-    "pct_day": -0.51
+    "as_of": "2026-12-16T16:05:00+00:00",
+    "last": 34056.32,
+    "pct_day": -0.48
    }
   }
  },
