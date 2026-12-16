@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-16T09:31-07:00
+# Stock feed — 2026-12-16T10:01-07:00
 
-Tracking 746 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-15. Intraday data as of: 2026-12-16T16:35:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 746 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-15. Intraday data as of: 2026-12-16T17:05:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 731.55 on 2026-12-15 (day -0.4%, month -5.8%, year -23.4%, downtrend); live -1.7% at 16:35
-Market: S&P/TSX Composite 34,220.90 on 2026-12-15 (day -0.5%, month -4.2%, year +8.5%, downtrend); live -0.6% at 16:35
+Market: S&P/TSX Venture Composite 731.55 on 2026-12-15 (day -0.4%, month -5.8%, year -23.4%, downtrend); live -1.2% at 17:05
+Market: S&P/TSX Composite 34,220.90 on 2026-12-15 (day -0.5%, month -4.2%, year +8.5%, downtrend); live -0.2% at 17:05
 
 # TSX Venture
 
@@ -46,8 +46,9 @@ Market: S&P/TSX Composite 34,220.90 on 2026-12-15 (day -0.5%, month -4.2%, year 
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
+- PAIN.V (VECTOR SCIENCE AND THERAPEUTICS): +9.7% today at 2.37, last 30m +2.6%, volume pace 1.88x, rising since 2026-12-16T16:35:00+00:00
 - ADY.V (ADYTON RESOURCES CORPORATION): +6.2% today at 0.345, last 30m +1.5%, volume pace 1.81x, rising since 2026-12-16T14:40:00+00:00
-- BPAG.V (BP SILVER CORP): +4.0% today at 0.77, last 30m +1.3%, volume pace 1.57x, rising since 2026-12-16T16:35:00+00:00
+- ADK.V (DIAGNOS INC.): +5.8% today at 0.275, last 30m +5.8%, volume pace 2.12x, rising since 2026-12-16T16:45:00+00:00
 
 ## TSX Venture: top by relative volume at last close
 
@@ -65,15 +66,15 @@ Market: S&P/TSX Composite 34,220.90 on 2026-12-15 (day -0.5%, month -4.2%, year 
 ## TSX Venture: top gainers in latest intraday pass
 
 - TORC.V (TINONE RESOURCES INC): +30.0% at 0.13, volume pace 0.0x
-- VM.V (VOYAGEUR PHARMACEUTICALS LTD): +23.8% at 0.13, volume pace 5.77x
+- ADZ.V (ADAMERA MINERALS CORP): +25.0% at 0.1, volume pace 0.84x
+- VM.V (VOYAGEUR PHARMACEUTICALS LTD): +23.8% at 0.13, volume pace 5.0x
 - MTAU.V (Monteoro Minerals Ltd.): +16.7% at 0.35, volume pace 10.04x
 - WIL.V (WILTON RESOURCES INC): +15.6% at 0.185, volume pace 0.0x
-- MYID.V (REKLAIM LTD): +12.9% at 0.35, volume pace 13.55x
-- ADZ.V (ADAMERA MINERALS CORP): +12.5% at 0.09, volume pace 1.52x
-- HPL.V (HORIZON PETROLEUM LTD): +11.5% at 0.29, volume pace 0.0x
+- ADE.V (ADEX MINING INC.): +13.3% at 0.17, volume pace 1.32x
+- MYID.V (REKLAIM LTD): +12.9% at 0.35, volume pace 3.62x
+- HPL.V (HORIZON PETROLEUM LTD): +11.5% at 0.29, volume pace 0.13x
 - BTR.V (BONTERRA RESOURCES INC.): +10.0% at 0.11, volume pace 6.76x
 - TTG.V (TRANS CANADA GOLD CORP): +10.0% at 0.11, volume pace 0.78x
-- ADE.V (ADEX MINING INC.): +10.0% at 0.165, volume pace 0.87x
 
 # TSX
 
@@ -105,7 +106,9 @@ Market: S&P/TSX Composite 34,220.90 on 2026-12-15 (day -0.5%, month -4.2%, year 
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- none
+- LAR.TO (LITHIUM ARGENTINA AG): +6.2% today at 4.93, last 30m +1.6%, volume pace 2.6x, rising since 2026-12-16T16:45:00+00:00
+- GRA.TO (NANOXPLORE INC): +5.9% today at 1.25, last 30m +3.3%, volume pace 2.05x, rising since 2026-12-16T17:00:00+00:00
+- PGIC.TO (PREMIUM GLOBAL INCOME SPLIT FUN): +5.3% today at 5.0, last 30m +4.2%, volume pace 6.06x, rising since 2026-12-16T16:50:00+00:00
 
 ## TSX: top by relative volume at last close
 
@@ -122,13 +125,13 @@ Market: S&P/TSX Composite 34,220.90 on 2026-12-15 (day -0.5%, month -4.2%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- NCF.TO (NORTHCLIFF RESOURCES LTD): +16.1% at 0.36, volume pace 30.65x
-- SAM.TO (STARCORE INTERNATIONAL MINES LT): +5.9% at 0.27, volume pace 0.81x
-- LAR.TO (LITHIUM ARGENTINA AG): +5.0% at 4.87, volume pace 2.7x
-- CWEB.TO (CHARLOTTES WEB HOLDINGS INC): +4.9% at 0.215, volume pace 0.19x
-- S.TO (SHERRITT INTL RV): +4.7% at 0.225, volume pace 0.94x
-- AMAP.TO (AMAPA MINERALS HOLDINGS INC): +3.2% at 0.65, volume pace 0.24x
-- BRE.TO (BRIDGEMARQ REAL ESTATE SERVICES): +3.0% at 2.39, volume pace 0.17x
-- SYZ.TO (SYLOGIST LTD): +2.7% at 2.67, volume pace 0.6x
-- GRA.TO (NANOXPLORE INC): +2.5% at 1.21, volume pace 1.41x
-- CIA.TO (CHAMPION IRON LIMITED): +1.9% at 1.58, volume pace 0.74x
+- NCF.TO (NORTHCLIFF RESOURCES LTD): +19.4% at 0.37, volume pace 37.47x
+- LAR.TO (LITHIUM ARGENTINA AG): +6.2% at 4.93, volume pace 2.6x
+- GRA.TO (NANOXPLORE INC): +5.9% at 1.25, volume pace 2.05x
+- SAM.TO (STARCORE INTERNATIONAL MINES LT): +5.9% at 0.27, volume pace 0.59x
+- PGIC.TO (PREMIUM GLOBAL INCOME SPLIT FUN): +5.3% at 5.0, volume pace 6.06x
+- CWEB.TO (CHARLOTTES WEB HOLDINGS INC): +4.9% at 0.215, volume pace 0.23x
+- S.TO (SHERRITT INTL RV): +4.7% at 0.225, volume pace 0.78x
+- EDCU.TO (EDGE COPPER CORPORATION): +3.9% at 0.27, volume pace 0.83x
+- BRE.TO (BRIDGEMARQ REAL ESTATE SERVICES): +3.5% at 2.4, volume pace 0.37x
+- AMAP.TO (AMAPA MINERALS HOLDINGS INC): +3.2% at 0.65, volume pace 28.86x
