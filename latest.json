@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T12:01-07:00",
+ "generated": "2026-12-16T12:31-07:00",
  "last_close_day": "2026-12-15",
  "tracked": 746,
  "tracked_by_market": {
@@ -385,51 +385,40 @@
    "added": "2026-10-14"
   }
  ],
- "live_as_of": "2026-12-16T19:05:00+00:00",
+ "live_as_of": "2026-12-16T19:35:00+00:00",
  "rising": [
   {
    "ticker": "SASK.V",
    "name": "ATHA ENERGY CORP",
-   "as_of": "2026-12-16T19:00:00+00:00",
-   "last": 0.84,
-   "pct_day": 9.09,
-   "pct_30m": 1.2,
-   "volume_pace": 2.05,
+   "as_of": "2026-12-16T19:30:00+00:00",
+   "last": 0.85,
+   "pct_day": 10.39,
+   "pct_30m": 1.19,
+   "volume_pace": 1.85,
    "rising": true,
    "rising_since": "2026-12-16T18:50:00+00:00"
   },
   {
-   "ticker": "LAR.TO",
-   "name": "LITHIUM ARGENTINA AG",
-   "as_of": "2026-12-16T19:00:00+00:00",
-   "last": 5.05,
-   "pct_day": 8.84,
-   "pct_30m": 2.23,
-   "volume_pace": 3.22,
-   "rising": true,
-   "rising_since": "2026-12-16T18:40:00+00:00"
-  },
-  {
-   "ticker": "LCX.V",
-   "name": "LYCOS ENERGY INC",
+   "ticker": "PAIN.V",
+   "name": "VECTOR SCIENCE AND THERAPEUTICS",
    "as_of": "2026-12-16T19:05:00+00:00",
-   "last": 1.39,
-   "pct_day": 8.59,
-   "pct_30m": 3.73,
-   "volume_pace": 3.35,
+   "last": 2.31,
+   "pct_day": 6.94,
+   "pct_30m": 2.67,
+   "volume_pace": 2.01,
    "rising": true,
-   "rising_since": "2026-12-16T18:20:00+00:00"
+   "rising_since": "2026-12-16T19:05:00+00:00"
   },
   {
-   "ticker": "ARA.TO",
-   "name": "ACLARA RESOURCES INC",
-   "as_of": "2026-12-16T19:00:00+00:00",
-   "last": 2.04,
-   "pct_day": 4.62,
-   "pct_30m": 1.49,
-   "volume_pace": 2.18,
+   "ticker": "SALT.V",
+   "name": "ATLAS SALT INC",
+   "as_of": "2026-12-16T19:30:00+00:00",
+   "last": 1.68,
+   "pct_day": 5.99,
+   "pct_30m": 0.9,
+   "volume_pace": 1.74,
    "rising": true,
-   "rising_since": "2026-12-16T18:35:00+00:00"
+   "rising_since": "2026-12-16T19:15:00+00:00"
   }
  ],
  "top_gainers_today": [
@@ -467,13 +456,24 @@
    "rising_since": null
   },
   {
+   "ticker": "GHRT.V",
+   "name": "GREENHEART GOLD INC",
+   "as_of": "2026-12-16T19:30:00+00:00",
+   "last": 0.67,
+   "pct_day": 21.82,
+   "pct_30m": 13.56,
+   "volume_pace": 7.18,
+   "rising": false,
+   "rising_since": null
+  },
+  {
    "ticker": "MTAU.V",
    "name": "Monteoro Minerals Ltd.",
-   "as_of": "2026-12-16T15:15:00+00:00",
+   "as_of": "2026-12-16T19:20:00+00:00",
    "last": 0.35,
    "pct_day": 16.67,
    "pct_30m": 0.0,
-   "volume_pace": 10.04,
+   "volume_pace": 1.56,
    "rising": false,
    "rising_since": null
   },
@@ -484,7 +484,7 @@
    "last": 0.36,
    "pct_day": 16.13,
    "pct_30m": 2.86,
-   "volume_pace": 4.63,
+   "volume_pace": 4.65,
    "rising": false,
    "rising_since": null
   },
@@ -495,7 +495,7 @@
    "last": 0.17,
    "pct_day": 13.33,
    "pct_30m": 6.25,
-   "volume_pace": 0.41,
+   "volume_pace": 1.51,
    "rising": false,
    "rising_since": null
   },
@@ -511,17 +511,6 @@
    "rising_since": null
   },
   {
-   "ticker": "CAMB.V",
-   "name": "CAMBRIA GOLD MINES INC",
-   "as_of": "2026-12-16T19:00:00+00:00",
-   "last": 0.45,
-   "pct_day": 12.5,
-   "pct_30m": 5.26,
-   "volume_pace": 0.66,
-   "rising": false,
-   "rising_since": null
-  },
-  {
    "ticker": "WIL.V",
    "name": "WILTON RESOURCES INC",
    "as_of": "2026-12-16T17:40:00+00:00",
@@ -533,46 +522,68 @@
    "rising_since": null
   },
   {
-   "ticker": "ADK.V",
-   "name": "DIAGNOS INC.",
-   "as_of": "2026-12-16T18:50:00+00:00",
+   "ticker": "HPL.V",
+   "name": "HORIZON PETROLEUM LTD",
+   "as_of": "2026-12-16T18:00:00+00:00",
    "last": 0.29,
    "pct_day": 11.54,
-   "pct_30m": 5.45,
-   "volume_pace": 1.35,
+   "pct_30m": 0.0,
+   "volume_pace": 0.46,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "NCF.TO",
    "name": "NORTHCLIFF RESOURCES LTD",
-   "as_of": "2026-12-16T18:50:00+00:00",
-   "last": 0.395,
-   "pct_day": 27.42,
-   "pct_30m": 2.6,
-   "volume_pace": 28.7,
+   "as_of": "2026-12-16T19:30:00+00:00",
+   "last": 0.39,
+   "pct_day": 25.81,
+   "pct_30m": -1.27,
+   "volume_pace": 25.34,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "LAR.TO",
    "name": "LITHIUM ARGENTINA AG",
-   "as_of": "2026-12-16T19:00:00+00:00",
-   "last": 5.05,
-   "pct_day": 8.84,
-   "pct_30m": 2.23,
-   "volume_pace": 3.22,
-   "rising": true,
-   "rising_since": "2026-12-16T18:40:00+00:00"
+   "as_of": "2026-12-16T19:30:00+00:00",
+   "last": 5.03,
+   "pct_day": 8.41,
+   "pct_30m": -0.4,
+   "volume_pace": 2.92,
+   "rising": false,
+   "rising_since": null
   },
   {
-   "ticker": "GRID.TO",
-   "name": "TANTALUS SYSTEMS HOLDINGS INC",
-   "as_of": "2026-12-16T19:05:00+00:00",
-   "last": 4.2,
-   "pct_day": 6.06,
-   "pct_30m": 3.07,
-   "volume_pace": 0.91,
+   "ticker": "CWEB.TO",
+   "name": "CHARLOTTES WEB HOLDINGS INC",
+   "as_of": "2026-12-16T19:25:00+00:00",
+   "last": 0.22,
+   "pct_day": 7.32,
+   "pct_30m": 2.33,
+   "volume_pace": 0.16,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "BRE.TO",
+   "name": "BRIDGEMARQ REAL ESTATE SERVICES",
+   "as_of": "2026-12-16T19:30:00+00:00",
+   "last": 2.46,
+   "pct_day": 6.03,
+   "pct_30m": 2.07,
+   "volume_pace": 0.62,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "SAM.TO",
+   "name": "STARCORE INTERNATIONAL MINES LT",
+   "as_of": "2026-12-16T19:25:00+00:00",
+   "last": 0.27,
+   "pct_day": 5.88,
+   "pct_30m": 1.89,
+   "volume_pace": 0.48,
    "rising": false,
    "rising_since": null
   },
@@ -588,24 +599,13 @@
    "rising_since": null
   },
   {
-   "ticker": "KEEL.TO",
-   "name": "KEEL INFRASTRUCTURE CORP",
-   "as_of": "2026-12-16T19:05:00+00:00",
-   "last": 2.03,
-   "pct_day": 5.18,
-   "pct_30m": 4.37,
-   "volume_pace": 1.16,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "CWEB.TO",
-   "name": "CHARLOTTES WEB HOLDINGS INC",
-   "as_of": "2026-12-16T16:15:00+00:00",
-   "last": 0.215,
-   "pct_day": 4.88,
-   "pct_30m": 0.0,
-   "volume_pace": 0.23,
+   "ticker": "AVL.TO",
+   "name": "AVALON ADVANCED MATERIALS INC",
+   "as_of": "2026-12-16T19:25:00+00:00",
+   "last": 3.11,
+   "pct_day": 5.07,
+   "pct_30m": 0.65,
+   "volume_pace": 0.54,
    "rising": false,
    "rising_since": null
   },
@@ -616,7 +616,7 @@
    "last": 0.66,
    "pct_day": 4.76,
    "pct_30m": -2.22,
-   "volume_pace": 13.98,
+   "volume_pace": 14.41,
    "rising": false,
    "rising_since": null
   },
@@ -632,26 +632,15 @@
    "rising_since": null
   },
   {
-   "ticker": "S.TO",
-   "name": "SHERRITT INTL RV",
-   "as_of": "2026-12-16T18:50:00+00:00",
-   "last": 0.225,
-   "pct_day": 4.65,
-   "pct_30m": 2.27,
-   "volume_pace": 0.51,
+   "ticker": "GRID.TO",
+   "name": "TANTALUS SYSTEMS HOLDINGS INC",
+   "as_of": "2026-12-16T19:35:00+00:00",
+   "last": 4.14,
+   "pct_day": 4.55,
+   "pct_30m": -1.43,
+   "volume_pace": 0.87,
    "rising": false,
    "rising_since": null
-  },
-  {
-   "ticker": "ARA.TO",
-   "name": "ACLARA RESOURCES INC",
-   "as_of": "2026-12-16T19:00:00+00:00",
-   "last": 2.04,
-   "pct_day": 4.62,
-   "pct_30m": 1.49,
-   "volume_pace": 2.18,
-   "rising": true,
-   "rising_since": "2026-12-16T18:35:00+00:00"
   }
  ],
  "benchmarks": {
@@ -1253,9 +1242,9 @@
    "ma200": 917.61,
    "above_ma200": false,
    "live": {
-    "as_of": "2026-12-16T19:05:00+00:00",
-    "last": 728.63,
-    "pct_day": -0.4
+    "as_of": "2026-12-16T19:35:00+00:00",
+    "last": 729.65,
+    "pct_day": -0.26
    }
   },
   "^GSPTSE": {
@@ -1856,9 +1845,9 @@
    "ma200": 34904.14,
    "above_ma200": false,
    "live": {
-    "as_of": "2026-12-16T19:05:00+00:00",
-    "last": 34294.03,
-    "pct_day": 0.21
+    "as_of": "2026-12-16T19:35:00+00:00",
+    "last": 34279.04,
+    "pct_day": 0.17
    }
   }
  },
