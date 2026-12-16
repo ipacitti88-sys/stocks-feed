@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T10:01-07:00",
+ "generated": "2026-12-16T10:31-07:00",
  "last_close_day": "2026-12-15",
  "tracked": 746,
  "tracked_by_market": {
@@ -385,29 +385,18 @@
    "added": "2026-10-14"
   }
  ],
- "live_as_of": "2026-12-16T17:05:00+00:00",
+ "live_as_of": "2026-12-16T17:35:00+00:00",
  "rising": [
   {
    "ticker": "PAIN.V",
    "name": "VECTOR SCIENCE AND THERAPEUTICS",
-   "as_of": "2026-12-16T17:00:00+00:00",
-   "last": 2.37,
-   "pct_day": 9.72,
-   "pct_30m": 2.6,
-   "volume_pace": 1.88,
+   "as_of": "2026-12-16T17:30:00+00:00",
+   "last": 2.4,
+   "pct_day": 11.11,
+   "pct_30m": 1.27,
+   "volume_pace": 2.4,
    "rising": true,
    "rising_since": "2026-12-16T16:35:00+00:00"
-  },
-  {
-   "ticker": "LAR.TO",
-   "name": "LITHIUM ARGENTINA AG",
-   "as_of": "2026-12-16T17:05:00+00:00",
-   "last": 4.93,
-   "pct_day": 6.25,
-   "pct_30m": 1.65,
-   "volume_pace": 2.6,
-   "rising": true,
-   "rising_since": "2026-12-16T16:45:00+00:00"
   },
   {
    "ticker": "ADY.V",
@@ -421,37 +410,37 @@
    "rising_since": "2026-12-16T14:40:00+00:00"
   },
   {
-   "ticker": "GRA.TO",
-   "name": "NANOXPLORE INC",
-   "as_of": "2026-12-16T17:00:00+00:00",
-   "last": 1.25,
-   "pct_day": 5.93,
-   "pct_30m": 3.31,
-   "volume_pace": 2.05,
-   "rising": true,
-   "rising_since": "2026-12-16T17:00:00+00:00"
-  },
-  {
    "ticker": "ADK.V",
    "name": "DIAGNOS INC.",
    "as_of": "2026-12-16T16:45:00+00:00",
    "last": 0.275,
    "pct_day": 5.77,
    "pct_30m": 5.77,
-   "volume_pace": 2.12,
+   "volume_pace": 2.19,
    "rising": true,
    "rising_since": "2026-12-16T16:45:00+00:00"
   },
   {
-   "ticker": "PGIC.TO",
-   "name": "PREMIUM GLOBAL INCOME SPLIT FUN",
-   "as_of": "2026-12-16T16:50:00+00:00",
-   "last": 5.0,
-   "pct_day": 5.26,
-   "pct_30m": 4.17,
-   "volume_pace": 6.06,
+   "ticker": "CNC.V",
+   "name": "CANADA NICKEL COMPANY INC",
+   "as_of": "2026-12-16T17:25:00+00:00",
+   "last": 0.8,
+   "pct_day": 3.9,
+   "pct_30m": 1.27,
+   "volume_pace": 1.93,
    "rising": true,
-   "rising_since": "2026-12-16T16:50:00+00:00"
+   "rising_since": "2026-12-16T17:10:00+00:00"
+  },
+  {
+   "ticker": "LCX.V",
+   "name": "LYCOS ENERGY INC",
+   "as_of": "2026-12-16T17:35:00+00:00",
+   "last": 1.32,
+   "pct_day": 3.13,
+   "pct_30m": 1.54,
+   "volume_pace": 3.18,
+   "rising": true,
+   "rising_since": "2026-12-16T17:35:00+00:00"
   }
  ],
  "top_gainers_today": [
@@ -473,18 +462,18 @@
    "last": 0.1,
    "pct_day": 25.0,
    "pct_30m": 11.11,
-   "volume_pace": 0.84,
+   "volume_pace": 1.24,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "VM.V",
    "name": "VOYAGEUR PHARMACEUTICALS LTD",
-   "as_of": "2026-12-16T17:00:00+00:00",
+   "as_of": "2026-12-16T17:15:00+00:00",
    "last": 0.13,
    "pct_day": 23.81,
    "pct_30m": 0.0,
-   "volume_pace": 5.0,
+   "volume_pace": 4.78,
    "rising": false,
    "rising_since": null
   },
@@ -513,22 +502,22 @@
   {
    "ticker": "ADE.V",
    "name": "ADEX MINING INC.",
-   "as_of": "2026-12-16T16:50:00+00:00",
+   "as_of": "2026-12-16T17:05:00+00:00",
    "last": 0.17,
    "pct_day": 13.33,
    "pct_30m": 3.03,
-   "volume_pace": 1.32,
+   "volume_pace": 1.56,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "MYID.V",
    "name": "REKLAIM LTD",
-   "as_of": "2026-12-16T17:05:00+00:00",
+   "as_of": "2026-12-16T17:25:00+00:00",
    "last": 0.35,
    "pct_day": 12.9,
    "pct_30m": 0.0,
-   "volume_pace": 3.62,
+   "volume_pace": 3.54,
    "rising": false,
    "rising_since": null
   },
@@ -544,6 +533,17 @@
    "rising_since": null
   },
   {
+   "ticker": "PAIN.V",
+   "name": "VECTOR SCIENCE AND THERAPEUTICS",
+   "as_of": "2026-12-16T17:30:00+00:00",
+   "last": 2.4,
+   "pct_day": 11.11,
+   "pct_30m": 1.27,
+   "volume_pace": 2.4,
+   "rising": true,
+   "rising_since": "2026-12-16T16:35:00+00:00"
+  },
+  {
    "ticker": "BTR.V",
    "name": "BONTERRA RESOURCES INC.",
    "as_of": "2026-12-16T16:10:00+00:00",
@@ -555,70 +555,59 @@
    "rising_since": null
   },
   {
-   "ticker": "TTG.V",
-   "name": "TRANS CANADA GOLD CORP",
-   "as_of": "2026-12-16T15:55:00+00:00",
-   "last": 0.11,
-   "pct_day": 10.0,
-   "pct_30m": 10.0,
-   "volume_pace": 0.78,
-   "rising": false,
-   "rising_since": null
-  },
-  {
    "ticker": "NCF.TO",
    "name": "NORTHCLIFF RESOURCES LTD",
-   "as_of": "2026-12-16T17:00:00+00:00",
-   "last": 0.37,
-   "pct_day": 19.35,
-   "pct_30m": 2.78,
-   "volume_pace": 37.47,
+   "as_of": "2026-12-16T17:20:00+00:00",
+   "last": 0.365,
+   "pct_day": 17.74,
+   "pct_30m": -1.35,
+   "volume_pace": 35.86,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "LAR.TO",
    "name": "LITHIUM ARGENTINA AG",
-   "as_of": "2026-12-16T17:05:00+00:00",
-   "last": 4.93,
-   "pct_day": 6.25,
-   "pct_30m": 1.65,
-   "volume_pace": 2.6,
-   "rising": true,
-   "rising_since": "2026-12-16T16:45:00+00:00"
+   "as_of": "2026-12-16T17:30:00+00:00",
+   "last": 4.92,
+   "pct_day": 6.03,
+   "pct_30m": 0.0,
+   "volume_pace": 4.31,
+   "rising": false,
+   "rising_since": null
   },
   {
    "ticker": "GRA.TO",
    "name": "NANOXPLORE INC",
-   "as_of": "2026-12-16T17:00:00+00:00",
-   "last": 1.25,
-   "pct_day": 5.93,
-   "pct_30m": 3.31,
-   "volume_pace": 2.05,
-   "rising": true,
-   "rising_since": "2026-12-16T17:00:00+00:00"
-  },
-  {
-   "ticker": "SAM.TO",
-   "name": "STARCORE INTERNATIONAL MINES LT",
-   "as_of": "2026-12-16T16:55:00+00:00",
-   "last": 0.27,
-   "pct_day": 5.88,
-   "pct_30m": 0.0,
-   "volume_pace": 0.59,
+   "as_of": "2026-12-16T17:30:00+00:00",
+   "last": 1.245,
+   "pct_day": 5.51,
+   "pct_30m": -0.4,
+   "volume_pace": 1.8,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "PGIC.TO",
    "name": "PREMIUM GLOBAL INCOME SPLIT FUN",
-   "as_of": "2026-12-16T16:50:00+00:00",
+   "as_of": "2026-12-16T17:20:00+00:00",
    "last": 5.0,
    "pct_day": 5.26,
-   "pct_30m": 4.17,
-   "volume_pace": 6.06,
-   "rising": true,
-   "rising_since": "2026-12-16T16:50:00+00:00"
+   "pct_30m": 0.0,
+   "volume_pace": 5.13,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "BRE.TO",
+   "name": "BRIDGEMARQ REAL ESTATE SERVICES",
+   "as_of": "2026-12-16T17:15:00+00:00",
+   "last": 2.44,
+   "pct_day": 5.17,
+   "pct_30m": 1.67,
+   "volume_pace": 0.84,
+   "rising": false,
+   "rising_since": null
   },
   {
    "ticker": "CWEB.TO",
@@ -632,13 +621,13 @@
    "rising_since": null
   },
   {
-   "ticker": "S.TO",
-   "name": "SHERRITT INTL RV",
-   "as_of": "2026-12-16T17:00:00+00:00",
-   "last": 0.225,
-   "pct_day": 4.65,
-   "pct_30m": 0.0,
-   "volume_pace": 0.78,
+   "ticker": "SAM.TO",
+   "name": "STARCORE INTERNATIONAL MINES LT",
+   "as_of": "2026-12-16T17:05:00+00:00",
+   "last": 0.265,
+   "pct_day": 3.92,
+   "pct_30m": -1.85,
+   "volume_pace": 0.88,
    "rising": false,
    "rising_since": null
   },
@@ -649,18 +638,7 @@
    "last": 0.27,
    "pct_day": 3.85,
    "pct_30m": 1.89,
-   "volume_pace": 0.83,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "BRE.TO",
-   "name": "BRIDGEMARQ REAL ESTATE SERVICES",
-   "as_of": "2026-12-16T16:45:00+00:00",
-   "last": 2.4,
-   "pct_day": 3.45,
-   "pct_30m": 3.0,
-   "volume_pace": 0.37,
+   "volume_pace": 1.58,
    "rising": false,
    "rising_since": null
   },
@@ -672,6 +650,17 @@
    "pct_day": 3.17,
    "pct_30m": 0.78,
    "volume_pace": 28.86,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "SYZ.TO",
+   "name": "SYLOGIST LTD",
+   "as_of": "2026-12-16T16:30:00+00:00",
+   "last": 2.67,
+   "pct_day": 2.69,
+   "pct_30m": 0.75,
+   "volume_pace": 0.63,
    "rising": false,
    "rising_since": null
   }
@@ -1275,9 +1264,9 @@
    "ma200": 917.61,
    "above_ma200": false,
    "live": {
-    "as_of": "2026-12-16T17:05:00+00:00",
-    "last": 722.99,
-    "pct_day": -1.17
+    "as_of": "2026-12-16T17:35:00+00:00",
+    "last": 723.79,
+    "pct_day": -1.06
    }
   },
   "^GSPTSE": {
@@ -1878,9 +1867,9 @@
    "ma200": 34904.14,
    "above_ma200": false,
    "live": {
-    "as_of": "2026-12-16T17:05:00+00:00",
-    "last": 34138.18,
-    "pct_day": -0.24
+    "as_of": "2026-12-16T17:35:00+00:00",
+    "last": 34144.79,
+    "pct_day": -0.22
    }
   }
  },
