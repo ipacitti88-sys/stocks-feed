@@ -1,4 +1,4 @@
-# Stock feed — 2026-12-17T14:01-07:00
+# Stock feed — 2026-12-17T14:06-07:00
 
 Tracking 747 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-16. Intraday data as of: 2026-12-17T21:00:00+00:00 (Yahoo, ~15 min delayed).
 
@@ -63,12 +63,14 @@ Market: S&P/TSX Composite 34,241.10 on 2026-12-16 (day +0.1%, month -3.0%, year 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
 - IDEX.V (IDEX METALS CORP): +16.1% today at 0.18, last 30m +5.9%, volume pace 8.09x, rising since 2026-12-17T19:50:00+00:00
-- AUXX.V (GOLD X2 MINING INC): +13.6% today at 5.5, last 30m +0.9%, volume pace 1.51x, rising since 2026-12-17T21:00:00+00:00
+- AUXX.V (GOLD X2 MINING INC): +12.8% today at 5.46, last 30m +0.2%, volume pace 1.51x, rising since 2026-12-17T21:00:00+00:00
 - WSTR.V (WELLSTAR TECHNOLOGIES CORP): +7.1% today at 4.69, last 30m +3.4%, volume pace 1.74x, rising since 2026-12-17T20:45:00+00:00
-- CVV.V (CANALASKA URANIUM LTD): +6.5% today at 0.245, last 30m +2.1%, volume pace 2.18x, rising since 2026-12-17T21:00:00+00:00
-- QNC.V (QUANTUM EMOTION CORP): +5.6% today at 2.64, last 30m +2.3%, volume pace 1.66x, rising since 2026-12-17T20:25:00+00:00
+- ZDC.V (ZEDCOR INC): +5.2% today at 5.23, last 30m +1.0%, volume pace 3.0x, rising since 2026-12-17T21:00:00+00:00
+- QNC.V (QUANTUM EMOTION CORP): +5.2% today at 2.63, last 30m +1.9%, volume pace 1.66x, rising since 2026-12-17T20:25:00+00:00
+- AXO.V (AXO METALS CORP): +4.8% today at 0.87, last 30m +1.2%, volume pace 2.15x, rising since 2026-12-17T20:50:00+00:00
 - SALT.V (ATLAS SALT INC): +4.7% today at 1.8, last 30m +0.6%, volume pace 3.82x, rising since 2026-12-17T20:40:00+00:00
 - HCH.V (HOT CHILI LIMITED): +4.2% today at 0.99, last 30m +1.0%, volume pace 2.0x, rising since 2026-12-17T17:50:00+00:00
+- SLI.V (STANDARD LITHIUM LTD): +3.5% today at 1.48, last 30m +1.4%, volume pace 1.67x, rising since 2026-12-17T21:00:00+00:00
 
 ## TSX Venture: top by relative volume at last close
 
@@ -136,7 +138,7 @@ Market: S&P/TSX Composite 34,241.10 on 2026-12-16 (day +0.1%, month -3.0%, year 
 - BRE.TO (BRIDGEMARQ REAL ESTATE SERVICES): +15.0% today at 2.83, last 30m +1.4%, volume pace 2.87x, rising since 2026-12-17T21:00:00+00:00
 - MGA.TO (MEGA URANIUM LTD.): +7.1% today at 0.45, last 30m +1.1%, volume pace 1.61x, rising since 2026-12-17T20:55:00+00:00
 - QTRH.TO (QUARTERHILL INC): +5.9% today at 2.33, last 30m +1.3%, volume pace 2.38x, rising since 2026-12-17T21:00:00+00:00
-- VGC.TO (VALOR GOLD CORP): +5.7% today at 1.48, last 30m +1.4%, volume pace 1.75x, rising since 2026-12-17T21:00:00+00:00
+- VGC.TO (VALOR GOLD CORP): +5.0% today at 1.47, last 30m +0.7%, volume pace 1.75x, rising since 2026-12-17T21:00:00+00:00
 - DCM.TO (DATA COMMUNICATIONS MGMT CORP): +3.0% today at 2.39, last 30m +1.3%, volume pace 2.17x, rising since 2026-12-17T20:55:00+00:00
 
 ## TSX: top by relative volume at last close
@@ -154,7 +156,7 @@ Market: S&P/TSX Composite 34,241.10 on 2026-12-16 (day +0.1%, month -3.0%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- TI.TO (TITAN MINING CORPORATION): +17.1% at 1.99, volume pace 0.97x
+- TI.TO (TITAN MINING CORPORATION): +15.9% at 1.97, volume pace 0.97x
 - BRE.TO (BRIDGEMARQ REAL ESTATE SERVICES): +15.0% at 2.83, volume pace 2.87x
 - SVA.TO (SERNOVA BIOTHERAPEUTICS INC): +14.3% at 0.08, volume pace 0.23x
 - BYL.TO (BAYLIN TECHNOLOGIES INC): +14.3% at 0.12, volume pace 0.0x

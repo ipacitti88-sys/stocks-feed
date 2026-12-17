@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T14:01-07:00",
+ "generated": "2026-12-17T14:06-07:00",
  "last_close_day": "2026-12-16",
  "tracked": 747,
  "tracked_by_market": {
@@ -458,9 +458,9 @@
    "ticker": "AUXX.V",
    "name": "GOLD X2 MINING INC",
    "as_of": "2026-12-17T21:00:00+00:00",
-   "last": 5.5,
-   "pct_day": 13.64,
-   "pct_30m": 0.92,
+   "last": 5.46,
+   "pct_day": 12.81,
+   "pct_30m": 0.18,
    "volume_pace": 1.51,
    "rising": true,
    "rising_since": "2026-12-17T21:00:00+00:00"
@@ -488,17 +488,6 @@
    "rising_since": "2026-12-17T20:45:00+00:00"
   },
   {
-   "ticker": "CVV.V",
-   "name": "CANALASKA URANIUM LTD",
-   "as_of": "2026-12-17T21:00:00+00:00",
-   "last": 0.245,
-   "pct_day": 6.52,
-   "pct_30m": 2.08,
-   "volume_pace": 2.18,
-   "rising": true,
-   "rising_since": "2026-12-17T21:00:00+00:00"
-  },
-  {
    "ticker": "QTRH.TO",
    "name": "QUARTERHILL INC",
    "as_of": "2026-12-17T21:00:00+00:00",
@@ -510,13 +499,13 @@
    "rising_since": "2026-12-17T21:00:00+00:00"
   },
   {
-   "ticker": "VGC.TO",
-   "name": "VALOR GOLD CORP",
+   "ticker": "ZDC.V",
+   "name": "ZEDCOR INC",
    "as_of": "2026-12-17T21:00:00+00:00",
-   "last": 1.48,
-   "pct_day": 5.71,
-   "pct_30m": 1.37,
-   "volume_pace": 1.75,
+   "last": 5.23,
+   "pct_day": 5.23,
+   "pct_30m": 0.97,
+   "volume_pace": 3.0,
    "rising": true,
    "rising_since": "2026-12-17T21:00:00+00:00"
   },
@@ -524,12 +513,34 @@
    "ticker": "QNC.V",
    "name": "QUANTUM EMOTION CORP",
    "as_of": "2026-12-17T21:00:00+00:00",
-   "last": 2.64,
-   "pct_day": 5.6,
-   "pct_30m": 2.33,
+   "last": 2.63,
+   "pct_day": 5.2,
+   "pct_30m": 1.94,
    "volume_pace": 1.66,
    "rising": true,
    "rising_since": "2026-12-17T20:25:00+00:00"
+  },
+  {
+   "ticker": "VGC.TO",
+   "name": "VALOR GOLD CORP",
+   "as_of": "2026-12-17T21:00:00+00:00",
+   "last": 1.47,
+   "pct_day": 5.0,
+   "pct_30m": 0.68,
+   "volume_pace": 1.75,
+   "rising": true,
+   "rising_since": "2026-12-17T21:00:00+00:00"
+  },
+  {
+   "ticker": "AXO.V",
+   "name": "AXO METALS CORP",
+   "as_of": "2026-12-17T20:50:00+00:00",
+   "last": 0.87,
+   "pct_day": 4.82,
+   "pct_30m": 1.16,
+   "volume_pace": 2.15,
+   "rising": true,
+   "rising_since": "2026-12-17T20:50:00+00:00"
   },
   {
    "ticker": "SALT.V",
@@ -552,6 +563,17 @@
    "volume_pace": 2.0,
    "rising": true,
    "rising_since": "2026-12-17T17:50:00+00:00"
+  },
+  {
+   "ticker": "SLI.V",
+   "name": "STANDARD LITHIUM LTD",
+   "as_of": "2026-12-17T21:00:00+00:00",
+   "last": 1.48,
+   "pct_day": 3.5,
+   "pct_30m": 1.37,
+   "volume_pace": 1.67,
+   "rising": true,
+   "rising_since": "2026-12-17T21:00:00+00:00"
   },
   {
    "ticker": "DCM.TO",
@@ -680,9 +702,9 @@
    "ticker": "TI.TO",
    "name": "TITAN MINING CORPORATION",
    "as_of": "2026-12-17T21:00:00+00:00",
-   "last": 1.99,
-   "pct_day": 17.06,
-   "pct_30m": 0.51,
+   "last": 1.97,
+   "pct_day": 15.88,
+   "pct_30m": -0.51,
    "volume_pace": 0.97,
    "rising": false,
    "rising_since": null
