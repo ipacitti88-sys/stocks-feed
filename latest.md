@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-17T10:01-07:00
+# Stock feed — 2026-12-17T10:31-07:00
 
-Tracking 747 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-16. Intraday data as of: 2026-12-17T17:05:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 747 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-16. Intraday data as of: 2026-12-17T17:35:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 730.70 on 2026-12-16 (day -0.1%, month -4.4%, year -22.7%, downtrend); live +1.7% at 17:05
-Market: S&P/TSX Composite 34,241.10 on 2026-12-16 (day +0.1%, month -3.0%, year +8.8%, downtrend); live +0.9% at 17:05
+Market: S&P/TSX Venture Composite 730.70 on 2026-12-16 (day -0.1%, month -4.4%, year -22.7%, downtrend); live +1.9% at 17:35
+Market: S&P/TSX Composite 34,241.10 on 2026-12-16 (day +0.1%, month -3.0%, year +8.8%, downtrend); live +0.9% at 17:35
 
 # TSX Venture
 
@@ -62,20 +62,17 @@ Market: S&P/TSX Composite 34,241.10 on 2026-12-16 (day +0.1%, month -3.0%, year 
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- DMX.V (DISTRICT METALS CORP): +38.6% today at 0.305, last 30m +5.2%, volume pace 7.98x, rising since 2026-12-17T15:55:00+00:00
-- BIG.V (HERCULES METALS CORP): +10.6% today at 1.2, last 30m +1.7%, volume pace 1.54x, rising since 2026-12-17T16:55:00+00:00
-- PGE.V (STILLWATER CRITICAL MINERALS CO): +10.3% today at 0.215, last 30m +10.3%, volume pace 5.46x, rising since 2026-12-17T16:30:00+00:00
-- CAMB.V (CAMBRIA GOLD MINES INC): +10.1% today at 0.49, last 30m +1.0%, volume pace 2.7x, rising since 2026-12-17T16:50:00+00:00
-- NEXM.V (NEXMETALS MINING CORP): +8.0% today at 0.95, last 30m +2.1%, volume pace 15.89x, rising since 2026-12-17T16:00:00+00:00
-- SUNV.V (Sun Valley Minerals Inc.): +7.5% today at 0.72, last 30m +1.4%, volume pace 2.22x, rising since 2026-12-17T16:55:00+00:00
-- SALT.V (ATLAS SALT INC): +7.0% today at 1.84, last 30m +1.7%, volume pace 4.14x, rising since 2026-12-17T16:10:00+00:00
-- ANDC.V (ANDINA COPPER CORPORATION): +6.4% today at 0.83, last 30m +2.5%, volume pace 1.7x, rising since 2026-12-17T16:55:00+00:00
-- GGO.V (GALLEON GOLD CORP): +6.0% today at 1.23, last 30m +0.8%, volume pace 1.87x, rising since 2026-12-17T17:00:00+00:00
-- SCMI.V (SELKIRK COPPER MINES INC): +5.9% today at 0.72, last 30m +1.4%, volume pace 1.71x, rising since 2026-12-17T16:40:00+00:00
-- PAIN.V (VECTOR SCIENCE AND THERAPEUTICS): +5.3% today at 2.485, last 30m +2.3%, volume pace 5.47x, rising since 2026-12-17T16:45:00+00:00
-- FAN.V (FIRST ATLANTIC NICKEL AND COBAL): +5.3% today at 0.4, last 30m +1.3%, volume pace 1.75x, rising since 2026-12-17T17:00:00+00:00
-- LIB.V (LIBERTYSTREAM INFRASTRUCTURE PA): +5.1% today at 9.0, last 30m +0.3%, volume pace 3.23x, rising since 2026-12-17T17:00:00+00:00
-- COV.V (COVALON TECHNOLOGIES LTD): +4.4% today at 4.99, last 30m +0.4%, volume pace 9.9x, rising since 2026-12-17T16:45:00+00:00
+- DMX.V (DISTRICT METALS CORP): +43.2% today at 0.315, last 30m +5.0%, volume pace 7.03x, rising since 2026-12-17T15:55:00+00:00
+- DEFN.V (DEFENSE METALS CORP): +17.6% today at 0.1, last 30m +5.3%, volume pace 1.72x, rising since 2026-12-17T17:30:00+00:00
+- AUXX.V (GOLD X2 MINING INC): +13.6% today at 5.5, last 30m +0.9%, volume pace 2.19x, rising since 2026-12-17T17:05:00+00:00
+- EMO.V (EMERITA RESOURCES CORP): +9.1% today at 0.12, last 30m +4.3%, volume pace 1.85x, rising since 2026-12-17T17:10:00+00:00
+- SALT.V (ATLAS SALT INC): +7.6% today at 1.85, last 30m +0.5%, volume pace 3.93x, rising since 2026-12-17T17:30:00+00:00
+- SUNV.V (Sun Valley Minerals Inc.): +7.5% today at 0.72, last 30m +1.4%, volume pace 2.25x, rising since 2026-12-17T16:55:00+00:00
+- GGO.V (GALLEON GOLD CORP): +6.9% today at 1.24, last 30m +0.8%, volume pace 1.64x, rising since 2026-12-17T17:00:00+00:00
+- ALDE.V (ALDEBARAN RESOURCES INC): +6.6% today at 3.22, last 30m +0.9%, volume pace 1.51x, rising since 2026-12-17T17:25:00+00:00
+- PAIN.V (VECTOR SCIENCE AND THERAPEUTICS): +5.1% today at 2.48, last 30m +2.5%, volume pace 5.02x, rising since 2026-12-17T16:45:00+00:00
+- ZDC.V (ZEDCOR INC): +4.4% today at 5.19, last 30m +1.6%, volume pace 5.63x, rising since 2026-12-17T17:10:00+00:00
+- MGM.V (MAPLE GOLD MINES LTD): +4.4% today at 1.9, last 30m +0.5%, volume pace 2.49x, rising since 2026-12-17T17:25:00+00:00
 
 ## TSX Venture: top by relative volume at last close
 
@@ -92,16 +89,16 @@ Market: S&P/TSX Composite 34,241.10 on 2026-12-16 (day +0.1%, month -3.0%, year 
 
 ## TSX Venture: top gainers in latest intraday pass
 
-- DMX.V (DISTRICT METALS CORP): +38.6% at 0.305, volume pace 7.98x
+- DMX.V (DISTRICT METALS CORP): +43.2% at 0.315, volume pace 7.03x
 - CPI.V (CARLTON PRECIOUS INC): +37.5% at 0.11, volume pace 1.32x
 - MRVL.V (MARVEL BIOSCIENCES CORP): +29.4% at 0.11, volume pace 1.0x
 - MERG.V (METAL ENERGY CORP): +20.0% at 0.18, volume pace 2.88x
+- DEFN.V (DEFENSE METALS CORP): +17.6% at 0.1, volume pace 1.72x
 - GPS.V (GREAT PLAINS METALS CORP): +17.1% at 0.205, volume pace 17.29x
-- DEC.V (DECADE RESOURCES LTD.): +16.7% at 0.07, volume pace 4.75x
-- PGZ.V (PAN GLOBAL RESOURCES INC.): +16.7% at 0.105, volume pace 6.53x
+- DEC.V (DECADE RESOURCES LTD.): +16.7% at 0.07, volume pace 3.79x
+- PGZ.V (PAN GLOBAL RESOURCES INC.): +16.7% at 0.105, volume pace 6.71x
 - AZEM.V (ARIZONA EAGLE MINING CORP): +15.5% at 0.485, volume pace 3.77x
-- EPL.V (Eagle Plains Resources Ltd.): +15.2% at 0.19, volume pace 2.52x
-- CTM.V (CANTERRA MINERALS CORPORATION): +15.0% at 0.115, volume pace 0.09x
+- EPL.V (Eagle Plains Resources Ltd.): +15.2% at 0.19, volume pace 7.14x
 
 # TSX
 
@@ -140,14 +137,13 @@ Market: S&P/TSX Composite 34,241.10 on 2026-12-16 (day +0.1%, month -3.0%, year 
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- TI.TO (TITAN MINING CORPORATION): +10.0% today at 1.87, last 30m +2.2%, volume pace 1.53x, rising since 2026-12-17T16:55:00+00:00
-- EPRX.TO (EUPRAXIA PHARMACEUTICALS INC): +9.4% today at 3.96, last 30m +0.5%, volume pace 1.6x, rising since 2026-12-17T17:00:00+00:00
-- BRE.TO (BRIDGEMARQ REAL ESTATE SERVICES): +6.9% today at 2.63, last 30m +1.9%, volume pace 1.56x, rising since 2026-12-17T16:45:00+00:00
-- FURY.TO (FURY GOLD MINES LIMITED): +6.1% today at 0.52, last 30m +2.0%, volume pace 1.77x, rising since 2026-12-17T15:10:00+00:00
-- FSZ.TO (FIERA CAPITAL CORP): +4.8% today at 1.96, last 30m +0.5%, volume pace 1.82x, rising since 2026-12-17T16:15:00+00:00
-- E.TO (EVOLUTION POWERX CORP): +4.3% today at 1.22, last 30m +1.7%, volume pace 1.54x, rising since 2026-12-17T16:15:00+00:00
-- SNDY.TO (Sunday Lake Gold Corp.): +3.8% today at 1.36, last 30m +2.3%, volume pace 1.61x, rising since 2026-12-17T16:35:00+00:00
-- PRQ.TO (PETRUS RESOURCES LTD): +3.0% today at 1.7, last 30m +1.2%, volume pace 2.79x, rising since 2026-12-17T16:55:00+00:00
+- BRE.TO (BRIDGEMARQ REAL ESTATE SERVICES): +8.5% today at 2.67, last 30m +1.5%, volume pace 1.63x, rising since 2026-12-17T17:10:00+00:00
+- FSZ.TO (FIERA CAPITAL CORP): +7.5% today at 2.01, last 30m +2.5%, volume pace 2.08x, rising since 2026-12-17T16:15:00+00:00
+- ETG.TO (ENTREE RESOURCES LTD): +4.7% today at 2.02, last 30m +1.5%, volume pace 1.59x, rising since 2026-12-17T17:10:00+00:00
+- SNDY.TO (Sunday Lake Gold Corp.): +4.6% today at 1.37, last 30m +0.7%, volume pace 1.74x, rising since 2026-12-17T17:30:00+00:00
+- PDI.TO (PDI GOLD LIMITED): +3.8% today at 4.6, last 30m +0.2%, volume pace 2.51x, rising since 2026-12-17T17:30:00+00:00
+- LUC.TO (LUCARA DIAMOND CORP): +3.6% today at 0.145, last 30m +3.6%, volume pace 2.0x, rising since 2026-12-17T17:20:00+00:00
+- PRQ.TO (PETRUS RESOURCES LTD): +3.0% today at 1.7, last 30m +1.2%, volume pace 3.93x, rising since 2026-12-17T16:55:00+00:00
 
 ## TSX: top by relative volume at last close
 
@@ -164,13 +160,13 @@ Market: S&P/TSX Composite 34,241.10 on 2026-12-16 (day +0.1%, month -3.0%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- SVA.TO (SERNOVA BIOTHERAPEUTICS INC): +14.3% at 0.08, volume pace 0.4x
-- ELEF.TO (SILVER ELEPHANT MINING CORPORAT): +13.3% at 0.255, volume pace 0.95x
+- SVA.TO (SERNOVA BIOTHERAPEUTICS INC): +14.3% at 0.08, volume pace 0.45x
+- BYL.TO (BAYLIN TECHNOLOGIES INC): +14.3% at 0.12, volume pace 0.0x
+- ELEF.TO (SILVER ELEPHANT MINING CORPORAT): +13.3% at 0.255, volume pace 0.63x
+- AMAP.TO (AMAPA MINERALS HOLDINGS INC): +12.0% at 0.7, volume pace 0.01x
+- TI.TO (TITAN MINING CORPORATION): +11.8% at 1.9, volume pace 1.41x
+- USA.TO (AMERICAS GOLD AND SILVER CORPOR): +10.8% at 2.925, volume pace 1.41x
 - LGO.TO (LARGO INC): +10.7% at 0.31, volume pace 2.02x
-- TI.TO (TITAN MINING CORPORATION): +10.0% at 1.87, volume pace 1.53x
-- EPRX.TO (EUPRAXIA PHARMACEUTICALS INC): +9.4% at 3.96, volume pace 1.6x
-- PCA.TO (PHOENIX METALS CORP CLASS A): +9.2% at 0.83, volume pace 0.49x
-- USA.TO (AMERICAS GOLD AND SILVER CORPOR): +8.5% at 2.865, volume pace 1.57x
-- TSK.TO (TALISKER RESOURCES LTD): +7.8% at 0.55, volume pace 0.75x
-- AIDX.TO (HEALWELL AI INC): +7.7% at 0.42, volume pace 1.58x
-- BRC.TO (BLACKROCK SILVER CORP): +7.3% at 0.59, volume pace 0.66x
+- AIDX.TO (HEALWELL AI INC): +10.3% at 0.43, volume pace 1.39x
+- EPRX.TO (EUPRAXIA PHARMACEUTICALS INC): +10.2% at 3.99, volume pace 1.37x
+- TSK.TO (TALISKER RESOURCES LTD): +8.8% at 0.555, volume pace 0.67x
