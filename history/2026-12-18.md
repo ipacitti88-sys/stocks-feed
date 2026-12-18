@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-18T12:01-07:00
+# Stock feed — 2026-12-18T12:31-07:00
 
-Tracking 749 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-17. Intraday data as of: 2026-12-18T19:05:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 749 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-17. Intraday data as of: 2026-12-18T19:35:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 748.66 on 2026-12-17 (day +2.5%, month +0.7%, year -20.0%, downtrend); live +0.8% at 19:05
-Market: S&P/TSX Composite 34,530.09 on 2026-12-17 (day +0.8%, month -0.1%, year +10.4%, downtrend); live +1.1% at 19:05
+Market: S&P/TSX Venture Composite 748.66 on 2026-12-17 (day +2.5%, month +0.7%, year -20.0%, downtrend); live +0.7% at 19:35
+Market: S&P/TSX Composite 34,530.09 on 2026-12-17 (day +0.8%, month -0.1%, year +10.4%, downtrend); live +1.1% at 19:35
 
 # TSX Venture
 
@@ -36,13 +36,7 @@ Market: S&P/TSX Composite 34,530.09 on 2026-12-17 (day +0.8%, month -0.1%, year 
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- SALT.V (ATLAS SALT INC): +12.3% today at 2.01, last 30m +1.0%, volume pace 3.5x, rising since 2026-12-18T17:55:00+00:00
-- KFR.V (KINGFISHER METALS CORP): +9.6% today at 1.14, last 30m +1.8%, volume pace 3.36x, rising since 2026-12-18T18:40:00+00:00
-- NEXM.V (NEXMETALS MINING CORP): +8.1% today at 0.93, last 30m +1.1%, volume pace 11.21x, rising since 2026-12-18T19:00:00+00:00
-- SVE.V (SILVER ONE RESOURCES INC): +6.8% today at 0.39, last 30m +2.6%, volume pace 2.4x, rising since 2026-12-18T18:50:00+00:00
-- CAPT.V (CAPITAN SILVER CORP): +6.2% today at 2.24, last 30m +0.5%, volume pace 2.53x, rising since 2026-12-18T18:10:00+00:00
-- CDPR.V (CERRO DE PASCO RESOURCES INC): +4.2% today at 0.5, last 30m +2.0%, volume pace 2.06x, rising since 2026-12-18T18:20:00+00:00
-- CNC.V (CANADA NICKEL COMPANY INC): +3.8% today at 0.83, last 30m +1.2%, volume pace 1.92x, rising since 2026-12-18T18:45:00+00:00
+- SALT.V (ATLAS SALT INC): +12.8% today at 2.02, last 30m +1.0%, volume pace 3.36x, rising since 2026-12-18T19:35:00+00:00
 
 ## TSX Venture: top by relative volume at last close
 
@@ -61,14 +55,14 @@ Market: S&P/TSX Composite 34,530.09 on 2026-12-17 (day +0.8%, month -0.1%, year 
 
 - EXCL.V (EXCALIBUR METALS CORP): +30.0% at 0.065, volume pace 0.44x
 - MKA.V (MKANGO MAGNETIC MATERIALS LIMIT): +29.8% at 0.61, volume pace 2.09x
-- MERG.V (METAL ENERGY CORP): +26.3% at 0.24, volume pace 2.08x
+- MERG.V (METAL ENERGY CORP): +26.3% at 0.24, volume pace 2.09x
 - MMM.V (MINCO CAPITAL CORP): +25.0% at 0.1, volume pace 0.0x
 - SPX.V (STELLAR AFRICAGOLD INC): +25.0% at 0.05, volume pace 120.47x
-- USCU.V (US COPPER CORP): +18.2% at 0.065, volume pace 0.19x
-- VUL.V (VULCAN MINERALS INC): +18.2% at 0.52, volume pace 6.69x
-- CPI.V (CARLTON PRECIOUS INC): +18.2% at 0.13, volume pace 8.46x
+- USCU.V (US COPPER CORP): +18.2% at 0.065, volume pace 0.2x
+- VUL.V (VULCAN MINERALS INC): +18.2% at 0.52, volume pace 6.97x
+- CPI.V (CARLTON PRECIOUS INC): +18.2% at 0.13, volume pace 10.08x
 - FOXT.V (FOX TUNGSTEN LTD): +13.0% at 0.13, volume pace 1.25x
-- SALT.V (ATLAS SALT INC): +12.3% at 2.01, volume pace 3.5x
+- SALT.V (ATLAS SALT INC): +12.8% at 2.02, volume pace 3.36x
 
 # TSX
 
@@ -95,8 +89,9 @@ Market: S&P/TSX Composite 34,530.09 on 2026-12-17 (day +0.8%, month -0.1%, year 
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- FSZ.TO (FIERA CAPITAL CORP): +31.7% today at 2.66, last 30m +4.5%, volume pace 8.23x, rising since 2026-12-18T18:35:00+00:00
-- CDR.TO (CONDOR ENERGIES INC): +8.0% today at 3.38, last 30m +0.9%, volume pace 5.75x, rising since 2026-12-18T18:55:00+00:00
+- FSZ.TO (FIERA CAPITAL CORP): +37.1% today at 2.77, last 30m +4.1%, volume pace 8.4x, rising since 2026-12-18T18:35:00+00:00
+- XNDU.TO (XANADU QUANTUM TECHNOLOGIES LIM): +14.8% today at 5.51, last 30m +1.9%, volume pace 7.14x, rising since 2026-12-18T19:20:00+00:00
+- NAU.TO (Nevgold Corp.): +6.0% today at 0.53, last 30m +3.9%, volume pace 4.23x, rising since 2026-12-18T19:25:00+00:00
 
 ## TSX: top by relative volume at last close
 
@@ -113,13 +108,13 @@ Market: S&P/TSX Composite 34,530.09 on 2026-12-17 (day +0.8%, month -0.1%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- FSZ.TO (FIERA CAPITAL CORP): +31.7% at 2.66, volume pace 8.23x
-- XNDU.TO (XANADU QUANTUM TECHNOLOGIES LIM): +13.3% at 5.44, volume pace 5.04x
-- AVCN.TO (AVICANNA INC): +13.3% at 0.085, volume pace 0.01x
-- DND.TO (DYE AND DURHAM LIMITED): +10.7% at 1.35, volume pace 0.67x
-- ARN.TO (ASARIAN ENERGY LIMITED): +10.0% at 0.385, volume pace 0.92x
-- URE.TO (UR-ENERGY INC.): +8.8% at 0.62, volume pace 1.0x
-- AMAP.TO (AMAPA MINERALS HOLDINGS INC): +8.8% at 0.87, volume pace 0.17x
-- HIVE.TO (HIVE DIGITAL TECHNOLOGIES LTD): +8.5% at 2.29, volume pace 1.63x
-- NICU.TO (MAGNA MINING INC): +8.3% at 1.44, volume pace 1.53x
-- ELVA.TO (ELECTROVAYA INC): +8.2% at 5.51, volume pace 1.21x
+- FSZ.TO (FIERA CAPITAL CORP): +37.1% at 2.77, volume pace 8.4x
+- XNDU.TO (XANADU QUANTUM TECHNOLOGIES LIM): +14.8% at 5.51, volume pace 7.14x
+- DND.TO (DYE AND DURHAM LIMITED): +10.7% at 1.35, volume pace 0.79x
+- URE.TO (UR-ENERGY INC.): +8.8% at 0.62, volume pace 0.91x
+- NICU.TO (MAGNA MINING INC): +8.3% at 1.44, volume pace 1.4x
+- GRID.TO (TANTALUS SYSTEMS HOLDINGS INC): +7.7% at 4.6, volume pace 0.76x
+- HIVE.TO (HIVE DIGITAL TECHNOLOGIES LTD): +7.6% at 2.27, volume pace 1.53x
+- CDR.TO (CONDOR ENERGIES INC): +7.3% at 3.36, volume pace 5.09x
+- BRC.TO (BLACKROCK SILVER CORP): +7.3% at 0.59, volume pace 0.64x
+- GLO.TO (GLOBAL ATOMIC CORPORATION): +7.1% at 0.3, volume pace 2.32x
