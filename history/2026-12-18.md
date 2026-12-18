@@ -1,38 +1,48 @@
-# Stock feed — 2026-12-18T14:06-07:00
+# Stock feed — 2026-12-18T15:28-07:00
 
-Tracking 749 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-17. Intraday data as of: 2026-12-18T21:00:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 751 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-18. Intraday data as of: 2026-12-18T21:00:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 748.66 on 2026-12-17 (day +2.5%, month +0.7%, year -20.0%, downtrend); live +0.4% at 21:00
-Market: S&P/TSX Composite 34,530.09 on 2026-12-17 (day +0.8%, month -0.1%, year +10.4%, downtrend); live +0.8% at 21:00
+Market: S&P/TSX Venture Composite 751.19 on 2026-12-18 (day +0.3%, month +4.9%, year -19.4%, downtrend)
+Market: S&P/TSX Composite 34,779.31 on 2026-12-18 (day +0.7%, month +2.2%, year +11.3%, downtrend)
 
 # TSX Venture
 
 ## TSX Venture: breakouts at last close (C$0.50+: new 60-day high after a quiet 20-day range, volume 2x+)
 
-- COV.V (COVALON TECHNOLOGIES LTD): close 4.85, volume 6.3x
+- CAPT.V (CAPITAN SILVER CORP): close 2.5, volume 5.4x
 
 ## TSX Venture: washouts at last close (down 20%+ over 5 days, then an up day on above-normal volume; hold ~20 days)
 
-- B.V (BCM RESOURCES CORPORATION): close 0.145, 5d -67.0%, day +11.5%, rel vol 7.2x
+- B.V (BCM RESOURCES CORPORATION): close 0.165, 5d -64.1%, day +10.0%, rel vol 3.5x
 
 ## TSX Venture: washout watch (down 15%+ over 5 days, not fired yet; ready = already down 20%+)
 
-- NEXM.V (NEXMETALS MINING CORP): close 0.86, 5d -22.5%, ready, C$104k a day
-- AMM.V (ALMADEN MINERALS LTD): close 0.175, 5d -20.5%, ready, C$140k a day
-- LGC.V (LAVRAS GOLD CORP): close 1.55, 5d -19.7%, C$58k a day
-- CANX.V (CANEX METALS INC): close 0.275, 5d -16.7%, C$73k a day
-- GRZ.V (GOLD RESERVE LTD): close 4.84, 5d -15.8%, C$55k a day
-- SVE.V (SILVER ONE RESOURCES INC): close 0.365, 5d -15.1%, C$85k a day
+- MGG.V (MINAURUM SILVER INC): close 0.21, 5d -25.0%, ready, C$76k a day
+- SKP.V (STRIKEPOINT GOLD INC): close 1.24, 5d -21.5%, ready, C$148k a day
+- LGC.V (LAVRAS GOLD CORP): close 1.5, 5d -21.1%, ready, C$69k a day
+- SVE.V (SILVER ONE RESOURCES INC): close 0.32, 5d -21.0%, ready, C$83k a day
+- GRZ.V (GOLD RESERVE LTD): close 4.6, 5d -19.9%, C$55k a day
+- AMM.V (ALMADEN MINERALS LTD): close 0.17, 5d -19.0%, C$182k a day
+- CAM.V (CASCADIA MINERALS LTD): close 0.315, 5d -17.1%, C$52k a day
+- AGAG.V (ARGENTA SILVER CORP): close 0.26, 5d -16.8%, C$110k a day
+- APGO.V (APOLLO SILVER CORP): close 1.3, 5d -16.7%, C$203k a day
+- NEXM.V (NEXMETALS MINING CORP): close 0.9, 5d -15.9%, C$122k a day
+- CDPR.V (CERRO DE PASCO RESOURCES INC): close 0.45, 5d -15.1%, C$257k a day
+- AZSC.V (Arizona Standard Copper Inc.): close 1.53, 5d -15.0%, C$95k a day
 
 ## TSX Venture: flagged at last close (2+ of: above 50-day avg, volume spike >2x, new 52-week high)
 
-- COV.V (COVALON TECHNOLOGIES LTD): 3/3, close 4.85, rel vol 6.35x, 20d +30.4%, +0.0% vs 52w high
-- SALT.V (ATLAS SALT INC): 3/3, close 1.79, rel vol 3.99x, 20d +53.0%, +0.0% vs 52w high
-- PAIN.V (VECTOR SCIENCE AND THERAPEUTICS): 2/3, close 2.46, rel vol 3.86x, 20d -2.8%, -21.4% vs 52w high
-- KFR.V (KINGFISHER METALS CORP): 2/3, close 1.04, rel vol 2.66x, 20d +22.4%, -35.8% vs 52w high
-- SCD.V (SCANDIUM CANADA LTD): 2/3, close 0.145, rel vol 2.56x, 20d +20.8%, -54.0% vs 52w high
-- ROCK.V (TRIDENT RESOURCES CORP): 2/3, close 4.12, rel vol 2.19x, 20d +36.9%, -11.2% vs 52w high
-- PESO.V (PESORAMA INC): 2/3, close 0.88, rel vol 1.98x, 20d +44.3%, +0.0% vs 52w high
+- SALT.V (ATLAS SALT INC): 3/3, close 2.02, rel vol 3.53x, 20d +83.6%, +0.0% vs 52w high
+- BPAG.V (BP SILVER CORP): 2/3, close 0.94, rel vol 11.22x, 20d +25.3%, -28.8% vs 52w high
+- CAPT.V (CAPITAN SILVER CORP): 2/3, close 2.5, rel vol 5.45x, 20d +61.3%, -2.0% vs 52w high
+- ARIC.V (AWALE RESOURCES LIMITED): 2/3, close 0.7, rel vol 3.32x, 20d +11.1%, -39.1% vs 52w high
+- CCDS.V (CARRIER CONNECT DATA SOLUTIONS ): 2/3, close 1.45, rel vol 2.73x, 20d +31.8%, -34.1% vs 52w high
+- KFR.V (KINGFISHER METALS CORP): 2/3, close 1.13, rel vol 2.54x, 20d +28.4%, -30.2% vs 52w high
+- SM.V (SIERRA MADRE GOLD AND SILVER LT): 2/3, close 1.25, rel vol 2.16x, 20d +10.6%, -59.5% vs 52w high
+- SCD.V (SCANDIUM CANADA LTD): 2/3, close 0.155, rel vol 2.14x, 20d +34.8%, -50.8% vs 52w high
+- PESO.V (PESORAMA INC): 2/3, close 0.88, rel vol 1.46x, 20d +45.5%, +0.0% vs 52w high
+- OML.V (OMNI-LITE INDUSTRIES CANADA INC): 2/3, close 3.87, rel vol 0.89x, 20d +32.5%, +0.0% vs 52w high
+- COV.V (COVALON TECHNOLOGIES LTD): 2/3, close 4.95, rel vol 0.54x, 20d +33.8%, +0.0% vs 52w high
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
@@ -44,16 +54,16 @@ Market: S&P/TSX Composite 34,530.09 on 2026-12-17 (day +0.8%, month -0.1%, year 
 
 ## TSX Venture: top by relative volume at last close
 
-- IDEX.V (IDEX METALS CORP): rel vol 8.16x, close 0.185, 20d -15.9%
-- AMM.V (ALMADEN MINERALS LTD): rel vol 6.45x, close 0.175, 20d +9.4%
-- COV.V (COVALON TECHNOLOGIES LTD): rel vol 6.35x, close 4.85, 20d +30.4%
-- DMX.V (DISTRICT METALS CORP): rel vol 6.0x, close 0.265, 20d -11.7%
-- LGC.V (LAVRAS GOLD CORP): rel vol 5.94x, close 1.55, 20d -4.9%
-- NEXM.V (NEXMETALS MINING CORP): rel vol 5.71x, close 0.86, 20d -31.7%
-- SALT.V (ATLAS SALT INC): rel vol 3.99x, close 1.79, 20d +53.0%
-- PAIN.V (VECTOR SCIENCE AND THERAPEUTICS): rel vol 3.86x, close 2.46, 20d -2.8%
-- PGE.V (STILLWATER CRITICAL MINERALS CO): rel vol 3.36x, close 0.22, 20d -4.3%
-- BRM.V (BIOREM INC.): rel vol 2.96x, close 4.17, 20d -9.3%
+- BPAG.V (BP SILVER CORP): rel vol 11.22x, close 0.94, 20d +25.3%
+- NEXM.V (NEXMETALS MINING CORP): rel vol 8.84x, close 0.9, 20d -25.0%
+- HITI.V (HIGH TIDE INC): rel vol 5.91x, close 3.05, 20d -5.6%
+- AXO.V (AXO METALS CORP): rel vol 5.78x, close 0.86, 20d +7.5%
+- CAPT.V (CAPITAN SILVER CORP): rel vol 5.45x, close 2.5, 20d +61.3%
+- AAG.V (AFTERMATH SILVER LTD): rel vol 5.31x, close 0.385, 20d -7.2%
+- RPX.V (RPX GOLD INC): rel vol 4.61x, close 0.075, 20d -25.0%
+- CDPR.V (CERRO DE PASCO RESOURCES INC): rel vol 4.28x, close 0.45, 20d -11.8%
+- CNC.V (CANADA NICKEL COMPANY INC): rel vol 3.96x, close 0.84, 20d +7.7%
+- SALT.V (ATLAS SALT INC): rel vol 3.53x, close 2.02, 20d +83.6%
 
 ## TSX Venture: top gainers in latest intraday pass
 
@@ -76,20 +86,24 @@ Market: S&P/TSX Composite 34,530.09 on 2026-12-17 (day +0.8%, month -0.1%, year 
 
 ## TSX: washouts at last close (down 20%+ over 5 days, then an up day on above-normal volume; hold ~20 days)
 
-- BNKR.TO (BUNKER HILL MINING CORP): close 1.03, 5d -38.3%, day +3.0%, rel vol 2.5x
+- none
 
 ## TSX: washout watch (down 15%+ over 5 days, not fired yet; ready = already down 20%+)
 
-- DND.TO (DYE AND DURHAM LIMITED): close 1.22, 5d -15.9%, C$538k a day
+- BNKR.TO (BUNKER HILL MINING CORP): close 0.97, 5d -37.8%, ready, C$627k a day
+- TRZ.TO (TRANSAT AT INC): close 1.22, 5d -27.4%, ready, C$116k a day
+- TSND.TO (TERRASCEND CORP): close 0.41, 5d -26.8%, ready, C$67k a day
 
 ## TSX: flagged at last close (2+ of: above 50-day avg, volume spike >2x, new 52-week high)
 
-- LUC.TO (LUCARA DIAMOND CORP): 2/3, close 0.145, rel vol 3.1x, 20d +20.8%, -51.7% vs 52w high
-- PDI.TO (PDI GOLD LIMITED): 2/3, close 4.78, rel vol 2.63x, 20d +31.7%, -17.6% vs 52w high
-- DCM.TO (DATA COMMUNICATIONS MGMT CORP): 2/3, close 2.39, rel vol 2.42x, 20d -4.4%, -23.2% vs 52w high
-- ALK.TO (ALKANE RESOURCES LIMITED): 2/3, close 1.69, rel vol 2.2x, 20d +14.2%, -16.7% vs 52w high
-- BRE.TO (BRIDGEMARQ REAL ESTATE SERVICES): 2/3, close 2.81, rel vol 2.03x, 20d +22.2%, -80.6% vs 52w high
-- MXG.TO (MAXIM POWER CORP.): 2/3, close 4.6, rel vol 0.05x, 20d +5.7%, +0.0% vs 52w high
+- FSZ.TO (FIERA CAPITAL CORP): 2/3, close 2.69, rel vol 8.07x, 20d +26.9%, -57.1% vs 52w high
+- FF.TO (FIRST MINING GOLD CORP): 2/3, close 0.63, rel vol 3.24x, 20d +18.9%, -35.1% vs 52w high
+- PDI.TO (PDI GOLD LIMITED): 2/3, close 4.62, rel vol 3.01x, 20d +28.3%, -20.3% vs 52w high
+- LUC.TO (LUCARA DIAMOND CORP): 2/3, close 0.145, rel vol 2.72x, 20d +20.8%, -51.7% vs 52w high
+- LGD.TO (LIBERTY GOLD CORP): 2/3, close 2.09, rel vol 2.58x, 20d +36.6%, -9.1% vs 52w high
+- XNDU.TO (XANADU QUANTUM TECHNOLOGIES LIM): 2/3, close 5.4, rel vol 2.53x, 20d +119.5%, -89.0% vs 52w high
+- DML.TO (DENISON MINES CORP.): 2/3, close 2.95, rel vol 2.29x, 20d +22.4%, -50.6% vs 52w high
+- PRL.TO (PROPEL HOLDINGS INC): 2/3, close 30.57, rel vol 1.1x, 20d +23.5%, +0.0% vs 52w high
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
@@ -97,16 +111,16 @@ Market: S&P/TSX Composite 34,530.09 on 2026-12-17 (day +0.8%, month -0.1%, year 
 
 ## TSX: top by relative volume at last close
 
-- TRZ.TO (TRANSAT AT INC): rel vol 17.3x, close 1.43, 20d -19.2%
-- NAU.TO (Nevgold Corp.): rel vol 7.76x, close 0.5, 20d +16.3%
-- ATX.TO (ATEX RESOURCES INC): rel vol 6.03x, close 1.45, 20d +5.8%
-- CRDL.TO (CARDIOL THERAPEUTICS INC): rel vol 3.39x, close 1.08, 20d -13.6%
-- LUC.TO (LUCARA DIAMOND CORP): rel vol 3.1x, close 0.145, 20d +20.8%
-- SVI.TO (STORAGEVAULT CANADA INC): rel vol 2.84x, close 4.06, 20d -1.0%
-- CEMX.TO (CEMATRIX): rel vol 2.81x, close 0.425, 20d -5.6%
-- PGIC.TO (PREMIUM GLOBAL INCOME SPLIT FUN): rel vol 2.81x, close 5.05, 20d -9.0%
-- PDI.TO (PDI GOLD LIMITED): rel vol 2.63x, close 4.78, 20d +31.7%
-- BNKR.TO (BUNKER HILL MINING CORP): rel vol 2.48x, close 1.03, 20d -49.5%
+- VGC.TO (VALOR GOLD CORP): rel vol 18.03x, close 1.31, 20d -13.8%
+- SVI.TO (STORAGEVAULT CANADA INC): rel vol 12.4x, close 4.13, 20d +2.2%
+- ITH.TO (INTERNATIONAL TOWER HILL MINES ): rel vol 11.52x, close 1.7, 20d +5.6%
+- SPB.TO (SUPERIOR PLUS CORP.): rel vol 10.96x, close 5.21, 20d -0.4%
+- TSND.TO (TERRASCEND CORP): rel vol 10.79x, close 0.41, 20d -4.7%
+- AP-UN.TO (ALLIED PROPERTIES REAL ESTATE I): rel vol 10.63x, close 4.06, 20d +1.0%
+- TRZ.TO (TRANSAT AT INC): rel vol 9.13x, close 1.22, 20d -31.1%
+- LAC.TO (LITHIUM AMERICAS CORP): rel vol 8.16x, close 1.49, 20d -16.3%
+- FSZ.TO (FIERA CAPITAL CORP): rel vol 8.07x, close 2.69, 20d +26.9%
+- OCG.TO (OUTCROP SILVER & GOLD CORPORATI): rel vol 7.31x, close 0.165, 20d -8.3%
 
 ## TSX: top gainers in latest intraday pass
 
