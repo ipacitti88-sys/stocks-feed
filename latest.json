@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T08:01-07:00",
+ "generated": "2026-12-18T08:31-07:00",
  "last_close_day": "2026-12-17",
  "tracked": 749,
  "tracked_by_market": {
@@ -505,109 +505,109 @@
    "added": "2026-10-14"
   }
  ],
- "live_as_of": "2026-12-18T15:05:00+00:00",
+ "live_as_of": "2026-12-18T15:35:00+00:00",
  "rising": [
   {
    "ticker": "FSZ.TO",
    "name": "FIERA CAPITAL CORP",
-   "as_of": "2026-12-18T15:05:00+00:00",
-   "last": 2.26,
-   "pct_day": 11.88,
-   "pct_30m": 8.65,
-   "volume_pace": 7.79,
-   "rising": true,
-   "rising_since": "2026-12-18T14:45:00+00:00"
-  },
-  {
-   "ticker": "CCDS.V",
-   "name": "CARRIER CONNECT DATA SOLUTIONS ",
-   "as_of": "2026-12-18T14:50:00+00:00",
-   "last": 1.45,
-   "pct_day": 7.41,
-   "pct_30m": 5.07,
-   "volume_pace": 9.47,
-   "rising": true,
-   "rising_since": "2026-12-18T14:50:00+00:00"
-  },
-  {
-   "ticker": "CEMX.TO",
-   "name": "CEMATRIX",
-   "as_of": "2026-12-18T14:55:00+00:00",
-   "last": 0.45,
-   "pct_day": 5.88,
-   "pct_30m": 2.27,
-   "volume_pace": 8.17,
+   "as_of": "2026-12-18T15:30:00+00:00",
+   "last": 2.3,
+   "pct_day": 13.86,
+   "pct_30m": 2.22,
+   "volume_pace": 7.35,
    "rising": true,
    "rising_since": "2026-12-18T14:45:00+00:00"
   },
   {
    "ticker": "XNDU.TO",
    "name": "XANADU QUANTUM TECHNOLOGIES LIM",
-   "as_of": "2026-12-18T15:05:00+00:00",
-   "last": 5.08,
-   "pct_day": 5.83,
-   "pct_30m": 1.8,
-   "volume_pace": 5.14,
+   "as_of": "2026-12-18T15:35:00+00:00",
+   "last": 5.27,
+   "pct_day": 9.79,
+   "pct_30m": 3.33,
+   "volume_pace": 3.82,
    "rising": true,
-   "rising_since": "2026-12-18T14:50:00+00:00"
-  },
-  {
-   "ticker": "WPG.V",
-   "name": "WEST POINT GOLD CORP",
-   "as_of": "2026-12-18T15:00:00+00:00",
-   "last": 0.79,
-   "pct_day": 5.33,
-   "pct_30m": 6.76,
-   "volume_pace": 1.81,
-   "rising": true,
-   "rising_since": "2026-12-18T15:00:00+00:00"
+   "rising_since": "2026-12-18T15:25:00+00:00"
   },
   {
    "ticker": "NEXM.V",
    "name": "NEXMETALS MINING CORP",
-   "as_of": "2026-12-18T15:00:00+00:00",
-   "last": 0.9,
-   "pct_day": 4.65,
-   "pct_30m": 5.88,
-   "volume_pace": 7.42,
+   "as_of": "2026-12-18T15:35:00+00:00",
+   "last": 0.93,
+   "pct_day": 8.14,
+   "pct_30m": 4.49,
+   "volume_pace": 15.53,
    "rising": true,
    "rising_since": "2026-12-18T15:00:00+00:00"
   },
   {
+   "ticker": "OGI.TO",
+   "name": "ORGANIGRAM GLOBAL INC",
+   "as_of": "2026-12-18T15:25:00+00:00",
+   "last": 0.865,
+   "pct_day": 6.79,
+   "pct_30m": 2.98,
+   "volume_pace": 2.51,
+   "rising": true,
+   "rising_since": "2026-12-18T15:20:00+00:00"
+  },
+  {
    "ticker": "HIVE.TO",
    "name": "HIVE DIGITAL TECHNOLOGIES LTD",
-   "as_of": "2026-12-18T15:00:00+00:00",
-   "last": 2.195,
-   "pct_day": 4.03,
-   "pct_30m": 8.13,
-   "volume_pace": 3.83,
+   "as_of": "2026-12-18T15:35:00+00:00",
+   "last": 2.25,
+   "pct_day": 6.64,
+   "pct_30m": 2.04,
+   "volume_pace": 3.24,
    "rising": true,
    "rising_since": "2026-12-18T14:50:00+00:00"
   },
   {
-   "ticker": "QTRH.TO",
-   "name": "QUARTERHILL INC",
-   "as_of": "2026-12-18T15:05:00+00:00",
-   "last": 2.4,
-   "pct_day": 3.9,
-   "pct_30m": 0.84,
-   "volume_pace": 3.18,
-   "rising": true,
-   "rising_since": "2026-12-18T14:45:00+00:00"
-  },
-  {
    "ticker": "TLRY.TO",
    "name": "TILRAY BRANDS INC",
-   "as_of": "2026-12-18T15:05:00+00:00",
-   "last": 2.74,
-   "pct_day": 3.01,
-   "pct_30m": 1.11,
-   "volume_pace": 2.69,
+   "as_of": "2026-12-18T15:30:00+00:00",
+   "last": 2.82,
+   "pct_day": 6.02,
+   "pct_30m": 2.92,
+   "volume_pace": 5.12,
    "rising": true,
    "rising_since": "2026-12-18T15:05:00+00:00"
+  },
+  {
+   "ticker": "SALT.V",
+   "name": "ATLAS SALT INC",
+   "as_of": "2026-12-18T15:35:00+00:00",
+   "last": 1.87,
+   "pct_day": 4.47,
+   "pct_30m": 1.63,
+   "volume_pace": 2.62,
+   "rising": true,
+   "rising_since": "2026-12-18T15:20:00+00:00"
+  },
+  {
+   "ticker": "PRL.TO",
+   "name": "PROPEL HOLDINGS INC",
+   "as_of": "2026-12-18T15:30:00+00:00",
+   "last": 30.16,
+   "pct_day": 3.22,
+   "pct_30m": 2.03,
+   "volume_pace": 2.11,
+   "rising": true,
+   "rising_since": "2026-12-18T15:30:00+00:00"
   }
  ],
  "top_gainers_today": [
+  {
+   "ticker": "EXCL.V",
+   "name": "EXCALIBUR METALS CORP",
+   "as_of": "2026-12-18T15:15:00+00:00",
+   "last": 0.065,
+   "pct_day": 30.0,
+   "pct_30m": 0.0,
+   "volume_pace": 0.44,
+   "rising": false,
+   "rising_since": null
+  },
   {
    "ticker": "SPX.V",
    "name": "STELLAR AFRICAGOLD INC",
@@ -615,18 +615,18 @@
    "last": 0.05,
    "pct_day": 25.0,
    "pct_30m": 11.11,
-   "volume_pace": 104.36,
+   "volume_pace": 106.87,
    "rising": false,
    "rising_since": null
   },
   {
-   "ticker": "DMX.V",
-   "name": "DISTRICT METALS CORP",
-   "as_of": "2026-12-18T14:55:00+00:00",
-   "last": 0.3,
-   "pct_day": 13.21,
-   "pct_30m": -4.76,
-   "volume_pace": 6.52,
+   "ticker": "FOXT.V",
+   "name": "FOX TUNGSTEN LTD",
+   "as_of": "2026-12-18T15:30:00+00:00",
+   "last": 0.13,
+   "pct_day": 13.04,
+   "pct_30m": -3.7,
+   "volume_pace": 1.19,
    "rising": false,
    "rising_since": null
   },
@@ -642,13 +642,24 @@
    "rising_since": null
   },
   {
+   "ticker": "DMX.V",
+   "name": "DISTRICT METALS CORP",
+   "as_of": "2026-12-18T15:30:00+00:00",
+   "last": 0.295,
+   "pct_day": 11.32,
+   "pct_30m": -1.67,
+   "volume_pace": 4.51,
+   "rising": false,
+   "rising_since": null
+  },
+  {
    "ticker": "MERG.V",
    "name": "METAL ENERGY CORP",
-   "as_of": "2026-12-18T15:00:00+00:00",
+   "as_of": "2026-12-18T15:15:00+00:00",
    "last": 0.21,
    "pct_day": 10.53,
    "pct_30m": 5.0,
-   "volume_pace": 0.19,
+   "volume_pace": 0.71,
    "rising": false,
    "rising_since": null
   },
@@ -664,13 +675,13 @@
    "rising_since": null
   },
   {
-   "ticker": "MRVL.V",
-   "name": "MARVEL BIOSCIENCES CORP",
-   "as_of": "2026-12-18T14:45:00+00:00",
-   "last": 0.12,
-   "pct_day": 9.09,
-   "pct_30m": 0.0,
-   "volume_pace": 0.0,
+   "ticker": "NSCI.V",
+   "name": "NANALYSIS SCIENTIFIC CORP",
+   "as_of": "2026-12-18T15:10:00+00:00",
+   "last": 0.175,
+   "pct_day": 9.37,
+   "pct_30m": 6.06,
+   "volume_pace": 3.04,
    "rising": false,
    "rising_since": null
   },
@@ -686,33 +697,11 @@
    "rising_since": null
   },
   {
-   "ticker": "FUU.V",
-   "name": "F3 URANIUM CORP",
-   "as_of": "2026-12-18T15:00:00+00:00",
-   "last": 0.07,
-   "pct_day": 7.69,
-   "pct_30m": 7.69,
-   "volume_pace": 1.88,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "CCDS.V",
-   "name": "CARRIER CONNECT DATA SOLUTIONS ",
+   "ticker": "RSMX.V",
+   "name": "REGENCY SILVER CORP",
    "as_of": "2026-12-18T14:50:00+00:00",
-   "last": 1.45,
-   "pct_day": 7.41,
-   "pct_30m": 5.07,
-   "volume_pace": 9.47,
-   "rising": true,
-   "rising_since": "2026-12-18T14:50:00+00:00"
-  },
-  {
-   "ticker": "RW.V",
-   "name": "RENOWORKS SOFTWARE INC.",
-   "as_of": "2026-12-18T14:35:00+00:00",
-   "last": 0.15,
-   "pct_day": 7.14,
+   "last": 0.065,
+   "pct_day": 8.33,
    "pct_30m": 0.0,
    "volume_pace": 0.0,
    "rising": false,
@@ -721,24 +710,57 @@
   {
    "ticker": "FSZ.TO",
    "name": "FIERA CAPITAL CORP",
-   "as_of": "2026-12-18T15:05:00+00:00",
-   "last": 2.26,
-   "pct_day": 11.88,
-   "pct_30m": 8.65,
-   "volume_pace": 7.79,
+   "as_of": "2026-12-18T15:30:00+00:00",
+   "last": 2.3,
+   "pct_day": 13.86,
+   "pct_30m": 2.22,
+   "volume_pace": 7.35,
    "rising": true,
    "rising_since": "2026-12-18T14:45:00+00:00"
   },
   {
    "ticker": "ARN.TO",
    "name": "ASARIAN ENERGY LIMITED",
-   "as_of": "2026-12-18T14:55:00+00:00",
+   "as_of": "2026-12-18T15:30:00+00:00",
    "last": 0.385,
    "pct_day": 10.0,
-   "pct_30m": 6.94,
-   "volume_pace": 0.1,
+   "pct_30m": 0.0,
+   "volume_pace": 0.65,
    "rising": false,
    "rising_since": null
+  },
+  {
+   "ticker": "XNDU.TO",
+   "name": "XANADU QUANTUM TECHNOLOGIES LIM",
+   "as_of": "2026-12-18T15:35:00+00:00",
+   "last": 5.27,
+   "pct_day": 9.79,
+   "pct_30m": 3.33,
+   "volume_pace": 3.82,
+   "rising": true,
+   "rising_since": "2026-12-18T15:25:00+00:00"
+  },
+  {
+   "ticker": "DND.TO",
+   "name": "DYE AND DURHAM LIMITED",
+   "as_of": "2026-12-18T15:30:00+00:00",
+   "last": 1.315,
+   "pct_day": 7.79,
+   "pct_30m": 1.54,
+   "volume_pace": 1.15,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "OGI.TO",
+   "name": "ORGANIGRAM GLOBAL INC",
+   "as_of": "2026-12-18T15:25:00+00:00",
+   "last": 0.865,
+   "pct_day": 6.79,
+   "pct_30m": 2.98,
+   "volume_pace": 2.51,
+   "rising": true,
+   "rising_since": "2026-12-18T15:20:00+00:00"
   },
   {
    "ticker": "AVCN.TO",
@@ -752,79 +774,46 @@
    "rising_since": null
   },
   {
-   "ticker": "DND.TO",
-   "name": "DYE AND DURHAM LIMITED",
-   "as_of": "2026-12-18T15:05:00+00:00",
-   "last": 1.295,
-   "pct_day": 6.15,
-   "pct_30m": 4.44,
-   "volume_pace": 1.32,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "CEMX.TO",
-   "name": "CEMATRIX",
-   "as_of": "2026-12-18T14:55:00+00:00",
-   "last": 0.45,
-   "pct_day": 5.88,
-   "pct_30m": 2.27,
-   "volume_pace": 8.17,
-   "rising": true,
-   "rising_since": "2026-12-18T14:45:00+00:00"
-  },
-  {
-   "ticker": "XNDU.TO",
-   "name": "XANADU QUANTUM TECHNOLOGIES LIM",
-   "as_of": "2026-12-18T15:05:00+00:00",
-   "last": 5.08,
-   "pct_day": 5.83,
-   "pct_30m": 1.8,
-   "volume_pace": 5.14,
+   "ticker": "HIVE.TO",
+   "name": "HIVE DIGITAL TECHNOLOGIES LTD",
+   "as_of": "2026-12-18T15:35:00+00:00",
+   "last": 2.25,
+   "pct_day": 6.64,
+   "pct_30m": 2.04,
+   "volume_pace": 3.24,
    "rising": true,
    "rising_since": "2026-12-18T14:50:00+00:00"
   },
   {
+   "ticker": "TLRY.TO",
+   "name": "TILRAY BRANDS INC",
+   "as_of": "2026-12-18T15:30:00+00:00",
+   "last": 2.82,
+   "pct_day": 6.02,
+   "pct_30m": 2.92,
+   "volume_pace": 5.12,
+   "rising": true,
+   "rising_since": "2026-12-18T15:05:00+00:00"
+  },
+  {
+   "ticker": "CEMX.TO",
+   "name": "CEMATRIX",
+   "as_of": "2026-12-18T15:35:00+00:00",
+   "last": 0.45,
+   "pct_day": 5.88,
+   "pct_30m": 0.0,
+   "volume_pace": 3.99,
+   "rising": false,
+   "rising_since": null
+  },
+  {
    "ticker": "ELVA.TO",
    "name": "ELECTROVAYA INC",
-   "as_of": "2026-12-18T15:00:00+00:00",
+   "as_of": "2026-12-18T15:30:00+00:00",
    "last": 5.37,
    "pct_day": 5.5,
-   "pct_30m": 5.5,
-   "volume_pace": 0.94,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "NPK.TO",
-   "name": "VERDE AGRITECH LTD",
-   "as_of": "2026-12-18T14:45:00+00:00",
-   "last": 0.405,
-   "pct_day": 5.19,
-   "pct_30m": 5.19,
-   "volume_pace": 7.75,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "OGI.TO",
-   "name": "ORGANIGRAM GLOBAL INC",
-   "as_of": "2026-12-18T15:00:00+00:00",
-   "last": 0.85,
-   "pct_day": 4.94,
-   "pct_30m": 1.19,
-   "volume_pace": 0.59,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "BYL.TO",
-   "name": "BAYLIN TECHNOLOGIES INC",
-   "as_of": "2026-12-18T14:45:00+00:00",
-   "last": 0.115,
-   "pct_day": 4.55,
-   "pct_30m": -4.17,
-   "volume_pace": 1.69,
+   "pct_30m": 0.0,
+   "volume_pace": 0.68,
    "rising": false,
    "rising_since": null
   }
@@ -1428,9 +1417,9 @@
    "ma200": 914.23,
    "above_ma200": false,
    "live": {
-    "as_of": "2026-12-18T15:05:00+00:00",
-    "last": 747.7,
-    "pct_day": -0.13
+    "as_of": "2026-12-18T15:35:00+00:00",
+    "last": 748.83,
+    "pct_day": 0.02
    }
   },
   "^GSPTSE": {
@@ -2031,9 +2020,9 @@
    "ma200": 34909.35,
    "above_ma200": false,
    "live": {
-    "as_of": "2026-12-18T15:05:00+00:00",
-    "last": 34676.36,
-    "pct_day": 0.42
+    "as_of": "2026-12-18T15:35:00+00:00",
+    "last": 34778.79,
+    "pct_day": 0.72
    }
   }
  },
