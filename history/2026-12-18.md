@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-18T13:31-07:00
+# Stock feed — 2026-12-18T14:01-07:00
 
-Tracking 749 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-17. Intraday data as of: 2026-12-18T20:35:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 749 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-17. Intraday data as of: 2026-12-18T21:00:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 748.66 on 2026-12-17 (day +2.5%, month +0.7%, year -20.0%, downtrend); live +0.9% at 20:35
-Market: S&P/TSX Composite 34,530.09 on 2026-12-17 (day +0.8%, month -0.1%, year +10.4%, downtrend); live +1.1% at 20:35
+Market: S&P/TSX Venture Composite 748.66 on 2026-12-17 (day +2.5%, month +0.7%, year -20.0%, downtrend); live +0.4% at 21:00
+Market: S&P/TSX Composite 34,530.09 on 2026-12-17 (day +0.8%, month -0.1%, year +10.4%, downtrend); live +0.8% at 21:00
 
 # TSX Venture
 
@@ -36,12 +36,11 @@ Market: S&P/TSX Composite 34,530.09 on 2026-12-17 (day +0.8%, month -0.1%, year 
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- SALT.V (ATLAS SALT INC): +14.0% today at 2.04, last 30m +0.7%, volume pace 6.34x, rising since 2026-12-18T20:25:00+00:00
-- BBB.V (BRIXTON METALS CORPORATION): +11.9% today at 0.375, last 30m +7.1%, volume pace 2.01x, rising since 2026-12-18T19:35:00+00:00
-- CDPR.V (CERRO DE PASCO RESOURCES INC): +10.4% today at 0.53, last 30m +3.9%, volume pace 2.4x, rising since 2026-12-18T19:50:00+00:00
+- CAPT.V (CAPITAN SILVER CORP): +15.6% today at 2.44, last 30m +13.0%, volume pace 5.35x, rising since 2026-12-18T20:40:00+00:00
+- BPAG.V (BP SILVER CORP): +10.4% today at 0.85, last 30m +10.4%, volume pace 10.67x, rising since 2026-12-18T20:40:00+00:00
+- SM.V (SIERRA MADRE GOLD AND SILVER LT): +8.8% today at 1.23, last 30m +1.6%, volume pace 2.0x, rising since 2026-12-18T20:55:00+00:00
+- GSI.V (GATEKEEPER SYSTEMS INC): +4.3% today at 1.71, last 30m +1.2%, volume pace 1.97x, rising since 2026-12-18T20:15:00+00:00
 - SERV.V (ELEVATE SERVICE GROUP INC): +4.2% today at 2.5, last 30m +2.0%, volume pace 2.44x, rising since 2026-12-18T19:50:00+00:00
-- SASK.V (ATHA ENERGY CORP): +3.8% today at 0.83, last 30m +0.6%, volume pace 1.94x, rising since 2026-12-18T20:30:00+00:00
-- GSI.V (GATEKEEPER SYSTEMS INC): +3.0% today at 1.69, last 30m +0.6%, volume pace 1.78x, rising since 2026-12-18T20:15:00+00:00
 
 ## TSX Venture: top by relative volume at last close
 
@@ -59,15 +58,15 @@ Market: S&P/TSX Composite 34,530.09 on 2026-12-17 (day +0.8%, month -0.1%, year 
 ## TSX Venture: top gainers in latest intraday pass
 
 - EXCL.V (EXCALIBUR METALS CORP): +30.0% at 0.065, volume pace 0.44x
-- MKA.V (MKANGO MAGNETIC MATERIALS LIMIT): +29.8% at 0.61, volume pace 2.1x
-- MERG.V (METAL ENERGY CORP): +26.3% at 0.24, volume pace 1.79x
+- MERG.V (METAL ENERGY CORP): +26.3% at 0.24, volume pace 2.71x
 - RSMX.V (REGENCY SILVER CORP): +25.0% at 0.075, volume pace 1.62x
 - MMM.V (MINCO CAPITAL CORP): +25.0% at 0.1, volume pace 0.0x
-- SPX.V (STELLAR AFRICAGOLD INC): +25.0% at 0.05, volume pace 10.44x
-- USCU.V (US COPPER CORP): +18.2% at 0.065, volume pace 0.2x
+- SPX.V (STELLAR AFRICAGOLD INC): +25.0% at 0.05, volume pace 10.74x
+- USCU.V (US COPPER CORP): +18.2% at 0.065, volume pace 0.17x
 - CPI.V (CARLTON PRECIOUS INC): +18.2% at 0.13, volume pace 7.84x
-- B.V (BCM RESOURCES CORPORATION): +17.2% at 0.17, volume pace 3.56x
-- VUL.V (VULCAN MINERALS INC): +15.9% at 0.51, volume pace 5.95x
+- FOXT.V (FOX TUNGSTEN LTD): +17.4% at 0.135, volume pace 0.2x
+- OCI.V (ORECAP INVEST CORP): +16.1% at 0.18, volume pace 6.07x
+- VUL.V (VULCAN MINERALS INC): +15.9% at 0.51, volume pace 6.01x
 
 # TSX
 
@@ -94,9 +93,7 @@ Market: S&P/TSX Composite 34,530.09 on 2026-12-17 (day +0.8%, month -0.1%, year 
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- CDR.TO (CONDOR ENERGIES INC): +8.6% today at 3.4, last 30m +0.3%, volume pace 4.68x, rising since 2026-12-18T20:25:00+00:00
-- FAR.TO (FORACO INTERNATIONAL SA): +4.3% today at 2.42, last 30m +1.3%, volume pace 1.53x, rising since 2026-12-18T19:40:00+00:00
-- DML.TO (DENISON MINES CORP.): +4.0% today at 2.975, last 30m +0.8%, volume pace 1.5x, rising since 2026-12-18T20:25:00+00:00
+- OGI.TO (ORGANIGRAM GLOBAL INC): +3.7% today at 0.84, last 30m +3.7%, volume pace 2.93x, rising since 2026-12-18T21:00:00+00:00
 
 ## TSX: top by relative volume at last close
 
@@ -113,13 +110,13 @@ Market: S&P/TSX Composite 34,530.09 on 2026-12-17 (day +0.8%, month -0.1%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- FSZ.TO (FIERA CAPITAL CORP): +34.4% at 2.715, volume pace 7.34x
-- XNDU.TO (XANADU QUANTUM TECHNOLOGIES LIM): +14.6% at 5.5, volume pace 6.25x
-- DND.TO (DYE AND DURHAM LIMITED): +9.8% at 1.34, volume pace 0.79x
-- COPR.TO (COPPERNICO METALS INC): +9.1% at 0.24, volume pace 0.63x
-- BYL.TO (BAYLIN TECHNOLOGIES INC): +9.1% at 0.12, volume pace 14.74x
-- CDR.TO (CONDOR ENERGIES INC): +8.6% at 3.4, volume pace 4.68x
-- ARN.TO (ASARIAN ENERGY LIMITED): +8.6% at 0.38, volume pace 0.96x
-- GRID.TO (TANTALUS SYSTEMS HOLDINGS INC): +8.2% at 4.62, volume pace 0.69x
-- HIVE.TO (HIVE DIGITAL TECHNOLOGIES LTD): +7.8% at 2.275, volume pace 1.41x
-- ELVA.TO (ELECTROVAYA INC): +7.7% at 5.48, volume pace 1.1x
+- FSZ.TO (FIERA CAPITAL CORP): +33.7% at 2.7, volume pace 7.98x
+- XNDU.TO (XANADU QUANTUM TECHNOLOGIES LIM): +12.9% at 5.42, volume pace 6.1x
+- AMAP.TO (AMAPA MINERALS HOLDINGS INC): +11.2% at 0.89, volume pace 0.14x
+- DND.TO (DYE AND DURHAM LIMITED): +10.7% at 1.35, volume pace 0.78x
+- ELVA.TO (ELECTROVAYA INC): +9.8% at 5.59, volume pace 1.34x
+- URE.TO (UR-ENERGY INC.): +9.7% at 0.625, volume pace 1.3x
+- COPR.TO (COPPERNICO METALS INC): +9.1% at 0.24, volume pace 0.92x
+- NICU.TO (MAGNA MINING INC): +8.3% at 1.44, volume pace 1.37x
+- IFA.TO (IFABRIC CORP): +8.3% at 3.67, volume pace 1.01x
+- GRID.TO (TANTALUS SYSTEMS HOLDINGS INC): +8.2% at 4.62, volume pace 0.74x

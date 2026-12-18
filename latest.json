@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T13:31-07:00",
+ "generated": "2026-12-18T14:01-07:00",
  "last_close_day": "2026-12-17",
  "tracked": 749,
  "tracked_by_market": {
@@ -505,62 +505,51 @@
    "added": "2026-10-14"
   }
  ],
- "live_as_of": "2026-12-18T20:35:00+00:00",
+ "live_as_of": "2026-12-18T21:00:00+00:00",
  "rising": [
   {
-   "ticker": "SALT.V",
-   "name": "ATLAS SALT INC",
-   "as_of": "2026-12-18T20:30:00+00:00",
-   "last": 2.04,
-   "pct_day": 13.97,
-   "pct_30m": 0.74,
-   "volume_pace": 6.34,
+   "ticker": "CAPT.V",
+   "name": "CAPITAN SILVER CORP",
+   "as_of": "2026-12-18T21:00:00+00:00",
+   "last": 2.44,
+   "pct_day": 15.64,
+   "pct_30m": 12.96,
+   "volume_pace": 5.35,
    "rising": true,
-   "rising_since": "2026-12-18T20:25:00+00:00"
+   "rising_since": "2026-12-18T20:40:00+00:00"
   },
   {
-   "ticker": "BBB.V",
-   "name": "BRIXTON METALS CORPORATION",
-   "as_of": "2026-12-18T19:35:00+00:00",
-   "last": 0.375,
-   "pct_day": 11.94,
-   "pct_30m": 7.14,
-   "volume_pace": 2.01,
+   "ticker": "BPAG.V",
+   "name": "BP SILVER CORP",
+   "as_of": "2026-12-18T21:00:00+00:00",
+   "last": 0.85,
+   "pct_day": 10.39,
+   "pct_30m": 10.39,
+   "volume_pace": 10.67,
    "rising": true,
-   "rising_since": "2026-12-18T19:35:00+00:00"
+   "rising_since": "2026-12-18T20:40:00+00:00"
   },
   {
-   "ticker": "CDPR.V",
-   "name": "CERRO DE PASCO RESOURCES INC",
-   "as_of": "2026-12-18T20:30:00+00:00",
-   "last": 0.53,
-   "pct_day": 10.42,
-   "pct_30m": 3.92,
-   "volume_pace": 2.4,
+   "ticker": "SM.V",
+   "name": "SIERRA MADRE GOLD AND SILVER LT",
+   "as_of": "2026-12-18T21:00:00+00:00",
+   "last": 1.23,
+   "pct_day": 8.85,
+   "pct_30m": 1.65,
+   "volume_pace": 2.0,
    "rising": true,
-   "rising_since": "2026-12-18T19:50:00+00:00"
+   "rising_since": "2026-12-18T20:55:00+00:00"
   },
   {
-   "ticker": "CDR.TO",
-   "name": "CONDOR ENERGIES INC",
-   "as_of": "2026-12-18T20:30:00+00:00",
-   "last": 3.4,
-   "pct_day": 8.63,
-   "pct_30m": 0.29,
-   "volume_pace": 4.68,
+   "ticker": "GSI.V",
+   "name": "GATEKEEPER SYSTEMS INC",
+   "as_of": "2026-12-18T21:00:00+00:00",
+   "last": 1.71,
+   "pct_day": 4.27,
+   "pct_30m": 1.18,
+   "volume_pace": 1.97,
    "rising": true,
-   "rising_since": "2026-12-18T20:25:00+00:00"
-  },
-  {
-   "ticker": "FAR.TO",
-   "name": "FORACO INTERNATIONAL SA",
-   "as_of": "2026-12-18T20:25:00+00:00",
-   "last": 2.42,
-   "pct_day": 4.31,
-   "pct_30m": 1.26,
-   "volume_pace": 1.53,
-   "rising": true,
-   "rising_since": "2026-12-18T19:40:00+00:00"
+   "rising_since": "2026-12-18T20:15:00+00:00"
   },
   {
    "ticker": "SERV.V",
@@ -574,37 +563,15 @@
    "rising_since": "2026-12-18T19:50:00+00:00"
   },
   {
-   "ticker": "DML.TO",
-   "name": "DENISON MINES CORP.",
-   "as_of": "2026-12-18T20:35:00+00:00",
-   "last": 2.975,
-   "pct_day": 4.02,
-   "pct_30m": 0.85,
-   "volume_pace": 1.5,
+   "ticker": "OGI.TO",
+   "name": "ORGANIGRAM GLOBAL INC",
+   "as_of": "2026-12-18T21:00:00+00:00",
+   "last": 0.84,
+   "pct_day": 3.7,
+   "pct_30m": 3.7,
+   "volume_pace": 2.93,
    "rising": true,
-   "rising_since": "2026-12-18T20:25:00+00:00"
-  },
-  {
-   "ticker": "SASK.V",
-   "name": "ATHA ENERGY CORP",
-   "as_of": "2026-12-18T20:30:00+00:00",
-   "last": 0.83,
-   "pct_day": 3.75,
-   "pct_30m": 0.61,
-   "volume_pace": 1.94,
-   "rising": true,
-   "rising_since": "2026-12-18T20:30:00+00:00"
-  },
-  {
-   "ticker": "GSI.V",
-   "name": "GATEKEEPER SYSTEMS INC",
-   "as_of": "2026-12-18T20:30:00+00:00",
-   "last": 1.69,
-   "pct_day": 3.05,
-   "pct_30m": 0.6,
-   "volume_pace": 1.78,
-   "rising": true,
-   "rising_since": "2026-12-18T20:15:00+00:00"
+   "rising_since": "2026-12-18T21:00:00+00:00"
   }
  ],
  "top_gainers_today": [
@@ -620,24 +587,13 @@
    "rising_since": null
   },
   {
-   "ticker": "MKA.V",
-   "name": "MKANGO MAGNETIC MATERIALS LIMIT",
-   "as_of": "2026-12-18T18:05:00+00:00",
-   "last": 0.61,
-   "pct_day": 29.79,
-   "pct_30m": 34.07,
-   "volume_pace": 2.1,
-   "rising": false,
-   "rising_since": null
-  },
-  {
    "ticker": "MERG.V",
    "name": "METAL ENERGY CORP",
-   "as_of": "2026-12-18T20:25:00+00:00",
+   "as_of": "2026-12-18T20:55:00+00:00",
    "last": 0.24,
    "pct_day": 26.32,
-   "pct_30m": 2.13,
-   "volume_pace": 1.79,
+   "pct_30m": 0.0,
+   "volume_pace": 2.71,
    "rising": false,
    "rising_since": null
   },
@@ -670,18 +626,18 @@
    "last": 0.05,
    "pct_day": 25.0,
    "pct_30m": 0.0,
-   "volume_pace": 10.44,
+   "volume_pace": 10.74,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "USCU.V",
    "name": "US COPPER CORP",
-   "as_of": "2026-12-18T18:45:00+00:00",
+   "as_of": "2026-12-18T20:55:00+00:00",
    "last": 0.065,
    "pct_day": 18.18,
-   "pct_30m": 8.33,
-   "volume_pace": 0.2,
+   "pct_30m": 0.0,
+   "volume_pace": 0.17,
    "rising": false,
    "rising_since": null
   },
@@ -697,134 +653,145 @@
    "rising_since": null
   },
   {
-   "ticker": "B.V",
-   "name": "BCM RESOURCES CORPORATION",
-   "as_of": "2026-12-18T20:30:00+00:00",
-   "last": 0.17,
-   "pct_day": 17.24,
-   "pct_30m": 3.03,
-   "volume_pace": 3.56,
+   "ticker": "FOXT.V",
+   "name": "FOX TUNGSTEN LTD",
+   "as_of": "2026-12-18T21:00:00+00:00",
+   "last": 0.135,
+   "pct_day": 17.39,
+   "pct_30m": 3.85,
+   "volume_pace": 0.2,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "OCI.V",
+   "name": "ORECAP INVEST CORP",
+   "as_of": "2026-12-18T21:00:00+00:00",
+   "last": 0.18,
+   "pct_day": 16.13,
+   "pct_30m": 5.88,
+   "volume_pace": 6.07,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "VUL.V",
    "name": "VULCAN MINERALS INC",
-   "as_of": "2026-12-18T20:00:00+00:00",
+   "as_of": "2026-12-18T20:45:00+00:00",
    "last": 0.51,
    "pct_day": 15.91,
-   "pct_30m": -1.92,
-   "volume_pace": 5.95,
+   "pct_30m": 0.0,
+   "volume_pace": 6.01,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "FSZ.TO",
    "name": "FIERA CAPITAL CORP",
-   "as_of": "2026-12-18T20:30:00+00:00",
-   "last": 2.715,
-   "pct_day": 34.41,
-   "pct_30m": -1.99,
-   "volume_pace": 7.34,
+   "as_of": "2026-12-18T21:00:00+00:00",
+   "last": 2.7,
+   "pct_day": 33.66,
+   "pct_30m": -0.55,
+   "volume_pace": 7.98,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "XNDU.TO",
    "name": "XANADU QUANTUM TECHNOLOGIES LIM",
-   "as_of": "2026-12-18T20:30:00+00:00",
-   "last": 5.5,
-   "pct_day": 14.58,
-   "pct_30m": -0.54,
-   "volume_pace": 6.25,
+   "as_of": "2026-12-18T21:00:00+00:00",
+   "last": 5.42,
+   "pct_day": 12.92,
+   "pct_30m": -1.45,
+   "volume_pace": 6.1,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "AMAP.TO",
+   "name": "AMAPA MINERALS HOLDINGS INC",
+   "as_of": "2026-12-18T21:00:00+00:00",
+   "last": 0.89,
+   "pct_day": 11.25,
+   "pct_30m": 5.95,
+   "volume_pace": 0.14,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "DND.TO",
    "name": "DYE AND DURHAM LIMITED",
-   "as_of": "2026-12-18T20:35:00+00:00",
-   "last": 1.34,
-   "pct_day": 9.84,
-   "pct_30m": 0.0,
-   "volume_pace": 0.79,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "COPR.TO",
-   "name": "COPPERNICO METALS INC",
-   "as_of": "2026-12-18T20:15:00+00:00",
-   "last": 0.24,
-   "pct_day": 9.09,
-   "pct_30m": 2.13,
-   "volume_pace": 0.63,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "BYL.TO",
-   "name": "BAYLIN TECHNOLOGIES INC",
-   "as_of": "2026-12-18T20:15:00+00:00",
-   "last": 0.12,
-   "pct_day": 9.09,
-   "pct_30m": 4.35,
-   "volume_pace": 14.74,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "CDR.TO",
-   "name": "CONDOR ENERGIES INC",
-   "as_of": "2026-12-18T20:30:00+00:00",
-   "last": 3.4,
-   "pct_day": 8.63,
-   "pct_30m": 0.29,
-   "volume_pace": 4.68,
-   "rising": true,
-   "rising_since": "2026-12-18T20:25:00+00:00"
-  },
-  {
-   "ticker": "ARN.TO",
-   "name": "ASARIAN ENERGY LIMITED",
-   "as_of": "2026-12-18T20:25:00+00:00",
-   "last": 0.38,
-   "pct_day": 8.57,
-   "pct_30m": 1.33,
-   "volume_pace": 0.96,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "GRID.TO",
-   "name": "TANTALUS SYSTEMS HOLDINGS INC",
-   "as_of": "2026-12-18T20:30:00+00:00",
-   "last": 4.62,
-   "pct_day": 8.2,
-   "pct_30m": -0.43,
-   "volume_pace": 0.69,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "HIVE.TO",
-   "name": "HIVE DIGITAL TECHNOLOGIES LTD",
-   "as_of": "2026-12-18T20:35:00+00:00",
-   "last": 2.275,
-   "pct_day": 7.82,
-   "pct_30m": -0.44,
-   "volume_pace": 1.41,
+   "as_of": "2026-12-18T21:00:00+00:00",
+   "last": 1.35,
+   "pct_day": 10.66,
+   "pct_30m": 0.75,
+   "volume_pace": 0.78,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "ELVA.TO",
    "name": "ELECTROVAYA INC",
-   "as_of": "2026-12-18T20:30:00+00:00",
-   "last": 5.48,
-   "pct_day": 7.66,
-   "pct_30m": 0.18,
-   "volume_pace": 1.1,
+   "as_of": "2026-12-18T21:00:00+00:00",
+   "last": 5.59,
+   "pct_day": 9.82,
+   "pct_30m": 2.01,
+   "volume_pace": 1.34,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "URE.TO",
+   "name": "UR-ENERGY INC.",
+   "as_of": "2026-12-18T21:00:00+00:00",
+   "last": 0.625,
+   "pct_day": 9.65,
+   "pct_30m": 2.46,
+   "volume_pace": 1.3,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "COPR.TO",
+   "name": "COPPERNICO METALS INC",
+   "as_of": "2026-12-18T21:00:00+00:00",
+   "last": 0.24,
+   "pct_day": 9.09,
+   "pct_30m": 0.0,
+   "volume_pace": 0.92,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "NICU.TO",
+   "name": "MAGNA MINING INC",
+   "as_of": "2026-12-18T21:00:00+00:00",
+   "last": 1.44,
+   "pct_day": 8.27,
+   "pct_30m": 2.13,
+   "volume_pace": 1.37,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "IFA.TO",
+   "name": "IFABRIC CORP",
+   "as_of": "2026-12-18T20:50:00+00:00",
+   "last": 3.67,
+   "pct_day": 8.26,
+   "pct_30m": 1.38,
+   "volume_pace": 1.01,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "GRID.TO",
+   "name": "TANTALUS SYSTEMS HOLDINGS INC",
+   "as_of": "2026-12-18T21:00:00+00:00",
+   "last": 4.62,
+   "pct_day": 8.2,
+   "pct_30m": 0.0,
+   "volume_pace": 0.74,
    "rising": false,
    "rising_since": null
   }
@@ -1428,9 +1395,9 @@
    "ma200": 914.23,
    "above_ma200": false,
    "live": {
-    "as_of": "2026-12-18T20:35:00+00:00",
-    "last": 755.26,
-    "pct_day": 0.88
+    "as_of": "2026-12-18T21:00:00+00:00",
+    "last": 751.6,
+    "pct_day": 0.39
    }
   },
   "^GSPTSE": {
@@ -2031,9 +1998,9 @@
    "ma200": 34909.35,
    "above_ma200": false,
    "live": {
-    "as_of": "2026-12-18T20:35:00+00:00",
-    "last": 34927.47,
-    "pct_day": 1.15
+    "as_of": "2026-12-18T21:00:00+00:00",
+    "last": 34794.91,
+    "pct_day": 0.77
    }
   }
  },
