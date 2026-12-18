@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-18T09:01-07:00
+# Stock feed — 2026-12-18T09:31-07:00
 
-Tracking 749 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-17. Intraday data as of: 2026-12-18T16:05:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 749 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-17. Intraday data as of: 2026-12-18T16:35:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 748.66 on 2026-12-17 (day +2.5%, month +0.7%, year -20.0%, downtrend); live -0.3% at 16:05
-Market: S&P/TSX Composite 34,530.09 on 2026-12-17 (day +0.8%, month -0.1%, year +10.4%, downtrend); live +0.9% at 16:05
+Market: S&P/TSX Venture Composite 748.66 on 2026-12-17 (day +2.5%, month +0.7%, year -20.0%, downtrend); live -0.1% at 16:35
+Market: S&P/TSX Composite 34,530.09 on 2026-12-17 (day +0.8%, month -0.1%, year +10.4%, downtrend); live +1.0% at 16:35
 
 # TSX Venture
 
@@ -36,11 +36,13 @@ Market: S&P/TSX Composite 34,530.09 on 2026-12-17 (day +0.8%, month -0.1%, year 
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- NEXM.V (NEXMETALS MINING CORP): +10.5% today at 0.95, last 30m +2.1%, volume pace 22.34x, rising since 2026-12-18T15:00:00+00:00
-- SEI.V (SINTANA ENERGY INC): +6.3% today at 0.335, last 30m +6.3%, volume pace 2.79x, rising since 2026-12-18T15:50:00+00:00
-- SASK.V (ATHA ENERGY CORP): +6.2% today at 0.85, last 30m +1.2%, volume pace 1.79x, rising since 2026-12-18T15:50:00+00:00
-- SALT.V (ATLAS SALT INC): +5.0% today at 1.88, last 30m +0.5%, volume pace 2.97x, rising since 2026-12-18T15:20:00+00:00
-- SSV.V (SOUTHERN SILVER EXPLORATION COR): +4.1% today at 0.38, last 30m +2.7%, volume pace 1.79x, rising since 2026-12-18T15:45:00+00:00
+- DMX.V (DISTRICT METALS CORP): +11.3% today at 0.295, last 30m +1.7%, volume pace 2.64x, rising since 2026-12-18T16:25:00+00:00
+- KFR.V (KINGFISHER METALS CORP): +7.7% today at 1.12, last 30m +7.7%, volume pace 2.54x, rising since 2026-12-18T16:15:00+00:00
+- SALT.V (ATLAS SALT INC): +6.2% today at 1.9, last 30m +1.1%, volume pace 2.35x, rising since 2026-12-18T15:20:00+00:00
+- RDU.V (RADIUS GOLD INC.): +5.8% today at 0.46, last 30m +2.2%, volume pace 1.53x, rising since 2026-12-18T16:35:00+00:00
+- BRM.V (BIOREM INC.): +4.3% today at 4.35, last 30m +1.2%, volume pace 2.11x, rising since 2026-12-18T16:10:00+00:00
+- WPG.V (WEST POINT GOLD CORP): +4.0% today at 0.78, last 30m +2.6%, volume pace 1.58x, rising since 2026-12-18T16:20:00+00:00
+- GSI.V (GATEKEEPER SYSTEMS INC): +3.0% today at 1.69, last 30m +1.2%, volume pace 3.52x, rising since 2026-12-18T16:20:00+00:00
 
 ## TSX Venture: top by relative volume at last close
 
@@ -60,13 +62,13 @@ Market: S&P/TSX Composite 34,530.09 on 2026-12-17 (day +0.8%, month -0.1%, year 
 - EXCL.V (EXCALIBUR METALS CORP): +30.0% at 0.065, volume pace 0.44x
 - MMM.V (MINCO CAPITAL CORP): +25.0% at 0.1, volume pace 0.0x
 - SPX.V (STELLAR AFRICAGOLD INC): +25.0% at 0.05, volume pace 106.87x
-- MERG.V (METAL ENERGY CORP): +23.7% at 0.235, volume pace 2.37x
+- MERG.V (METAL ENERGY CORP): +23.7% at 0.235, volume pace 3.31x
+- JTWO.V (J2 METALS INC): +15.4% at 0.075, volume pace 0.0x
 - FOXT.V (FOX TUNGSTEN LTD): +13.0% at 0.13, volume pace 1.25x
-- FUU.V (F3 URANIUM CORP): +11.5% at 0.0725, volume pace 0.96x
 - MTAU.V (Monteoro Minerals Ltd.): +11.4% at 0.39, volume pace 0.0x
+- DMX.V (DISTRICT METALS CORP): +11.3% at 0.295, volume pace 2.64x
 - NAM.V (NEW AGE METALS INC): +11.1% at 0.1, volume pace 0.0x
 - RW.V (RENOWORKS SOFTWARE INC.): +10.7% at 0.155, volume pace 0.03x
-- NEXM.V (NEXMETALS MINING CORP): +10.5% at 0.95, volume pace 22.34x
 
 # TSX
 
@@ -93,13 +95,8 @@ Market: S&P/TSX Composite 34,530.09 on 2026-12-17 (day +0.8%, month -0.1%, year 
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- FSZ.TO (FIERA CAPITAL CORP): +14.8% today at 2.32, last 30m +0.9%, volume pace 5.78x, rising since 2026-12-18T14:45:00+00:00
-- OGI.TO (ORGANIGRAM GLOBAL INC): +9.3% today at 0.885, last 30m +2.3%, volume pace 2.57x, rising since 2026-12-18T15:20:00+00:00
-- HIVE.TO (HIVE DIGITAL TECHNOLOGIES LTD): +7.6% today at 2.27, last 30m +2.2%, volume pace 2.48x, rising since 2026-12-18T15:55:00+00:00
-- CDR.TO (CONDOR ENERGIES INC): +5.4% today at 3.3, last 30m +3.8%, volume pace 10.79x, rising since 2026-12-18T15:45:00+00:00
-- NICU.TO (MAGNA MINING INC): +5.3% today at 1.4, last 30m +4.9%, volume pace 2.75x, rising since 2026-12-18T16:05:00+00:00
-- PRL.TO (PROPEL HOLDINGS INC): +4.5% today at 30.55, last 30m +1.3%, volume pace 2.26x, rising since 2026-12-18T15:30:00+00:00
-- GLO.TO (GLOBAL ATOMIC CORPORATION): +4.5% today at 0.2925, last 30m +3.5%, volume pace 4.24x, rising since 2026-12-18T15:35:00+00:00
+- FSZ.TO (FIERA CAPITAL CORP): +19.1% today at 2.405, last 30m +3.7%, volume pace 7.64x, rising since 2026-12-18T14:45:00+00:00
+- XNDU.TO (XANADU QUANTUM TECHNOLOGIES LIM): +9.0% today at 5.23, last 30m +4.6%, volume pace 3.1x, rising since 2026-12-18T16:15:00+00:00
 
 ## TSX: top by relative volume at last close
 
@@ -116,13 +113,13 @@ Market: S&P/TSX Composite 34,530.09 on 2026-12-17 (day +0.8%, month -0.1%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- FSZ.TO (FIERA CAPITAL CORP): +14.8% at 2.32, volume pace 5.78x
-- OGI.TO (ORGANIGRAM GLOBAL INC): +9.3% at 0.885, volume pace 2.57x
-- DND.TO (DYE AND DURHAM LIMITED): +7.8% at 1.315, volume pace 0.85x
-- HIVE.TO (HIVE DIGITAL TECHNOLOGIES LTD): +7.6% at 2.27, volume pace 2.48x
-- ARN.TO (ASARIAN ENERGY LIMITED): +7.1% at 0.375, volume pace 0.9x
+- FSZ.TO (FIERA CAPITAL CORP): +19.1% at 2.405, volume pace 7.64x
+- XNDU.TO (XANADU QUANTUM TECHNOLOGIES LIM): +9.0% at 5.23, volume pace 3.1x
+- DND.TO (DYE AND DURHAM LIMITED): +7.8% at 1.315, volume pace 0.68x
+- HIVE.TO (HIVE DIGITAL TECHNOLOGIES LTD): +7.6% at 2.27, volume pace 2.3x
 - AVCN.TO (AVICANNA INC): +6.7% at 0.08, volume pace 0.0x
-- GRID.TO (TANTALUS SYSTEMS HOLDINGS INC): +6.6% at 4.55, volume pace 1.26x
-- ELVA.TO (ELECTROVAYA INC): +5.9% at 5.39, volume pace 0.67x
-- CEMX.TO (CEMATRIX): +5.9% at 0.45, volume pace 2.83x
+- AVL.TO (AVALON ADVANCED MATERIALS INC): +6.3% at 3.39, volume pace 0.64x
+- OGI.TO (ORGANIGRAM GLOBAL INC): +6.2% at 0.86, volume pace 2.2x
+- CEMX.TO (CEMATRIX): +5.9% at 0.45, volume pace 2.45x
 - CFF.TO (CONIFEX TIMBER INC): +5.9% at 0.09, volume pace 0.0x
+- GRID.TO (TANTALUS SYSTEMS HOLDINGS INC): +5.8% at 4.52, volume pace 1.05x
