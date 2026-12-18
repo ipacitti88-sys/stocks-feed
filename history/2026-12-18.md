@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-18T10:01-07:00
+# Stock feed — 2026-12-18T10:31-07:00
 
-Tracking 749 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-17. Intraday data as of: 2026-12-18T17:05:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 749 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-17. Intraday data as of: 2026-12-18T17:35:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 748.66 on 2026-12-17 (day +2.5%, month +0.7%, year -20.0%, downtrend); live +0.5% at 17:05
-Market: S&P/TSX Composite 34,530.09 on 2026-12-17 (day +0.8%, month -0.1%, year +10.4%, downtrend); live +1.0% at 17:05
+Market: S&P/TSX Venture Composite 748.66 on 2026-12-17 (day +2.5%, month +0.7%, year -20.0%, downtrend); live +0.4% at 17:35
+Market: S&P/TSX Composite 34,530.09 on 2026-12-17 (day +0.8%, month -0.1%, year +10.4%, downtrend); live +1.1% at 17:35
 
 # TSX Venture
 
@@ -36,10 +36,9 @@ Market: S&P/TSX Composite 34,530.09 on 2026-12-17 (day +0.8%, month -0.1%, year 
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- DMX.V (DISTRICT METALS CORP): +13.2% today at 0.3, last 30m +2.6%, volume pace 2.58x, rising since 2026-12-18T16:25:00+00:00
-- SALT.V (ATLAS SALT INC): +8.4% today at 1.94, last 30m +2.1%, volume pace 2.21x, rising since 2026-12-18T15:20:00+00:00
-- FRED.V (FREDONIA MINING INC): +5.6% today at 0.47, last 30m +4.4%, volume pace 1.6x, rising since 2026-12-18T17:00:00+00:00
-- BBB.V (BRIXTON METALS CORPORATION): +4.5% today at 0.35, last 30m +2.9%, volume pace 1.83x, rising since 2026-12-18T16:35:00+00:00
+- CCDS.V (CARRIER CONNECT DATA SOLUTIONS ): +5.9% today at 1.43, last 30m +2.1%, volume pace 3.64x, rising since 2026-12-18T17:30:00+00:00
+- ZDC.V (ZEDCOR INC): +5.3% today at 5.51, last 30m +1.7%, volume pace 1.69x, rising since 2026-12-18T17:30:00+00:00
+- CDPR.V (CERRO DE PASCO RESOURCES INC): +5.2% today at 0.505, last 30m +3.1%, volume pace 1.57x, rising since 2026-12-18T16:50:00+00:00
 
 ## TSX Venture: top by relative volume at last close
 
@@ -57,15 +56,15 @@ Market: S&P/TSX Composite 34,530.09 on 2026-12-17 (day +0.8%, month -0.1%, year 
 ## TSX Venture: top gainers in latest intraday pass
 
 - EXCL.V (EXCALIBUR METALS CORP): +30.0% at 0.065, volume pace 0.44x
-- MERG.V (METAL ENERGY CORP): +26.3% at 0.24, volume pace 2.93x
+- MERG.V (METAL ENERGY CORP): +26.3% at 0.24, volume pace 2.87x
 - MMM.V (MINCO CAPITAL CORP): +25.0% at 0.1, volume pace 0.0x
 - SPX.V (STELLAR AFRICAGOLD INC): +25.0% at 0.05, volume pace 120.47x
-- DMX.V (DISTRICT METALS CORP): +13.2% at 0.3, volume pace 2.58x
+- DMX.V (DISTRICT METALS CORP): +13.2% at 0.3, volume pace 1.79x
 - FOXT.V (FOX TUNGSTEN LTD): +13.0% at 0.13, volume pace 1.25x
 - MTAU.V (Monteoro Minerals Ltd.): +11.4% at 0.39, volume pace 0.0x
+- SAGE.V (SAGE POTASH CORP): +11.1% at 0.05, volume pace 0.0x
 - RW.V (RENOWORKS SOFTWARE INC.): +10.7% at 0.155, volume pace 0.03x
 - LTH.V (LITHIUM IONIC CORP): +10.0% at 0.275, volume pace 11.42x
-- SSV.V (SOUTHERN SILVER EXPLORATION COR): +9.6% at 0.4, volume pace 1.16x
 
 # TSX
 
@@ -92,15 +91,11 @@ Market: S&P/TSX Composite 34,530.09 on 2026-12-17 (day +0.8%, month -0.1%, year 
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- FSZ.TO (FIERA CAPITAL CORP): +20.5% today at 2.435, last 30m +1.2%, volume pace 6.63x, rising since 2026-12-18T14:45:00+00:00
-- XNDU.TO (XANADU QUANTUM TECHNOLOGIES LIM): +15.4% today at 5.54, last 30m +4.7%, volume pace 2.94x, rising since 2026-12-18T16:15:00+00:00
-- HIVE.TO (HIVE DIGITAL TECHNOLOGIES LTD): +9.0% today at 2.3, last 30m +1.3%, volume pace 2.29x, rising since 2026-12-18T16:35:00+00:00
-- ELVA.TO (ELECTROVAYA INC): +8.2% today at 5.51, last 30m +2.6%, volume pace 1.76x, rising since 2026-12-18T17:05:00+00:00
-- NICU.TO (MAGNA MINING INC): +7.5% today at 1.43, last 30m +2.1%, volume pace 2.27x, rising since 2026-12-18T16:35:00+00:00
-- TLRY.TO (TILRAY BRANDS INC): +6.8% today at 2.84, last 30m +1.8%, volume pace 2.86x, rising since 2026-12-18T16:50:00+00:00
-- CDR.TO (CONDOR ENERGIES INC): +6.7% today at 3.34, last 30m +1.2%, volume pace 9.78x, rising since 2026-12-18T16:50:00+00:00
-- PRL.TO (PROPEL HOLDINGS INC): +5.5% today at 30.82, last 30m +1.1%, volume pace 1.8x, rising since 2026-12-18T16:45:00+00:00
-- AP-UN.TO (ALLIED PROPERTIES REAL ESTATE I): +4.8% today at 4.14, last 30m +0.2%, volume pace 1.7x, rising since 2026-12-18T16:45:00+00:00
+- FSZ.TO (FIERA CAPITAL CORP): +29.2% today at 2.61, last 30m +7.8%, volume pace 7.74x, rising since 2026-12-18T14:45:00+00:00
+- XNDU.TO (XANADU QUANTUM TECHNOLOGIES LIM): +15.2% today at 5.53, last 30m +0.2%, volume pace 2.92x, rising since 2026-12-18T17:30:00+00:00
+- CDR.TO (CONDOR ENERGIES INC): +7.7% today at 3.37, last 30m +0.3%, volume pace 8.65x, rising since 2026-12-18T16:50:00+00:00
+- TLRY.TO (TILRAY BRANDS INC): +7.1% today at 2.85, last 30m +0.7%, volume pace 2.61x, rising since 2026-12-18T16:50:00+00:00
+- NAU.TO (Nevgold Corp.): +4.0% today at 0.52, last 30m +2.0%, volume pace 3.12x, rising since 2026-12-18T17:25:00+00:00
 
 ## TSX: top by relative volume at last close
 
@@ -117,13 +112,13 @@ Market: S&P/TSX Composite 34,530.09 on 2026-12-17 (day +0.8%, month -0.1%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- FSZ.TO (FIERA CAPITAL CORP): +20.5% at 2.435, volume pace 6.63x
-- XNDU.TO (XANADU QUANTUM TECHNOLOGIES LIM): +15.4% at 5.54, volume pace 2.94x
-- DND.TO (DYE AND DURHAM LIMITED): +9.0% at 1.33, volume pace 0.58x
-- HIVE.TO (HIVE DIGITAL TECHNOLOGIES LTD): +9.0% at 2.3, volume pace 2.29x
-- ELVA.TO (ELECTROVAYA INC): +8.2% at 5.51, volume pace 1.76x
-- NICU.TO (MAGNA MINING INC): +7.5% at 1.43, volume pace 2.27x
-- URE.TO (UR-ENERGY INC.): +7.0% at 0.61, volume pace 1.2x
-- AVL.TO (AVALON ADVANCED MATERIALS INC): +6.9% at 3.41, volume pace 1.15x
-- TLRY.TO (TILRAY BRANDS INC): +6.8% at 2.84, volume pace 2.86x
-- CDR.TO (CONDOR ENERGIES INC): +6.7% at 3.34, volume pace 9.78x
+- FSZ.TO (FIERA CAPITAL CORP): +29.2% at 2.61, volume pace 7.74x
+- XNDU.TO (XANADU QUANTUM TECHNOLOGIES LIM): +15.2% at 5.53, volume pace 2.92x
+- DND.TO (DYE AND DURHAM LIMITED): +11.5% at 1.36, volume pace 0.7x
+- ARN.TO (ASARIAN ENERGY LIMITED): +10.0% at 0.385, volume pace 0.88x
+- URE.TO (UR-ENERGY INC.): +8.8% at 0.62, volume pace 1.28x
+- ELVA.TO (ELECTROVAYA INC): +8.1% at 5.5, volume pace 1.65x
+- HIVE.TO (HIVE DIGITAL TECHNOLOGIES LTD): +7.8% at 2.275, volume pace 1.97x
+- CDR.TO (CONDOR ENERGIES INC): +7.7% at 3.37, volume pace 8.65x
+- BRC.TO (BLACKROCK SILVER CORP): +7.3% at 0.59, volume pace 0.56x
+- TLRY.TO (TILRAY BRANDS INC): +7.1% at 2.85, volume pace 2.61x
