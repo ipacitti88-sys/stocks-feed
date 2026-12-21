@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-18T15:28-07:00
+# Stock feed — 2026-12-21T08:01-07:00
 
-Tracking 751 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-18. Intraday data as of: 2026-12-18T21:00:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 751 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-18. Intraday data as of: 2026-12-21T15:05:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 751.19 on 2026-12-18 (day +0.3%, month +4.9%, year -19.4%, downtrend)
-Market: S&P/TSX Composite 34,779.31 on 2026-12-18 (day +0.7%, month +2.2%, year +11.3%, downtrend)
+Market: S&P/TSX Venture Composite 751.19 on 2026-12-18 (day +0.3%, month +4.9%, year -19.4%, downtrend); live -0.4% at 15:05
+Market: S&P/TSX Composite 34,779.31 on 2026-12-18 (day +0.7%, month +2.2%, year +11.3%, downtrend); live -0.1% at 15:05
 
 # TSX Venture
 
@@ -46,11 +46,11 @@ Market: S&P/TSX Composite 34,779.31 on 2026-12-18 (day +0.7%, month +2.2%, year 
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- CAPT.V (CAPITAN SILVER CORP): +15.6% today at 2.44, last 30m +13.0%, volume pace 5.35x, rising since 2026-12-18T20:40:00+00:00
-- BPAG.V (BP SILVER CORP): +10.4% today at 0.85, last 30m +10.4%, volume pace 10.67x, rising since 2026-12-18T20:40:00+00:00
-- SM.V (SIERRA MADRE GOLD AND SILVER LT): +8.8% today at 1.23, last 30m +1.6%, volume pace 2.0x, rising since 2026-12-18T20:55:00+00:00
-- GSI.V (GATEKEEPER SYSTEMS INC): +4.3% today at 1.71, last 30m +1.2%, volume pace 1.97x, rising since 2026-12-18T20:15:00+00:00
-- SERV.V (ELEVATE SERVICE GROUP INC): +4.2% today at 2.5, last 30m +2.0%, volume pace 2.44x, rising since 2026-12-18T19:50:00+00:00
+- PUR.V (PREMIER AMERICAN URANIUM INC): +12.8% today at 0.22, last 30m +4.8%, volume pace 15.13x, rising since 2026-12-21T14:45:00+00:00
+- REG.V (REGULUS RESOURCES INC): +11.3% today at 4.91, last 30m +8.5%, volume pace 6.3x, rising since 2026-12-21T14:50:00+00:00
+- SSV.V (SOUTHERN SILVER EXPLORATION COR): +11.1% today at 0.4, last 30m +3.9%, volume pace 5.1x, rising since 2026-12-21T14:50:00+00:00
+- GGO.V (GALLEON GOLD CORP): +7.5% today at 1.29, last 30m +7.5%, volume pace 1.94x, rising since 2026-12-21T14:50:00+00:00
+- GSVR.V (GUANAJUATO SILVER COMPANY LTD): +3.7% today at 0.2125, last 30m +1.2%, volume pace 2.12x, rising since 2026-12-21T14:50:00+00:00
 
 ## TSX Venture: top by relative volume at last close
 
@@ -67,16 +67,16 @@ Market: S&P/TSX Composite 34,779.31 on 2026-12-18 (day +0.7%, month +2.2%, year 
 
 ## TSX Venture: top gainers in latest intraday pass
 
-- EXCL.V (EXCALIBUR METALS CORP): +30.0% at 0.065, volume pace 0.44x
-- MERG.V (METAL ENERGY CORP): +26.3% at 0.24, volume pace 2.71x
-- RSMX.V (REGENCY SILVER CORP): +25.0% at 0.075, volume pace 1.62x
-- MMM.V (MINCO CAPITAL CORP): +25.0% at 0.1, volume pace 0.0x
-- SPX.V (STELLAR AFRICAGOLD INC): +25.0% at 0.05, volume pace 10.74x
-- USCU.V (US COPPER CORP): +18.2% at 0.065, volume pace 0.17x
-- CPI.V (CARLTON PRECIOUS INC): +18.2% at 0.13, volume pace 7.84x
-- FOXT.V (FOX TUNGSTEN LTD): +17.4% at 0.135, volume pace 0.2x
-- OCI.V (ORECAP INVEST CORP): +16.1% at 0.18, volume pace 6.07x
-- VUL.V (VULCAN MINERALS INC): +15.9% at 0.51, volume pace 6.01x
+- MHUB.V (MINEHUB TECHNOLOGIES INC): +27.3% at 0.28, volume pace 0.0x
+- LTH.V (LITHIUM IONIC CORP): +21.8% at 0.335, volume pace 20.94x
+- CENT.V (CENTAURI MINERALS INC): +20.8% at 0.93, volume pace 0.0x
+- FTUR.V (FUTURE FUELS INC): +17.6% at 0.1, volume pace 2.17x
+- MANU.V (MANHATTAN URANIUM DISCOVERY COR): +16.7% at 0.105, volume pace 11.08x
+- LITH.V (LITHIUM CHILE INC): +16.0% at 0.145, volume pace 7.52x
+- FPX.V (FPX NICKEL CORP): +15.4% at 0.225, volume pace 0.28x
+- EML.V (ELECTRIC METALS USA LIMITED): +15.4% at 0.075, volume pace 0.0x
+- VML.V (VISCOUNT MINING CORP): +14.3% at 0.24, volume pace 6.59x
+- INXS.V (GOLDINXS MINING CORP): +14.3% at 0.08, volume pace 0.0x
 
 # TSX
 
@@ -107,7 +107,9 @@ Market: S&P/TSX Composite 34,779.31 on 2026-12-18 (day +0.7%, month +2.2%, year 
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- OGI.TO (ORGANIGRAM GLOBAL INC): +3.7% today at 0.84, last 30m +3.7%, volume pace 2.93x, rising since 2026-12-18T21:00:00+00:00
+- FSZ.TO (FIERA CAPITAL CORP): +10.0% today at 2.96, last 30m +1.0%, volume pace 8.69x, rising since 2026-12-21T15:00:00+00:00
+- ETG.TO (ENTREE RESOURCES LTD): +4.6% today at 2.05, last 30m +3.0%, volume pace 3.33x, rising since 2026-12-21T14:55:00+00:00
+- FLT.TO (VOLATUS AEROSPACE INC): +3.8% today at 0.415, last 30m +2.5%, volume pace 4.72x, rising since 2026-12-21T15:00:00+00:00
 
 ## TSX: top by relative volume at last close
 
@@ -124,13 +126,13 @@ Market: S&P/TSX Composite 34,779.31 on 2026-12-18 (day +0.7%, month +2.2%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- FSZ.TO (FIERA CAPITAL CORP): +33.7% at 2.7, volume pace 7.98x
-- XNDU.TO (XANADU QUANTUM TECHNOLOGIES LIM): +12.9% at 5.42, volume pace 6.1x
-- AMAP.TO (AMAPA MINERALS HOLDINGS INC): +11.2% at 0.89, volume pace 0.14x
-- DND.TO (DYE AND DURHAM LIMITED): +10.7% at 1.35, volume pace 0.78x
-- ELVA.TO (ELECTROVAYA INC): +9.8% at 5.59, volume pace 1.34x
-- URE.TO (UR-ENERGY INC.): +9.7% at 0.625, volume pace 1.3x
-- COPR.TO (COPPERNICO METALS INC): +9.1% at 0.24, volume pace 0.92x
-- NICU.TO (MAGNA MINING INC): +8.3% at 1.44, volume pace 1.37x
-- IFA.TO (IFABRIC CORP): +8.3% at 3.67, volume pace 1.01x
-- GRID.TO (TANTALUS SYSTEMS HOLDINGS INC): +8.2% at 4.62, volume pace 0.74x
+- SAU.TO (ST AUGUSTINE GOLD AND COPPER LT): +18.2% at 0.13, volume pace 2.54x
+- FT.TO (FORTUNE MNRL J): +12.0% at 0.07, volume pace 1.63x
+- VGC.TO (VALOR GOLD CORP): +10.7% at 1.45, volume pace 1.63x
+- FSZ.TO (FIERA CAPITAL CORP): +10.0% at 2.96, volume pace 8.69x
+- OCG.TO (OUTCROP SILVER & GOLD CORPORATI): +9.1% at 0.18, volume pace 1.03x
+- SXP.TO (SUPREMEX INC.): +8.7% at 2.99, volume pace 0.0x
+- CAML.TO (CENTRAL ASIA METALS PLC): +8.4% at 2.06, volume pace 0.0x
+- CRDL.TO (CARDIOL THERAPEUTICS INC): +6.5% at 1.15, volume pace 1.11x
+- AGMR.TO (SILVER MOUNTAIN RESOURCES INC): +6.0% at 1.94, volume pace 0.65x
+- NICU.TO (MAGNA MINING INC): +5.0% at 1.47, volume pace 1.5x
