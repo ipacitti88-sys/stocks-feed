@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-21T08:31-07:00
+# Stock feed — 2026-12-21T09:01-07:00
 
-Tracking 751 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-18. Intraday data as of: 2026-12-21T15:35:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 751 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-18. Intraday data as of: 2026-12-21T16:05:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 751.19 on 2026-12-18 (day +0.3%, month +4.9%, year -19.4%, downtrend); live -0.8% at 15:35
-Market: S&P/TSX Composite 34,779.31 on 2026-12-18 (day +0.7%, month +2.2%, year +11.3%, downtrend); live -0.0% at 15:35
+Market: S&P/TSX Venture Composite 751.19 on 2026-12-18 (day +0.3%, month +4.9%, year -19.4%, downtrend); live -0.7% at 16:05
+Market: S&P/TSX Composite 34,779.31 on 2026-12-18 (day +0.7%, month +2.2%, year +11.3%, downtrend); live +0.1% at 16:05
 
 # TSX Venture
 
@@ -46,10 +46,13 @@ Market: S&P/TSX Composite 34,779.31 on 2026-12-18 (day +0.7%, month +2.2%, year 
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- LTH.V (LITHIUM IONIC CORP): +27.3% today at 0.35, last 30m +4.5%, volume pace 16.23x, rising since 2026-12-21T15:30:00+00:00
-- FRED.V (FREDONIA MINING INC): +10.4% today at 0.53, last 30m +8.2%, volume pace 1.58x, rising since 2026-12-21T15:30:00+00:00
-- EMPR.V (EMPRESS ROYALTY CORP): +4.5% today at 0.92, last 30m +3.4%, volume pace 1.76x, rising since 2026-12-21T15:15:00+00:00
-- BOGO.V (BOREALIS MINING COMPANY LIMITED): +3.8% today at 0.55, last 30m +1.9%, volume pace 1.84x, rising since 2026-12-21T15:30:00+00:00
+- MMA.V (MIDNIGHT SUN MINING CORP): +9.1% today at 0.36, last 30m +5.9%, volume pace 13.88x, rising since 2026-12-21T15:55:00+00:00
+- GGO.V (GALLEON GOLD CORP): +6.7% today at 1.28, last 30m +0.8%, volume pace 1.56x, rising since 2026-12-21T16:05:00+00:00
+- LCX.V (LYCOS ENERGY INC): +3.7% today at 1.39, last 30m +3.0%, volume pace 2.48x, rising since 2026-12-21T16:00:00+00:00
+- SALT.V (ATLAS SALT INC): +3.5% today at 2.09, last 30m +2.5%, volume pace 4.79x, rising since 2026-12-21T15:50:00+00:00
+- LVG.V (LAKE VICTORIA GOLD LTD): +3.5% today at 0.3, last 30m +3.5%, volume pace 7.62x, rising since 2026-12-21T15:50:00+00:00
+- EMPR.V (EMPRESS ROYALTY CORP): +3.4% today at 0.91, last 30m +1.1%, volume pace 2.17x, rising since 2026-12-21T15:15:00+00:00
+- KTN.V (KOOTENAY SILVER INC): +3.3% today at 0.63, last 30m +1.6%, volume pace 1.67x, rising since 2026-12-21T15:55:00+00:00
 
 ## TSX Venture: top by relative volume at last close
 
@@ -66,16 +69,16 @@ Market: S&P/TSX Composite 34,779.31 on 2026-12-18 (day +0.7%, month +2.2%, year 
 
 ## TSX Venture: top gainers in latest intraday pass
 
-- LTH.V (LITHIUM IONIC CORP): +27.3% at 0.35, volume pace 16.23x
+- LTH.V (LITHIUM IONIC CORP): +29.1% at 0.355, volume pace 15.68x
 - MHUB.V (MINEHUB TECHNOLOGIES INC): +27.3% at 0.28, volume pace 0.0x
-- CENT.V (CENTAURI MINERALS INC): +20.8% at 0.93, volume pace 0.0x
-- CTRL.V (EDGE TOTAL INTELLIGENCE INC): +20.7% at 0.35, volume pace 3.27x
-- FTUR.V (FUTURE FUELS INC): +17.6% at 0.1, volume pace 2.17x
-- STUD.V (STALLION URANIUM CORP): +16.7% at 0.07, volume pace 0.1x
-- MANU.V (MANHATTAN URANIUM DISCOVERY COR): +16.7% at 0.105, volume pace 10.42x
+- MANU.V (MANHATTAN URANIUM DISCOVERY COR): +16.7% at 0.105, volume pace 6.47x
 - FPX.V (FPX NICKEL CORP): +15.4% at 0.225, volume pace 0.57x
-- VML.V (VISCOUNT MINING CORP): +14.3% at 0.24, volume pace 6.74x
 - INXS.V (GOLDINXS MINING CORP): +14.3% at 0.08, volume pace 0.0x
+- CTRL.V (EDGE TOTAL INTELLIGENCE INC): +13.8% at 0.33, volume pace 2.79x
+- TOM.V (TRINITY SILVER CORP): +13.6% at 0.125, volume pace 1.96x
+- AGAG.V (ARGENTA SILVER CORP): +13.5% at 0.295, volume pace 1.45x
+- CDPR.V (CERRO DE PASCO RESOURCES INC): +13.3% at 0.51, volume pace 1.01x
+- OTMC.V (ORETERRA METALS CORP): +13.0% at 0.13, volume pace 5.17x
 
 # TSX
 
@@ -106,11 +109,8 @@ Market: S&P/TSX Composite 34,779.31 on 2026-12-18 (day +0.7%, month +2.2%, year 
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- VGC.TO (VALOR GOLD CORP): +13.0% today at 1.48, last 30m +2.1%, volume pace 1.68x, rising since 2026-12-21T15:15:00+00:00
-- NAU.TO (Nevgold Corp.): +5.9% today at 0.54, last 30m +1.9%, volume pace 5.54x, rising since 2026-12-21T15:15:00+00:00
-- ETG.TO (ENTREE RESOURCES LTD): +4.6% today at 2.05, last 30m +3.0%, volume pace 3.89x, rising since 2026-12-21T14:55:00+00:00
-- CDR.TO (CONDOR ENERGIES INC): +3.5% today at 3.5, last 30m +2.3%, volume pace 4.8x, rising since 2026-12-21T15:25:00+00:00
-- MDP.TO (MEDEXUS PHARMACEUTICALS INC): +3.3% today at 6.82, last 30m +1.3%, volume pace 3.9x, rising since 2026-12-21T15:25:00+00:00
+- FSZ.TO (FIERA CAPITAL CORP): +6.0% today at 2.85, last 30m +0.3%, volume pace 6.88x, rising since 2026-12-21T16:00:00+00:00
+- BSX.TO (BELO SUN MINING CORP): +3.3% today at 0.63, last 30m +1.6%, volume pace 1.96x, rising since 2026-12-21T15:50:00+00:00
 
 ## TSX: top by relative volume at last close
 
@@ -127,13 +127,13 @@ Market: S&P/TSX Composite 34,779.31 on 2026-12-18 (day +0.7%, month +2.2%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- SAU.TO (ST AUGUSTINE GOLD AND COPPER LT): +22.7% at 0.135, volume pace 2.81x
-- VGC.TO (VALOR GOLD CORP): +13.0% at 1.48, volume pace 1.68x
-- CAML.TO (CENTRAL ASIA METALS PLC): +9.5% at 2.08, volume pace 2.89x
-- SXP.TO (SUPREMEX INC.): +8.7% at 2.99, volume pace 0.0x
-- NAU.TO (Nevgold Corp.): +5.9% at 0.54, volume pace 5.54x
-- FSZ.TO (FIERA CAPITAL CORP): +5.4% at 2.835, volume pace 7.37x
-- AGMR.TO (SILVER MOUNTAIN RESOURCES INC): +4.9% at 1.92, volume pace 0.78x
+- SAU.TO (ST AUGUSTINE GOLD AND COPPER LT): +22.7% at 0.135, volume pace 3.47x
+- VGC.TO (VALOR GOLD CORP): +12.2% at 1.47, volume pace 1.24x
+- CAML.TO (CENTRAL ASIA METALS PLC): +9.5% at 2.08, volume pace 2.86x
+- LAC.TO (LITHIUM AMERICAS CORP): +6.7% at 1.59, volume pace 1.3x
+- FSZ.TO (FIERA CAPITAL CORP): +6.0% at 2.85, volume pace 6.88x
 - CWEB.TO (CHARLOTTES WEB HOLDINGS INC): +4.9% at 0.215, volume pace 0.0x
-- CRDL.TO (CARDIOL THERAPEUTICS INC): +4.6% at 1.13, volume pace 1.37x
-- ETG.TO (ENTREE RESOURCES LTD): +4.6% at 2.05, volume pace 3.89x
+- ETG.TO (ENTREE RESOURCES LTD): +4.8% at 2.055, volume pace 1.5x
+- AGMR.TO (SILVER MOUNTAIN RESOURCES INC): +4.1% at 1.905, volume pace 1.02x
+- FT.TO (FORTUNE MNRL J): +4.0% at 0.065, volume pace 1.02x
+- NAU.TO (Nevgold Corp.): +3.9% at 0.53, volume pace 5.5x
