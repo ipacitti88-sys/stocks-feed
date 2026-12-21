@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-21T10:31-07:00
+# Stock feed — 2026-12-21T11:01-07:00
 
-Tracking 751 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-18. Intraday data as of: 2026-12-21T17:35:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 751 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-18. Intraday data as of: 2026-12-21T18:05:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 751.19 on 2026-12-18 (day +0.3%, month +4.9%, year -19.4%, downtrend); live -0.7% at 17:35
-Market: S&P/TSX Composite 34,779.31 on 2026-12-18 (day +0.7%, month +2.2%, year +11.3%, downtrend); live +0.1% at 17:35
+Market: S&P/TSX Venture Composite 751.19 on 2026-12-18 (day +0.3%, month +4.9%, year -19.4%, downtrend); live -0.5% at 18:05
+Market: S&P/TSX Composite 34,779.31 on 2026-12-18 (day +0.7%, month +2.2%, year +11.3%, downtrend); live +0.3% at 18:05
 
 # TSX Venture
 
@@ -46,11 +46,12 @@ Market: S&P/TSX Composite 34,779.31 on 2026-12-18 (day +0.7%, month +2.2%, year 
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- RPX.V (RPX GOLD INC): +13.3% today at 0.085, last 30m +6.2%, volume pace 1.92x, rising since 2026-12-21T16:20:00+00:00
-- CDPR.V (CERRO DE PASCO RESOURCES INC): +13.3% today at 0.51, last 30m +2.0%, volume pace 1.83x, rising since 2026-12-21T17:20:00+00:00
-- REG.V (REGULUS RESOURCES INC): +6.3% today at 4.69, last 30m +0.9%, volume pace 3.64x, rising since 2026-12-21T17:00:00+00:00
+- LTH.V (LITHIUM IONIC CORP): +23.6% today at 0.34, last 30m +1.5%, volume pace 7.19x, rising since 2026-12-21T18:00:00+00:00
+- RVG.V (REVIVAL GOLD INC): +12.5% today at 0.72, last 30m +10.8%, volume pace 5.76x, rising since 2026-12-21T17:50:00+00:00
+- MMA.V (MIDNIGHT SUN MINING CORP): +9.1% today at 0.36, last 30m +4.3%, volume pace 6.56x, rising since 2026-12-21T17:45:00+00:00
 - CEI.V (COELACANTH ENERGY INC): +6.2% today at 0.68, last 30m +3.0%, volume pace 3.15x, rising since 2026-12-21T17:00:00+00:00
-- SALT.V (ATLAS SALT INC): +5.9% today at 2.14, last 30m +0.5%, volume pace 6.89x, rising since 2026-12-21T17:35:00+00:00
+- SALT.V (ATLAS SALT INC): +5.9% today at 2.14, last 30m +0.5%, volume pace 6.65x, rising since 2026-12-21T17:55:00+00:00
+- NEXM.V (NEXMETALS MINING CORP): +5.6% today at 0.95, last 30m +2.1%, volume pace 2.77x, rising since 2026-12-21T18:00:00+00:00
 - INTR.V (INTREPID METALS CORP): +3.6% today at 0.57, last 30m +1.8%, volume pace 2.37x, rising since 2026-12-21T16:35:00+00:00
 
 ## TSX Venture: top by relative volume at last close
@@ -69,15 +70,15 @@ Market: S&P/TSX Composite 34,779.31 on 2026-12-18 (day +0.7%, month +2.2%, year 
 ## TSX Venture: top gainers in latest intraday pass
 
 - MHUB.V (MINEHUB TECHNOLOGIES INC): +27.3% at 0.28, volume pace 0.0x
+- HWY.V (HIGHWAY 50 GOLD CORP): +24.1% at 0.36, volume pace 0.0x
+- LTH.V (LITHIUM IONIC CORP): +23.6% at 0.34, volume pace 7.19x
 - MANU.V (MANHATTAN URANIUM DISCOVERY COR): +22.2% at 0.11, volume pace 5.72x
-- LTH.V (LITHIUM IONIC CORP): +21.8% at 0.335, volume pace 8.31x
-- AGAG.V (ARGENTA SILVER CORP): +15.4% at 0.3, volume pace 0.52x
-- FPX.V (FPX NICKEL CORP): +15.4% at 0.225, volume pace 0.4x
-- MGG.V (MINAURUM SILVER INC): +14.3% at 0.24, volume pace 0.3x
+- STUD.V (STALLION URANIUM CORP): +16.7% at 0.07, volume pace 0.06x
+- FPX.V (FPX NICKEL CORP): +15.4% at 0.225, volume pace 0.42x
+- MGG.V (MINAURUM SILVER INC): +14.3% at 0.24, volume pace 0.29x
 - INXS.V (GOLDINXS MINING CORP): +14.3% at 0.08, volume pace 0.0x
 - CCMM.V (COYOTE COPPER MINES INC): +13.6% at 0.25, volume pace 1.05x
 - TOM.V (TRINITY SILVER CORP): +13.6% at 0.125, volume pace 1.96x
-- RPX.V (RPX GOLD INC): +13.3% at 0.085, volume pace 1.92x
 
 # TSX
 
@@ -108,8 +109,7 @@ Market: S&P/TSX Composite 34,779.31 on 2026-12-18 (day +0.7%, month +2.2%, year 
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- RIO.TO (RIO2 LIMITED): +6.2% today at 2.41, last 30m +5.0%, volume pace 1.6x, rising since 2026-12-21T17:10:00+00:00
-- MDP.TO (MEDEXUS PHARMACEUTICALS INC): +6.1% today at 7.0, last 30m +1.3%, volume pace 2.1x, rising since 2026-12-21T16:40:00+00:00
+- MDP.TO (MEDEXUS PHARMACEUTICALS INC): +6.7% today at 7.04, last 30m +1.4%, volume pace 2.04x, rising since 2026-12-21T16:40:00+00:00
 
 ## TSX: top by relative volume at last close
 
@@ -126,13 +126,13 @@ Market: S&P/TSX Composite 34,779.31 on 2026-12-18 (day +0.7%, month +2.2%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- SAU.TO (ST AUGUSTINE GOLD AND COPPER LT): +22.7% at 0.135, volume pace 1.32x
-- VGC.TO (VALOR GOLD CORP): +11.1% at 1.455, volume pace 0.84x
-- LAC.TO (LITHIUM AMERICAS CORP): +10.4% at 1.645, volume pace 1.3x
+- SAU.TO (ST AUGUSTINE GOLD AND COPPER LT): +31.8% at 0.145, volume pace 1.48x
+- VGC.TO (VALOR GOLD CORP): +10.7% at 1.45, volume pace 0.91x
+- LAC.TO (LITHIUM AMERICAS CORP): +10.1% at 1.64, volume pace 1.25x
 - CAML.TO (CENTRAL ASIA METALS PLC): +9.5% at 2.08, volume pace 2.41x
-- SVA.TO (SERNOVA BIOTHERAPEUTICS INC): +6.2% at 0.085, volume pace 0.06x
-- RIO.TO (RIO2 LIMITED): +6.2% at 2.41, volume pace 1.6x
-- MDP.TO (MEDEXUS PHARMACEUTICALS INC): +6.1% at 7.0, volume pace 2.1x
-- AGMR.TO (SILVER MOUNTAIN RESOURCES INC): +5.7% at 1.935, volume pace 1.21x
-- SNDY.TO (Sunday Lake Gold Corp.): +5.0% at 1.375, volume pace 1.23x
-- ETG.TO (ENTREE RESOURCES LTD): +4.6% at 2.05, volume pace 0.91x
+- MDP.TO (MEDEXUS PHARMACEUTICALS INC): +6.7% at 7.04, volume pace 2.04x
+- SVA.TO (SERNOVA BIOTHERAPEUTICS INC): +6.2% at 0.085, volume pace 0.07x
+- AGMR.TO (SILVER MOUNTAIN RESOURCES INC): +6.0% at 1.94, volume pace 0.91x
+- ETG.TO (ENTREE RESOURCES LTD): +5.6% at 2.07, volume pace 0.69x
+- RIO.TO (RIO2 LIMITED): +5.3% at 2.39, volume pace 1.89x
+- ITH.TO (INTERNATIONAL TOWER HILL MINES ): +4.1% at 1.77, volume pace 1.81x
