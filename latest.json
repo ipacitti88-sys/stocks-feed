@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T11:31-07:00",
+ "generated": "2026-12-21T12:01-07:00",
  "last_close_day": "2026-12-18",
  "tracked": 751,
  "tracked_by_market": {
@@ -595,73 +595,95 @@
    "added": "2026-10-14"
   }
  ],
- "live_as_of": "2026-12-21T18:35:00+00:00",
+ "live_as_of": "2026-12-21T19:05:00+00:00",
  "rising": [
+  {
+   "ticker": "LTH.V",
+   "name": "LITHIUM IONIC CORP",
+   "as_of": "2026-12-21T19:00:00+00:00",
+   "last": 0.345,
+   "pct_day": 25.45,
+   "pct_30m": 1.47,
+   "volume_pace": 5.73,
+   "rising": true,
+   "rising_since": "2026-12-21T19:00:00+00:00"
+  },
   {
    "ticker": "RVG.V",
    "name": "REVIVAL GOLD INC",
-   "as_of": "2026-12-21T18:05:00+00:00",
-   "last": 0.7,
-   "pct_day": 9.37,
-   "pct_30m": 7.69,
-   "volume_pace": 5.77,
+   "as_of": "2026-12-21T19:00:00+00:00",
+   "last": 0.71,
+   "pct_day": 10.94,
+   "pct_30m": 1.43,
+   "volume_pace": 4.61,
    "rising": true,
    "rising_since": "2026-12-21T17:50:00+00:00"
   },
   {
-   "ticker": "SALT.V",
-   "name": "ATLAS SALT INC",
-   "as_of": "2026-12-21T18:30:00+00:00",
-   "last": 2.15,
-   "pct_day": 6.44,
-   "pct_30m": 0.47,
-   "volume_pace": 6.18,
+   "ticker": "MMA.V",
+   "name": "MIDNIGHT SUN MINING CORP",
+   "as_of": "2026-12-21T19:00:00+00:00",
+   "last": 0.365,
+   "pct_day": 10.61,
+   "pct_30m": 2.82,
+   "volume_pace": 7.47,
    "rising": true,
-   "rising_since": "2026-12-21T17:55:00+00:00"
+   "rising_since": "2026-12-21T19:00:00+00:00"
   },
   {
    "ticker": "CEI.V",
    "name": "COELACANTH ENERGY INC",
-   "as_of": "2026-12-21T17:00:00+00:00",
-   "last": 0.68,
-   "pct_day": 6.25,
-   "pct_30m": 3.03,
-   "volume_pace": 3.15,
+   "as_of": "2026-12-21T18:45:00+00:00",
+   "last": 0.69,
+   "pct_day": 7.81,
+   "pct_30m": 1.47,
+   "volume_pace": 1.85,
    "rising": true,
    "rising_since": "2026-12-21T17:00:00+00:00"
   },
   {
+   "ticker": "REG.V",
+   "name": "REGULUS RESOURCES INC",
+   "as_of": "2026-12-21T19:00:00+00:00",
+   "last": 4.73,
+   "pct_day": 7.26,
+   "pct_30m": 1.94,
+   "volume_pace": 3.22,
+   "rising": true,
+   "rising_since": "2026-12-21T19:00:00+00:00"
+  },
+  {
    "ticker": "NEXM.V",
    "name": "NEXMETALS MINING CORP",
-   "as_of": "2026-12-21T18:25:00+00:00",
-   "last": 0.95,
-   "pct_day": 5.56,
-   "pct_30m": 3.26,
-   "volume_pace": 2.88,
+   "as_of": "2026-12-21T18:55:00+00:00",
+   "last": 0.96,
+   "pct_day": 6.67,
+   "pct_30m": 1.05,
+   "volume_pace": 2.56,
    "rising": true,
    "rising_since": "2026-12-21T18:00:00+00:00"
   },
   {
-   "ticker": "REG.V",
-   "name": "REGULUS RESOURCES INC",
-   "as_of": "2026-12-21T18:20:00+00:00",
-   "last": 4.64,
-   "pct_day": 5.22,
-   "pct_30m": 0.43,
-   "volume_pace": 3.45,
+   "ticker": "ROK.V",
+   "name": "ROK RESOURCES INC",
+   "as_of": "2026-12-21T18:55:00+00:00",
+   "last": 0.245,
+   "pct_day": 4.26,
+   "pct_30m": 2.08,
+   "volume_pace": 2.59,
    "rising": true,
-   "rising_since": "2026-12-21T18:10:00+00:00"
+   "rising_since": "2026-12-21T18:55:00+00:00"
   },
   {
-   "ticker": "AIM.TO",
-   "name": "AIMIA INC",
-   "as_of": "2026-12-21T18:30:00+00:00",
-   "last": 3.0,
-   "pct_day": 4.53,
-   "pct_30m": 2.56,
-   "volume_pace": 1.63,
+   "ticker": "SKP.V",
+   "name": "STRIKEPOINT GOLD INC",
+   "as_of": "2026-12-21T18:55:00+00:00",
+   "last": 1.29,
+   "pct_day": 4.03,
+   "pct_30m": 0.78,
+   "volume_pace": 1.56,
    "rising": true,
-   "rising_since": "2026-12-21T18:20:00+00:00"
+   "rising_since": "2026-12-21T18:55:00+00:00"
   },
   {
    "ticker": "INTR.V",
@@ -673,19 +695,30 @@
    "volume_pace": 2.37,
    "rising": true,
    "rising_since": "2026-12-21T16:35:00+00:00"
+  },
+  {
+   "ticker": "NFGC.TO",
+   "name": "NEW FOUND GOLD CORP",
+   "as_of": "2026-12-21T19:05:00+00:00",
+   "last": 1.845,
+   "pct_day": 3.07,
+   "pct_30m": 0.54,
+   "volume_pace": 1.63,
+   "rising": true,
+   "rising_since": "2026-12-21T19:05:00+00:00"
   }
  ],
  "top_gainers_today": [
   {
-   "ticker": "MHUB.V",
-   "name": "MINEHUB TECHNOLOGIES INC",
-   "as_of": "2026-12-21T14:35:00+00:00",
-   "last": 0.28,
-   "pct_day": 27.27,
-   "pct_30m": 0.0,
-   "volume_pace": 0.0,
-   "rising": false,
-   "rising_since": null
+   "ticker": "LTH.V",
+   "name": "LITHIUM IONIC CORP",
+   "as_of": "2026-12-21T19:00:00+00:00",
+   "last": 0.345,
+   "pct_day": 25.45,
+   "pct_30m": 1.47,
+   "volume_pace": 5.73,
+   "rising": true,
+   "rising_since": "2026-12-21T19:00:00+00:00"
   },
   {
    "ticker": "HWY.V",
@@ -695,17 +728,6 @@
    "pct_day": 24.14,
    "pct_30m": 0.0,
    "volume_pace": 0.0,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "LTH.V",
-   "name": "LITHIUM IONIC CORP",
-   "as_of": "2026-12-21T18:30:00+00:00",
-   "last": 0.34,
-   "pct_day": 23.64,
-   "pct_30m": 0.0,
-   "volume_pace": 6.43,
    "rising": false,
    "rising_since": null
   },
@@ -723,22 +745,44 @@
   {
    "ticker": "STUD.V",
    "name": "STALLION URANIUM CORP",
-   "as_of": "2026-12-21T17:45:00+00:00",
+   "as_of": "2026-12-21T18:40:00+00:00",
    "last": 0.07,
    "pct_day": 16.67,
-   "pct_30m": 3.7,
-   "volume_pace": 0.2,
+   "pct_30m": 0.0,
+   "volume_pace": 0.23,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "AGAG.V",
+   "name": "ARGENTA SILVER CORP",
+   "as_of": "2026-12-21T19:00:00+00:00",
+   "last": 0.3,
+   "pct_day": 15.38,
+   "pct_30m": 1.69,
+   "volume_pace": 0.75,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "FPX.V",
    "name": "FPX NICKEL CORP",
-   "as_of": "2026-12-21T17:00:00+00:00",
+   "as_of": "2026-12-21T18:50:00+00:00",
    "last": 0.225,
    "pct_day": 15.38,
    "pct_30m": 0.0,
-   "volume_pace": 0.42,
+   "volume_pace": 0.27,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "CDPR.V",
+   "name": "CERRO DE PASCO RESOURCES INC",
+   "as_of": "2026-12-21T19:00:00+00:00",
+   "last": 0.515,
+   "pct_day": 14.44,
+   "pct_30m": 0.98,
+   "volume_pace": 1.28,
    "rising": false,
    "rising_since": null
   },
@@ -760,51 +804,62 @@
    "last": 0.16,
    "pct_day": 14.29,
    "pct_30m": 14.29,
-   "volume_pace": 0.0,
+   "volume_pace": 0.16,
    "rising": false,
    "rising_since": null
   },
   {
-   "ticker": "CCMM.V",
-   "name": "COYOTE COPPER MINES INC",
-   "as_of": "2026-12-21T18:25:00+00:00",
-   "last": 0.25,
-   "pct_day": 13.64,
-   "pct_30m": 0.0,
-   "volume_pace": 0.74,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "TOM.V",
-   "name": "TRINITY SILVER CORP",
-   "as_of": "2026-12-21T18:25:00+00:00",
-   "last": 0.125,
-   "pct_day": 13.64,
-   "pct_30m": 0.0,
-   "volume_pace": 0.67,
+   "ticker": "GQC.V",
+   "name": "GOLDQUEST MINING CORP.",
+   "as_of": "2026-12-21T19:05:00+00:00",
+   "last": 0.66,
+   "pct_day": 13.79,
+   "pct_30m": 4.76,
+   "volume_pace": 4.2,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "SAU.TO",
    "name": "ST AUGUSTINE GOLD AND COPPER LT",
-   "as_of": "2026-12-21T17:50:00+00:00",
+   "as_of": "2026-12-21T19:05:00+00:00",
    "last": 0.145,
    "pct_day": 31.82,
-   "pct_30m": 7.41,
-   "volume_pace": 1.58,
+   "pct_30m": 0.0,
+   "volume_pace": 1.27,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "LAC.TO",
    "name": "LITHIUM AMERICAS CORP",
-   "as_of": "2026-12-21T18:30:00+00:00",
-   "last": 1.65,
-   "pct_day": 10.74,
-   "pct_30m": 0.61,
-   "volume_pace": 1.24,
+   "as_of": "2026-12-21T19:05:00+00:00",
+   "last": 1.675,
+   "pct_day": 12.42,
+   "pct_30m": 1.52,
+   "volume_pace": 1.14,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "VGC.TO",
+   "name": "VALOR GOLD CORP",
+   "as_of": "2026-12-21T19:00:00+00:00",
+   "last": 1.44,
+   "pct_day": 9.92,
+   "pct_30m": 0.7,
+   "volume_pace": 0.88,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "ETG.TO",
+   "name": "ENTREE RESOURCES LTD",
+   "as_of": "2026-12-21T18:50:00+00:00",
+   "last": 2.15,
+   "pct_day": 9.69,
+   "pct_30m": 2.87,
+   "volume_pace": 0.89,
    "rising": false,
    "rising_since": null
   },
@@ -820,28 +875,6 @@
    "rising_since": null
   },
   {
-   "ticker": "VGC.TO",
-   "name": "VALOR GOLD CORP",
-   "as_of": "2026-12-21T18:30:00+00:00",
-   "last": 1.43,
-   "pct_day": 9.16,
-   "pct_30m": -1.38,
-   "volume_pace": 0.89,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "ETG.TO",
-   "name": "ENTREE RESOURCES LTD",
-   "as_of": "2026-12-21T18:15:00+00:00",
-   "last": 2.09,
-   "pct_day": 6.63,
-   "pct_30m": 1.95,
-   "volume_pace": 0.71,
-   "rising": false,
-   "rising_since": null
-  },
-  {
    "ticker": "SVA.TO",
    "name": "SERNOVA BIOTHERAPEUTICS INC",
    "as_of": "2026-12-21T17:30:00+00:00",
@@ -853,46 +886,46 @@
    "rising_since": null
   },
   {
-   "ticker": "OCG.TO",
-   "name": "OUTCROP SILVER & GOLD CORPORATI",
-   "as_of": "2026-12-21T18:20:00+00:00",
-   "last": 0.175,
-   "pct_day": 6.06,
-   "pct_30m": 2.94,
-   "volume_pace": 0.97,
-   "rising": false,
-   "rising_since": null
-  },
-  {
    "ticker": "AGMR.TO",
    "name": "SILVER MOUNTAIN RESOURCES INC",
-   "as_of": "2026-12-21T18:30:00+00:00",
+   "as_of": "2026-12-21T19:05:00+00:00",
    "last": 1.93,
    "pct_day": 5.46,
-   "pct_30m": -0.52,
-   "volume_pace": 0.81,
+   "pct_30m": 0.52,
+   "volume_pace": 0.73,
    "rising": false,
    "rising_since": null
   },
   {
-   "ticker": "MDP.TO",
-   "name": "MEDEXUS PHARMACEUTICALS INC",
-   "as_of": "2026-12-21T18:25:00+00:00",
-   "last": 6.96,
-   "pct_day": 5.45,
-   "pct_30m": -1.14,
-   "volume_pace": 1.74,
+   "ticker": "BNKR.TO",
+   "name": "BUNKER HILL MINING CORP",
+   "as_of": "2026-12-21T19:00:00+00:00",
+   "last": 1.02,
+   "pct_day": 5.15,
+   "pct_30m": 4.08,
+   "volume_pace": 1.05,
    "rising": false,
    "rising_since": null
   },
   {
-   "ticker": "SNDY.TO",
-   "name": "Sunday Lake Gold Corp.",
-   "as_of": "2026-12-21T18:25:00+00:00",
-   "last": 1.37,
-   "pct_day": 4.58,
-   "pct_30m": 0.74,
-   "volume_pace": 1.27,
+   "ticker": "OCG.TO",
+   "name": "OUTCROP SILVER & GOLD CORPORATI",
+   "as_of": "2026-12-21T18:50:00+00:00",
+   "last": 0.1725,
+   "pct_day": 4.55,
+   "pct_30m": -1.43,
+   "volume_pace": 0.88,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "AIM.TO",
+   "name": "AIMIA INC",
+   "as_of": "2026-12-21T19:00:00+00:00",
+   "last": 3.0,
+   "pct_day": 4.53,
+   "pct_30m": 0.0,
+   "volume_pace": 1.91,
    "rising": false,
    "rising_since": null
   }
@@ -1496,9 +1529,9 @@
    "ma200": 912.68,
    "above_ma200": false,
    "live": {
-    "as_of": "2026-12-21T18:35:00+00:00",
-    "last": 746.19,
-    "pct_day": -0.67
+    "as_of": "2026-12-21T19:05:00+00:00",
+    "last": 746.93,
+    "pct_day": -0.57
    }
   },
   "^GSPTSE": {
@@ -2099,9 +2132,9 @@
    "ma200": 34915.2,
    "above_ma200": false,
    "live": {
-    "as_of": "2026-12-21T18:35:00+00:00",
-    "last": 34857.3,
-    "pct_day": 0.22
+    "as_of": "2026-12-21T19:05:00+00:00",
+    "last": 34894.16,
+    "pct_day": 0.33
    }
   }
  },
