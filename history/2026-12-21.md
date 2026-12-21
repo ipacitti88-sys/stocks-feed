@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-21T12:01-07:00
+# Stock feed — 2026-12-21T12:31-07:00
 
-Tracking 751 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-18. Intraday data as of: 2026-12-21T19:05:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 751 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-18. Intraday data as of: 2026-12-21T19:35:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 751.19 on 2026-12-18 (day +0.3%, month +4.9%, year -19.4%, downtrend); live -0.6% at 19:05
-Market: S&P/TSX Composite 34,779.31 on 2026-12-18 (day +0.7%, month +2.2%, year +11.3%, downtrend); live +0.3% at 19:05
+Market: S&P/TSX Venture Composite 751.19 on 2026-12-18 (day +0.3%, month +4.9%, year -19.4%, downtrend); live -0.7% at 19:35
+Market: S&P/TSX Composite 34,779.31 on 2026-12-18 (day +0.7%, month +2.2%, year +11.3%, downtrend); live +0.4% at 19:35
 
 # TSX Venture
 
@@ -46,15 +46,11 @@ Market: S&P/TSX Composite 34,779.31 on 2026-12-18 (day +0.7%, month +2.2%, year 
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- LTH.V (LITHIUM IONIC CORP): +25.4% today at 0.345, last 30m +1.5%, volume pace 5.73x, rising since 2026-12-21T19:00:00+00:00
-- RVG.V (REVIVAL GOLD INC): +10.9% today at 0.71, last 30m +1.4%, volume pace 4.61x, rising since 2026-12-21T17:50:00+00:00
-- MMA.V (MIDNIGHT SUN MINING CORP): +10.6% today at 0.365, last 30m +2.8%, volume pace 7.47x, rising since 2026-12-21T19:00:00+00:00
-- CEI.V (COELACANTH ENERGY INC): +7.8% today at 0.69, last 30m +1.5%, volume pace 1.85x, rising since 2026-12-21T17:00:00+00:00
-- REG.V (REGULUS RESOURCES INC): +7.3% today at 4.73, last 30m +1.9%, volume pace 3.22x, rising since 2026-12-21T19:00:00+00:00
-- NEXM.V (NEXMETALS MINING CORP): +6.7% today at 0.96, last 30m +1.1%, volume pace 2.56x, rising since 2026-12-21T18:00:00+00:00
-- ROK.V (ROK RESOURCES INC): +4.3% today at 0.245, last 30m +2.1%, volume pace 2.59x, rising since 2026-12-21T18:55:00+00:00
-- SKP.V (STRIKEPOINT GOLD INC): +4.0% today at 1.29, last 30m +0.8%, volume pace 1.56x, rising since 2026-12-21T18:55:00+00:00
-- INTR.V (INTREPID METALS CORP): +3.6% today at 0.57, last 30m +1.8%, volume pace 2.37x, rising since 2026-12-21T16:35:00+00:00
+- NEXM.V (NEXMETALS MINING CORP): +16.7% today at 1.05, last 30m +9.4%, volume pace 3.21x, rising since 2026-12-21T18:00:00+00:00
+- SKP.V (STRIKEPOINT GOLD INC): +12.9% today at 1.4, last 30m +8.5%, volume pace 1.59x, rising since 2026-12-21T19:20:00+00:00
+- RVG.V (REVIVAL GOLD INC): +10.9% today at 0.71, last 30m +0.7%, volume pace 4.43x, rising since 2026-12-21T17:50:00+00:00
+- CEI.V (COELACANTH ENERGY INC): +7.8% today at 0.69, last 30m +1.5%, volume pace 1.69x, rising since 2026-12-21T17:00:00+00:00
+- PESO.V (PESORAMA INC): +5.7% today at 0.93, last 30m +3.3%, volume pace 3.85x, rising since 2026-12-21T19:35:00+00:00
 
 ## TSX Venture: top by relative volume at last close
 
@@ -71,16 +67,16 @@ Market: S&P/TSX Composite 34,779.31 on 2026-12-18 (day +0.7%, month +2.2%, year 
 
 ## TSX Venture: top gainers in latest intraday pass
 
-- LTH.V (LITHIUM IONIC CORP): +25.4% at 0.345, volume pace 5.73x
 - HWY.V (HIGHWAY 50 GOLD CORP): +24.1% at 0.36, volume pace 0.0x
+- LTH.V (LITHIUM IONIC CORP): +23.6% at 0.34, volume pace 5.27x
 - MANU.V (MANHATTAN URANIUM DISCOVERY COR): +22.2% at 0.11, volume pace 5.72x
-- STUD.V (STALLION URANIUM CORP): +16.7% at 0.07, volume pace 0.23x
-- AGAG.V (ARGENTA SILVER CORP): +15.4% at 0.3, volume pace 0.75x
-- FPX.V (FPX NICKEL CORP): +15.4% at 0.225, volume pace 0.27x
-- CDPR.V (CERRO DE PASCO RESOURCES INC): +14.4% at 0.515, volume pace 1.28x
+- OTMC.V (ORETERRA METALS CORP): +21.7% at 0.14, volume pace 3.06x
+- NEXM.V (NEXMETALS MINING CORP): +16.7% at 1.05, volume pace 3.21x
 - INXS.V (GOLDINXS MINING CORP): +14.3% at 0.08, volume pace 0.0x
 - UGD.V (UNIGOLD INC.): +14.3% at 0.16, volume pace 0.16x
-- GQC.V (GOLDQUEST MINING CORP.): +13.8% at 0.66, volume pace 4.2x
+- TOM.V (TRINITY SILVER CORP): +13.6% at 0.125, volume pace 1.16x
+- CDPR.V (CERRO DE PASCO RESOURCES INC): +13.3% at 0.51, volume pace 1.26x
+- DEFN.V (DEFENSE METALS CORP): +13.3% at 0.085, volume pace 0.37x
 
 # TSX
 
@@ -111,7 +107,8 @@ Market: S&P/TSX Composite 34,779.31 on 2026-12-18 (day +0.7%, month +2.2%, year 
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- NFGC.TO (NEW FOUND GOLD CORP): +3.1% today at 1.845, last 30m +0.5%, volume pace 1.63x, rising since 2026-12-21T19:05:00+00:00
+- NAU.TO (Nevgold Corp.): +5.9% today at 0.54, last 30m +1.9%, volume pace 2.55x, rising since 2026-12-21T19:05:00+00:00
+- AIM.TO (AIMIA INC): +5.2% today at 3.02, last 30m +0.7%, volume pace 1.72x, rising since 2026-12-21T19:30:00+00:00
 
 ## TSX: top by relative volume at last close
 
@@ -128,13 +125,13 @@ Market: S&P/TSX Composite 34,779.31 on 2026-12-18 (day +0.7%, month +2.2%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- SAU.TO (ST AUGUSTINE GOLD AND COPPER LT): +31.8% at 0.145, volume pace 1.27x
-- LAC.TO (LITHIUM AMERICAS CORP): +12.4% at 1.675, volume pace 1.14x
-- VGC.TO (VALOR GOLD CORP): +9.9% at 1.44, volume pace 0.88x
-- ETG.TO (ENTREE RESOURCES LTD): +9.7% at 2.15, volume pace 0.89x
+- SAU.TO (ST AUGUSTINE GOLD AND COPPER LT): +36.4% at 0.15, volume pace 1.59x
+- LAC.TO (LITHIUM AMERICAS CORP): +12.1% at 1.67, volume pace 1.18x
+- ETG.TO (ENTREE RESOURCES LTD): +9.7% at 2.15, volume pace 0.91x
 - CAML.TO (CENTRAL ASIA METALS PLC): +9.5% at 2.08, volume pace 2.41x
-- SVA.TO (SERNOVA BIOTHERAPEUTICS INC): +6.2% at 0.085, volume pace 0.07x
-- AGMR.TO (SILVER MOUNTAIN RESOURCES INC): +5.5% at 1.93, volume pace 0.73x
-- BNKR.TO (BUNKER HILL MINING CORP): +5.2% at 1.02, volume pace 1.05x
-- OCG.TO (OUTCROP SILVER & GOLD CORPORATI): +4.5% at 0.1725, volume pace 0.88x
-- AIM.TO (AIMIA INC): +4.5% at 3.0, volume pace 1.91x
+- VGC.TO (VALOR GOLD CORP): +8.4% at 1.42, volume pace 0.92x
+- ELEF.TO (SILVER ELEPHANT MINING CORPORAT): +8.3% at 0.26, volume pace 0.84x
+- SVA.TO (SERNOVA BIOTHERAPEUTICS INC): +6.2% at 0.085, volume pace 0.05x
+- AGMR.TO (SILVER MOUNTAIN RESOURCES INC): +6.0% at 1.94, volume pace 1.02x
+- NAU.TO (Nevgold Corp.): +5.9% at 0.54, volume pace 2.55x
+- AIM.TO (AIMIA INC): +5.2% at 3.02, volume pace 1.72x
