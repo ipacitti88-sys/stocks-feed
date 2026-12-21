@@ -1,8 +1,8 @@
-# Stock feed — 2026-12-21T14:01-07:00
+# Stock feed — 2026-12-21T14:06-07:00
 
 Tracking 751 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-18. Intraday data as of: 2026-12-21T21:00:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 751.19 on 2026-12-18 (day +0.3%, month +4.9%, year -19.4%, downtrend); live -0.5% at 21:00
+Market: S&P/TSX Venture Composite 751.19 on 2026-12-18 (day +0.3%, month +4.9%, year -19.4%, downtrend); live -0.4% at 21:00
 Market: S&P/TSX Composite 34,779.31 on 2026-12-18 (day +0.7%, month +2.2%, year +11.3%, downtrend); live +0.5% at 21:00
 
 # TSX Venture
@@ -46,14 +46,13 @@ Market: S&P/TSX Composite 34,779.31 on 2026-12-18 (day +0.7%, month +2.2%, year 
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- LTH.V (LITHIUM IONIC CORP): +23.6% today at 0.34, last 30m +4.6%, volume pace 4.72x, rising since 2026-12-21T20:35:00+00:00
-- PUR.V (PREMIER AMERICAN URANIUM INC): +15.4% today at 0.225, last 30m +1.1%, volume pace 2.19x, rising since 2026-12-21T20:35:00+00:00
-- MMA.V (MIDNIGHT SUN MINING CORP): +12.1% today at 0.37, last 30m +4.2%, volume pace 5.55x, rising since 2026-12-21T20:50:00+00:00
-- RVG.V (REVIVAL GOLD INC): +10.9% today at 0.71, last 30m +1.4%, volume pace 3.85x, rising since 2026-12-21T20:35:00+00:00
-- PESO.V (PESORAMA INC): +6.8% today at 0.94, last 30m +1.1%, volume pace 3.67x, rising since 2026-12-21T20:50:00+00:00
-- REG.V (REGULUS RESOURCES INC): +5.7% today at 4.66, last 30m +0.2%, volume pace 2.73x, rising since 2026-12-21T20:35:00+00:00
-- KFR.V (KINGFISHER METALS CORP): +5.3% today at 1.19, last 30m +3.5%, volume pace 4.67x, rising since 2026-12-21T20:45:00+00:00
-- SALT.V (ATLAS SALT INC): +4.7% today at 2.115, last 30m +0.2%, volume pace 4.25x, rising since 2026-12-21T20:05:00+00:00
+- LTH.V (LITHIUM IONIC CORP): +21.8% today at 0.335, last 30m +3.1%, volume pace 4.72x, rising since 2026-12-21T20:35:00+00:00
+- RVG.V (REVIVAL GOLD INC): +10.9% today at 0.71, last 30m +1.4%, volume pace 3.8x, rising since 2026-12-21T20:35:00+00:00
+- PESO.V (PESORAMA INC): +6.8% today at 0.94, last 30m +1.1%, volume pace 3.63x, rising since 2026-12-21T20:50:00+00:00
+- KFR.V (KINGFISHER METALS CORP): +6.2% today at 1.2, last 30m +4.3%, volume pace 4.69x, rising since 2026-12-21T20:45:00+00:00
+- REG.V (REGULUS RESOURCES INC): +6.1% today at 4.68, last 30m +0.7%, volume pace 2.7x, rising since 2026-12-21T20:35:00+00:00
+- ROK.V (ROK RESOURCES INC): +4.3% today at 0.245, last 30m +2.1%, volume pace 2.09x, rising since 2026-12-21T21:00:00+00:00
+- SERV.V (ELEVATE SERVICE GROUP INC): +4.0% today at 2.6, last 30m +0.8%, volume pace 2.3x, rising since 2026-12-21T21:00:00+00:00
 
 ## TSX Venture: top by relative volume at last close
 
@@ -72,14 +71,14 @@ Market: S&P/TSX Composite 34,779.31 on 2026-12-18 (day +0.7%, month +2.2%, year 
 
 - GCUC.V (GREEN CANADA URANIUM CORP): +25.0% at 0.1, volume pace 1.37x
 - HWY.V (HIGHWAY 50 GOLD CORP): +24.1% at 0.36, volume pace 0.0x
-- LTH.V (LITHIUM IONIC CORP): +23.6% at 0.34, volume pace 4.72x
 - MANU.V (MANHATTAN URANIUM DISCOVERY COR): +22.2% at 0.11, volume pace 2.18x
+- LTH.V (LITHIUM IONIC CORP): +21.8% at 0.335, volume pace 4.72x
 - OTMC.V (ORETERRA METALS CORP): +17.4% at 0.135, volume pace 3.43x
-- PUR.V (PREMIER AMERICAN URANIUM INC): +15.4% at 0.225, volume pace 2.19x
 - INXS.V (GOLDINXS MINING CORP): +14.3% at 0.08, volume pace 0.0x
 - UGD.V (UNIGOLD INC.): +14.3% at 0.16, volume pace 0.16x
+- SKP.V (STRIKEPOINT GOLD INC): +13.7% at 1.41, volume pace 1.35x
 - TOM.V (TRINITY SILVER CORP): +13.6% at 0.125, volume pace 1.33x
-- DNTE.V (DANTE METALS CORP): +13.5% at 0.59, volume pace 1.37x
+- CDPR.V (CERRO DE PASCO RESOURCES INC): +13.3% at 0.51, volume pace 1.14x
 
 # TSX
 
@@ -110,7 +109,7 @@ Market: S&P/TSX Composite 34,779.31 on 2026-12-18 (day +0.7%, month +2.2%, year 
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- none
+- RIO.TO (RIO2 LIMITED): +3.1% today at 2.34, last 30m +0.9%, volume pace 1.9x, rising since 2026-12-21T21:00:00+00:00
 
 ## TSX: top by relative volume at last close
 
@@ -127,13 +126,13 @@ Market: S&P/TSX Composite 34,779.31 on 2026-12-18 (day +0.7%, month +2.2%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- SAU.TO (ST AUGUSTINE GOLD AND COPPER LT): +36.4% at 0.15, volume pace 1.19x
-- LAC.TO (LITHIUM AMERICAS CORP): +13.8% at 1.695, volume pace 1.27x
+- SAU.TO (ST AUGUSTINE GOLD AND COPPER LT): +40.9% at 0.155, volume pace 1.19x
+- LAC.TO (LITHIUM AMERICAS CORP): +14.8% at 1.71, volume pace 1.39x
 - CAML.TO (CENTRAL ASIA METALS PLC): +9.5% at 2.08, volume pace 2.41x
-- PYR.TO (PYROGENESIS INC): +7.1% at 0.15, volume pace 0.89x
-- VGC.TO (VALOR GOLD CORP): +6.9% at 1.4, volume pace 0.8x
+- ETG.TO (ENTREE RESOURCES LTD): +7.7% at 2.11, volume pace 1.09x
+- VGC.TO (VALOR GOLD CORP): +6.9% at 1.4, volume pace 0.88x
 - SVA.TO (SERNOVA BIOTHERAPEUTICS INC): +6.2% at 0.085, volume pace 0.25x
+- AGMR.TO (SILVER MOUNTAIN RESOURCES INC): +6.0% at 1.94, volume pace 0.96x
 - NAU.TO (Nevgold Corp.): +5.9% at 0.54, volume pace 2.05x
-- SNDY.TO (Sunday Lake Gold Corp.): +5.3% at 1.38, volume pace 0.94x
-- JOY.TO (JOURNEY ENERGY INC): +5.3% at 4.895, volume pace 0.98x
-- AGMR.TO (SILVER MOUNTAIN RESOURCES INC): +4.9% at 1.92, volume pace 0.91x
+- CIA.TO (CHAMPION IRON LIMITED): +5.1% at 1.65, volume pace 0.48x
+- JOY.TO (JOURNEY ENERGY INC): +5.0% at 4.88, volume pace 1.05x
