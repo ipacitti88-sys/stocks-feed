@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-22T08:01-07:00
+# Stock feed — 2026-12-22T08:31-07:00
 
-Tracking 752 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-21. Intraday data as of: 2026-12-22T15:05:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 752 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-21. Intraday data as of: 2026-12-22T15:35:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 748.45 on 2026-12-21 (day -0.4%, month +8.9%, year -20.6%, downtrend); live -0.5% at 15:05
-Market: S&P/TSX Composite 34,956.56 on 2026-12-21 (day +0.5%, month +5.3%, year +11.2%, uptrend); live -0.1% at 15:05
+Market: S&P/TSX Venture Composite 748.45 on 2026-12-21 (day -0.4%, month +8.9%, year -20.6%, downtrend); live +0.3% at 15:35
+Market: S&P/TSX Composite 34,956.56 on 2026-12-21 (day +0.5%, month +5.3%, year +11.2%, uptrend); live +0.3% at 15:35
 
 # TSX Venture
 
@@ -30,12 +30,14 @@ Market: S&P/TSX Composite 34,956.56 on 2026-12-21 (day +0.5%, month +5.3%, year 
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- CGNT.V (COPPER GIANT RESOURCES CORP): +9.1% today at 0.72, last 30m +4.3%, volume pace 5.86x, rising since 2026-12-22T14:45:00+00:00
-- ROK.V (ROK RESOURCES INC): +6.1% today at 0.26, last 30m +6.1%, volume pace 7.51x, rising since 2026-12-22T14:40:00+00:00
-- SCMI.V (SELKIRK COPPER MINES INC): +5.6% today at 0.76, last 30m +2.7%, volume pace 3.11x, rising since 2026-12-22T14:45:00+00:00
-- UCU.V (UCORE RARE METALS INC): +4.1% today at 2.05, last 30m +5.7%, volume pace 2.69x, rising since 2026-12-22T15:00:00+00:00
-- QTWO.V (Q2 METALS CORP): +3.6% today at 1.42, last 30m +3.6%, volume pace 1.88x, rising since 2026-12-22T15:05:00+00:00
-- FPC.V (FALCO RESOURCES LTD): +3.0% today at 0.34, last 30m +3.0%, volume pace 2.05x, rising since 2026-12-22T15:00:00+00:00
+- EMO.V (EMERITA RESOURCES CORP): +14.3% today at 0.12, last 30m +9.1%, volume pace 14.25x, rising since 2026-12-22T15:15:00+00:00
+- UCU.V (UCORE RARE METALS INC): +12.2% today at 2.21, last 30m +4.2%, volume pace 4.3x, rising since 2026-12-22T15:00:00+00:00
+- CGNT.V (COPPER GIANT RESOURCES CORP): +10.6% today at 0.73, last 30m +1.4%, volume pace 3.6x, rising since 2026-12-22T15:20:00+00:00
+- ROK.V (ROK RESOURCES INC): +6.1% today at 0.26, last 30m +6.1%, volume pace 7.61x, rising since 2026-12-22T14:40:00+00:00
+- KFR.V (KINGFISHER METALS CORP): +5.0% today at 1.26, last 30m +2.4%, volume pace 5.79x, rising since 2026-12-22T15:15:00+00:00
+- RECO.V (RECONNAISSANCE ENERGY AFRICA LT): +4.9% today at 0.64, last 30m +4.9%, volume pace 16.98x, rising since 2026-12-22T15:00:00+00:00
+- FPC.V (FALCO RESOURCES LTD): +4.5% today at 0.345, last 30m +1.5%, volume pace 1.74x, rising since 2026-12-22T15:00:00+00:00
+- SALT.V (ATLAS SALT INC): +4.0% today at 2.215, last 30m +2.1%, volume pace 3.23x, rising since 2026-12-22T15:20:00+00:00
 
 ## TSX Venture: top by relative volume at last close
 
@@ -52,16 +54,16 @@ Market: S&P/TSX Composite 34,956.56 on 2026-12-21 (day +0.5%, month +5.3%, year 
 
 ## TSX Venture: top gainers in latest intraday pass
 
-- GIII.V (REGEN III CORP): +28.6% at 0.09, volume pace 0.0x
-- LITH.V (LITHIUM CHILE INC): +21.4% at 0.17, volume pace 0.0x
-- WHN.V (WESTHAVEN GOLD CORP): +20.9% at 0.26, volume pace 6.36x
+- LITH.V (LITHIUM CHILE INC): +28.6% at 0.18, volume pace 9.83x
 - CGM.V (CANADIAN GOLDFIELDS DISCOVERY C): +20.0% at 0.12, volume pace 0.0x
-- RPX.V (RPX GOLD INC): +12.5% at 0.09, volume pace 0.54x
+- PURO.V (PLATAURO METALS CORP): +20.0% at 0.06, volume pace 0.0x
+- WHN.V (WESTHAVEN GOLD CORP): +18.6% at 0.255, volume pace 5.29x
+- ASE.V (ASANTE GOLD CORPORATION): +15.7% at 0.2025, volume pace 0.46x
+- EMO.V (EMERITA RESOURCES CORP): +14.3% at 0.12, volume pace 14.25x
+- GIII.V (REGEN III CORP): +14.3% at 0.08, volume pace 0.29x
 - SMN.V (SUN SUMMIT MINERALS CORP): +12.5% at 0.09, volume pace 0.0x
-- ASE.V (ASANTE GOLD CORPORATION): +11.4% at 0.195, volume pace 0.06x
-- STMP.V (STAMPER OIL AND GAS CORP): +11.1% at 0.05, volume pace 0.0x
-- VRR.V (VR RESOURCES LTD): +10.7% at 0.31, volume pace 0.0x
-- AURO.V (AURO METALS INC): +10.2% at 1.08, volume pace 2.14x
+- UCU.V (UCORE RARE METALS INC): +12.2% at 2.21, volume pace 4.3x
+- SUNV.V (Sun Valley Minerals Inc.): +11.1% at 0.7, volume pace 0.0x
 
 # TSX
 
@@ -88,7 +90,12 @@ Market: S&P/TSX Composite 34,956.56 on 2026-12-21 (day +0.5%, month +5.3%, year 
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- none
+- WILD.TO (WILDBRAIN LTD): +5.3% today at 1.4, last 30m +6.1%, volume pace 8.21x, rising since 2026-12-22T15:25:00+00:00
+- TMQ.TO (TRILOGY METALS INC): +4.4% today at 1.9, last 30m +4.4%, volume pace 2.18x, rising since 2026-12-22T15:25:00+00:00
+- PMET.TO (PMET RESOURCES INC): +4.2% today at 2.26, last 30m +2.3%, volume pace 1.52x, rising since 2026-12-22T15:20:00+00:00
+- NFGC.TO (NEW FOUND GOLD CORP): +3.9% today at 1.88, last 30m +3.0%, volume pace 2.63x, rising since 2026-12-22T15:25:00+00:00
+- FWZ.TO (Fireweed Metals Corp.): +3.6% today at 2.01, last 30m +6.3%, volume pace 2.92x, rising since 2026-12-22T15:30:00+00:00
+- HSTR.TO (HELIOSTAR METALS LTD): +3.2% today at 2.61, last 30m +0.8%, volume pace 4.04x, rising since 2026-12-22T15:25:00+00:00
 
 ## TSX: top by relative volume at last close
 
@@ -105,13 +112,13 @@ Market: S&P/TSX Composite 34,956.56 on 2026-12-21 (day +0.5%, month +5.3%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- AMC.TO (ARIZONA METALS CORP): +13.3% at 0.17, volume pace 12.88x
 - CFF.TO (CONIFEX TIMBER INC): +12.5% at 0.09, volume pace 0.0x
 - TELY.TO (TELYRX HOLDINGS INC): +11.4% at 0.98, volume pace 0.0x
+- TXP.TO (TOUCHSTONE EXPLORATION INC): +11.1% at 0.125, volume pace 6.5x
+- AMC.TO (ARIZONA METALS CORP): +6.7% at 0.16, volume pace 7.63x
+- ILLM.TO (iLLUMIN HOLDINGS INC): +6.6% at 0.485, volume pace 7.03x
 - NEXT.TO (NEXTSOURCE MATERIALS INC): +5.9% at 0.18, volume pace 0.17x
-- ILLM.TO (iLLUMIN HOLDINGS INC): +5.5% at 0.48, volume pace 10.87x
+- URE.TO (UR-ENERGY INC.): +5.8% at 0.55, volume pace 1.27x
+- WILD.TO (WILDBRAIN LTD): +5.3% at 1.4, volume pace 8.21x
 - PCA.TO (PHOENIX METALS CORP CLASS A): +5.0% at 0.84, volume pace 0.0x
-- FT.TO (FORTUNE MNRL J): +3.9% at 0.0675, volume pace 0.28x
-- URE.TO (UR-ENERGY INC.): +3.9% at 0.54, volume pace 1.08x
-- SAU.TO (ST AUGUSTINE GOLD AND COPPER LT): +3.3% at 0.155, volume pace 0.0x
-- NCF.TO (NORTHCLIFF RESOURCES LTD): +3.2% at 0.325, volume pace 1.11x
+- ARA.TO (ACLARA RESOURCES INC): +4.8% at 2.18, volume pace 0.67x
