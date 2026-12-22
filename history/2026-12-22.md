@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-22T09:31-07:00
+# Stock feed — 2026-12-22T10:01-07:00
 
-Tracking 752 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-21. Intraday data as of: 2026-12-22T16:35:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 752 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-21. Intraday data as of: 2026-12-22T17:05:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 748.45 on 2026-12-21 (day -0.4%, month +8.9%, year -20.6%, downtrend); live -0.5% at 16:35
-Market: S&P/TSX Composite 34,956.56 on 2026-12-21 (day +0.5%, month +5.3%, year +11.2%, uptrend); live -0.1% at 16:35
+Market: S&P/TSX Venture Composite 748.45 on 2026-12-21 (day -0.4%, month +8.9%, year -20.6%, downtrend); live -0.5% at 17:05
+Market: S&P/TSX Composite 34,956.56 on 2026-12-21 (day +0.5%, month +5.3%, year +11.2%, uptrend); live -0.2% at 17:05
 
 # TSX Venture
 
@@ -30,9 +30,9 @@ Market: S&P/TSX Composite 34,956.56 on 2026-12-21 (day +0.5%, month +5.3%, year 
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- PPP.V (PROSPECTOR METALS CORP): +4.2% today at 0.5, last 30m +1.0%, volume pace 4.16x, rising since 2026-12-22T15:35:00+00:00
-- AFM.V (ALPHAMIN RESOURCES CORP.): +3.6% today at 1.16, last 30m +0.4%, volume pace 3.21x, rising since 2026-12-22T16:20:00+00:00
-- MGM.V (MAPLE GOLD MINES LTD): +3.3% today at 2.17, last 30m +2.8%, volume pace 3.25x, rising since 2026-12-22T16:30:00+00:00
+- BUFF.V (BUFFALO POTASH CORPORATION): +7.5% today at 1.0, last 30m +6.4%, volume pace 4.21x, rising since 2026-12-22T16:40:00+00:00
+- KFR.V (KINGFISHER METALS CORP): +5.0% today at 1.26, last 30m +0.8%, volume pace 5.69x, rising since 2026-12-22T16:45:00+00:00
+- MGM.V (MAPLE GOLD MINES LTD): +3.3% today at 2.17, last 30m +2.8%, volume pace 3.26x, rising since 2026-12-22T16:30:00+00:00
 
 ## TSX Venture: top by relative volume at last close
 
@@ -49,15 +49,15 @@ Market: S&P/TSX Composite 34,956.56 on 2026-12-21 (day +0.5%, month +5.3%, year 
 
 ## TSX Venture: top gainers in latest intraday pass
 
-- LITH.V (LITHIUM CHILE INC): +28.6% at 0.18, volume pace 14.74x
-- WHN.V (WESTHAVEN GOLD CORP): +20.9% at 0.26, volume pace 3.22x
+- LITH.V (LITHIUM CHILE INC): +32.1% at 0.185, volume pace 12.3x
+- WHN.V (WESTHAVEN GOLD CORP): +20.9% at 0.26, volume pace 3.39x
 - CGM.V (CANADIAN GOLDFIELDS DISCOVERY C): +20.0% at 0.12, volume pace 0.0x
 - PURO.V (PLATAURO METALS CORP): +20.0% at 0.06, volume pace 0.15x
-- CRG.V (CROSSROADS GOLD CORP): +17.4% at 0.135, volume pace 0.22x
-- DEC.V (DECADE RESOURCES LTD.): +14.3% at 0.08, volume pace 0.24x
-- EMO.V (EMERITA RESOURCES CORP): +14.3% at 0.12, volume pace 7.54x
+- FHR.V (FIDDLEHEAD RESOURCES CORP): +16.7% at 0.07, volume pace 0.0x
+- DEC.V (DECADE RESOURCES LTD.): +14.3% at 0.08, volume pace 0.47x
 - GIII.V (REGEN III CORP): +14.3% at 0.08, volume pace 0.29x
-- UCU.V (UCORE RARE METALS INC): +12.7% at 2.22, volume pace 4.24x
+- IRR.V (IRRUPTIVE METALS CORP): +13.2% at 0.6, volume pace 0.44x
+- CRG.V (CROSSROADS GOLD CORP): +13.0% at 0.13, volume pace 3.14x
 - SMN.V (SUN SUMMIT MINERALS CORP): +12.5% at 0.09, volume pace 0.0x
 
 # TSX
@@ -85,7 +85,7 @@ Market: S&P/TSX Composite 34,956.56 on 2026-12-21 (day +0.5%, month +5.3%, year 
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- none
+- WILD.TO (WILDBRAIN LTD): +4.5% today at 1.39, last 30m +7.8%, volume pace 3.85x, rising since 2026-12-22T17:00:00+00:00
 
 ## TSX: top by relative volume at last close
 
@@ -102,13 +102,13 @@ Market: S&P/TSX Composite 34,956.56 on 2026-12-21 (day +0.5%, month +5.3%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- MDNA.TO (MEDICENNA THERAPEUTICS CORP): +11.4% at 0.195, volume pace 0.0x
-- TXP.TO (TOUCHSTONE EXPLORATION INC): +11.1% at 0.125, volume pace 3.83x
-- LGO.TO (LARGO INC): +8.3% at 0.325, volume pace 6.32x
-- AMC.TO (ARIZONA METALS CORP): +6.7% at 0.16, volume pace 5.02x
-- ILLM.TO (iLLUMIN HOLDINGS INC): +6.6% at 0.485, volume pace 6.3x
+- TXP.TO (TOUCHSTONE EXPLORATION INC): +13.3% at 0.1275, volume pace 2.18x
+- MDNA.TO (MEDICENNA THERAPEUTICS CORP): +11.4% at 0.195, volume pace 0.53x
+- LGO.TO (LARGO INC): +8.3% at 0.325, volume pace 6.36x
+- AMC.TO (ARIZONA METALS CORP): +6.7% at 0.16, volume pace 4.31x
 - NEXT.TO (NEXTSOURCE MATERIALS INC): +5.9% at 0.18, volume pace 0.17x
 - PCA.TO (PHOENIX METALS CORP CLASS A): +5.0% at 0.84, volume pace 0.0x
-- ELR.TO (EASTERN PLATINUM LIMITED): +4.3% at 0.12, volume pace 0.0x
-- ARN.TO (ASARIAN ENERGY LIMITED): +4.3% at 0.365, volume pace 0.31x
-- GCU.TO (GUNNISON COPPER CORP): +3.5% at 0.295, volume pace 0.41x
+- WILD.TO (WILDBRAIN LTD): +4.5% at 1.39, volume pace 3.85x
+- ILLM.TO (iLLUMIN HOLDINGS INC): +4.4% at 0.475, volume pace 4.52x
+- ELR.TO (EASTERN PLATINUM LIMITED): +4.3% at 0.12, volume pace 0.06x
+- ARN.TO (ASARIAN ENERGY LIMITED): +4.3% at 0.365, volume pace 0.74x
