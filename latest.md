@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-22T11:31-07:00
+# Stock feed — 2026-12-22T12:01-07:00
 
-Tracking 752 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-21. Intraday data as of: 2026-12-22T18:35:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 752 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-21. Intraday data as of: 2026-12-22T19:05:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 748.45 on 2026-12-21 (day -0.4%, month +8.9%, year -20.6%, downtrend); live -0.6% at 18:35
-Market: S&P/TSX Composite 34,956.56 on 2026-12-21 (day +0.5%, month +5.3%, year +11.2%, uptrend); live -0.2% at 18:35
+Market: S&P/TSX Venture Composite 748.45 on 2026-12-21 (day -0.4%, month +8.9%, year -20.6%, downtrend); live -0.4% at 19:05
+Market: S&P/TSX Composite 34,956.56 on 2026-12-21 (day +0.5%, month +5.3%, year +11.2%, uptrend); live -0.1% at 19:05
 
 # TSX Venture
 
@@ -31,11 +31,11 @@ Market: S&P/TSX Composite 34,956.56 on 2026-12-21 (day +0.5%, month +5.3%, year 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
 - EMO.V (EMERITA RESOURCES CORP): +19.1% today at 0.125, last 30m +8.7%, volume pace 4.49x, rising since 2026-12-22T17:15:00+00:00
-- UCU.V (UCORE RARE METALS INC): +11.7% today at 2.2, last 30m +1.4%, volume pace 3.0x, rising since 2026-12-22T18:20:00+00:00
-- CGNT.V (COPPER GIANT RESOURCES CORP): +4.5% today at 0.69, last 30m +1.5%, volume pace 3.34x, rising since 2026-12-22T18:25:00+00:00
-- AFM.V (ALPHAMIN RESOURCES CORP.): +4.0% today at 1.165, last 30m +0.4%, volume pace 2.17x, rising since 2026-12-22T18:20:00+00:00
-- PAIN.V (VECTOR SCIENCE AND THERAPEUTICS): +3.8% today at 2.44, last 30m +5.6%, volume pace 8.17x, rising since 2026-12-22T18:05:00+00:00
-- ZDC.V (ZEDCOR INC): +3.1% today at 5.65, last 30m +0.4%, volume pace 2.58x, rising since 2026-12-22T18:30:00+00:00
+- UCU.V (UCORE RARE METALS INC): +12.9% today at 2.225, last 30m +1.1%, volume pace 2.95x, rising since 2026-12-22T18:20:00+00:00
+- BUFF.V (BUFFALO POTASH CORPORATION): +6.5% today at 0.99, last 30m +2.1%, volume pace 2.8x, rising since 2026-12-22T18:50:00+00:00
+- CGNT.V (COPPER GIANT RESOURCES CORP): +6.1% today at 0.7, last 30m +1.4%, volume pace 3.05x, rising since 2026-12-22T19:00:00+00:00
+- SCMI.V (SELKIRK COPPER MINES INC): +4.2% today at 0.75, last 30m +2.0%, volume pace 2.07x, rising since 2026-12-22T19:00:00+00:00
+- KFR.V (KINGFISHER METALS CORP): +4.2% today at 1.25, last 30m +0.8%, volume pace 3.63x, rising since 2026-12-22T18:45:00+00:00
 
 ## TSX Venture: top by relative volume at last close
 
@@ -52,16 +52,16 @@ Market: S&P/TSX Composite 34,956.56 on 2026-12-21 (day +0.5%, month +5.3%, year 
 
 ## TSX Venture: top gainers in latest intraday pass
 
-- LITH.V (LITHIUM CHILE INC): +28.6% at 0.18, volume pace 7.77x
-- WHN.V (WESTHAVEN GOLD CORP): +20.9% at 0.26, volume pace 2.06x
+- LITH.V (LITHIUM CHILE INC): +42.9% at 0.2, volume pace 7.5x
+- CRE.V (CRITICAL ELEMENTS LITHIUM CORPO): +22.7% at 0.27, volume pace 2.1x
 - EMO.V (EMERITA RESOURCES CORP): +19.1% at 0.125, volume pace 4.49x
+- WHN.V (WESTHAVEN GOLD CORP): +16.3% at 0.25, volume pace 1.87x
 - CGM.V (CANADIAN GOLDFIELDS DISCOVERY C): +15.0% at 0.115, volume pace 1.33x
-- DEC.V (DECADE RESOURCES LTD.): +14.3% at 0.08, volume pace 0.49x
+- DEC.V (DECADE RESOURCES LTD.): +14.3% at 0.08, volume pace 0.5x
 - GIII.V (REGEN III CORP): +14.3% at 0.08, volume pace 0.29x
+- OGO.V (ORGANTO FOODS INC): +13.6% at 0.25, volume pace 7.69x
 - IRR.V (IRRUPTIVE METALS CORP): +13.2% at 0.6, volume pace 0.64x
-- SMN.V (SUN SUMMIT MINERALS CORP): +12.5% at 0.09, volume pace 0.0x
-- WGF.V (WESCAN GOLDFIELDS INC): +12.5% at 0.09, volume pace 0.0x
-- UCU.V (UCORE RARE METALS INC): +11.7% at 2.2, volume pace 3.0x
+- UCU.V (UCORE RARE METALS INC): +12.9% at 2.225, volume pace 2.95x
 
 # TSX
 
@@ -88,7 +88,7 @@ Market: S&P/TSX Composite 34,956.56 on 2026-12-21 (day +0.5%, month +5.3%, year 
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- EDCU.TO (EDGE COPPER CORPORATION): +3.7% today at 0.28, last 30m +1.8%, volume pace 2.91x, rising since 2026-12-22T17:15:00+00:00
+- WILD.TO (WILDBRAIN LTD): +5.3% today at 1.4, last 30m +1.4%, volume pace 5.34x, rising since 2026-12-22T18:55:00+00:00
 
 ## TSX: top by relative volume at last close
 
@@ -107,11 +107,11 @@ Market: S&P/TSX Composite 34,956.56 on 2026-12-21 (day +0.5%, month +5.3%, year 
 
 - MDNA.TO (MEDICENNA THERAPEUTICS CORP): +11.4% at 0.195, volume pace 1.03x
 - TXP.TO (TOUCHSTONE EXPLORATION INC): +11.1% at 0.125, volume pace 1.91x
-- LGO.TO (LARGO INC): +10.0% at 0.33, volume pace 2.47x
-- NEXT.TO (NEXTSOURCE MATERIALS INC): +8.8% at 0.185, volume pace 0.02x
+- NEXT.TO (NEXTSOURCE MATERIALS INC): +8.8% at 0.185, volume pace 0.09x
 - AMC.TO (ARIZONA METALS CORP): +6.7% at 0.16, volume pace 4.49x
+- WILD.TO (WILDBRAIN LTD): +5.3% at 1.4, volume pace 5.34x
+- NFGC.TO (NEW FOUND GOLD CORP): +5.2% at 1.905, volume pace 1.39x
+- LGO.TO (LARGO INC): +5.0% at 0.315, volume pace 2.91x
 - PCA.TO (PHOENIX METALS CORP CLASS A): +5.0% at 0.84, volume pace 0.0x
-- ILLM.TO (iLLUMIN HOLDINGS INC): +4.4% at 0.475, volume pace 2.87x
-- NFGC.TO (NEW FOUND GOLD CORP): +3.9% at 1.88, volume pace 1.38x
-- WILD.TO (WILDBRAIN LTD): +3.8% at 1.38, volume pace 5.97x
-- EDCU.TO (EDGE COPPER CORPORATION): +3.7% at 0.28, volume pace 2.91x
+- ARA.TO (ACLARA RESOURCES INC): +4.8% at 2.18, volume pace 0.5x
+- ILLM.TO (iLLUMIN HOLDINGS INC): +4.4% at 0.475, volume pace 3.03x
