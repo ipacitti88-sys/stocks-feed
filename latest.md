@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-21T15:28-07:00
+# Stock feed — 2026-12-22T08:01-07:00
 
-Tracking 752 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-21. Intraday data as of: 2026-12-21T21:00:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 752 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-21. Intraday data as of: 2026-12-22T15:05:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 748.45 on 2026-12-21 (day -0.4%, month +8.9%, year -20.6%, downtrend)
-Market: S&P/TSX Composite 34,956.56 on 2026-12-21 (day +0.5%, month +5.3%, year +11.2%, uptrend)
+Market: S&P/TSX Venture Composite 748.45 on 2026-12-21 (day -0.4%, month +8.9%, year -20.6%, downtrend); live -0.5% at 15:05
+Market: S&P/TSX Composite 34,956.56 on 2026-12-21 (day +0.5%, month +5.3%, year +11.2%, uptrend); live -0.1% at 15:05
 
 # TSX Venture
 
@@ -30,13 +30,12 @@ Market: S&P/TSX Composite 34,956.56 on 2026-12-21 (day +0.5%, month +5.3%, year 
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- LTH.V (LITHIUM IONIC CORP): +21.8% today at 0.335, last 30m +3.1%, volume pace 4.72x, rising since 2026-12-21T20:35:00+00:00
-- RVG.V (REVIVAL GOLD INC): +10.9% today at 0.71, last 30m +1.4%, volume pace 3.8x, rising since 2026-12-21T20:35:00+00:00
-- PESO.V (PESORAMA INC): +6.8% today at 0.94, last 30m +1.1%, volume pace 3.63x, rising since 2026-12-21T20:50:00+00:00
-- KFR.V (KINGFISHER METALS CORP): +6.2% today at 1.2, last 30m +4.3%, volume pace 4.69x, rising since 2026-12-21T20:45:00+00:00
-- REG.V (REGULUS RESOURCES INC): +6.1% today at 4.68, last 30m +0.7%, volume pace 2.7x, rising since 2026-12-21T20:35:00+00:00
-- ROK.V (ROK RESOURCES INC): +4.3% today at 0.245, last 30m +2.1%, volume pace 2.09x, rising since 2026-12-21T21:00:00+00:00
-- SERV.V (ELEVATE SERVICE GROUP INC): +4.0% today at 2.6, last 30m +0.8%, volume pace 2.3x, rising since 2026-12-21T21:00:00+00:00
+- CGNT.V (COPPER GIANT RESOURCES CORP): +9.1% today at 0.72, last 30m +4.3%, volume pace 5.86x, rising since 2026-12-22T14:45:00+00:00
+- ROK.V (ROK RESOURCES INC): +6.1% today at 0.26, last 30m +6.1%, volume pace 7.51x, rising since 2026-12-22T14:40:00+00:00
+- SCMI.V (SELKIRK COPPER MINES INC): +5.6% today at 0.76, last 30m +2.7%, volume pace 3.11x, rising since 2026-12-22T14:45:00+00:00
+- UCU.V (UCORE RARE METALS INC): +4.1% today at 2.05, last 30m +5.7%, volume pace 2.69x, rising since 2026-12-22T15:00:00+00:00
+- QTWO.V (Q2 METALS CORP): +3.6% today at 1.42, last 30m +3.6%, volume pace 1.88x, rising since 2026-12-22T15:05:00+00:00
+- FPC.V (FALCO RESOURCES LTD): +3.0% today at 0.34, last 30m +3.0%, volume pace 2.05x, rising since 2026-12-22T15:00:00+00:00
 
 ## TSX Venture: top by relative volume at last close
 
@@ -53,16 +52,16 @@ Market: S&P/TSX Composite 34,956.56 on 2026-12-21 (day +0.5%, month +5.3%, year 
 
 ## TSX Venture: top gainers in latest intraday pass
 
-- GCUC.V (GREEN CANADA URANIUM CORP): +25.0% at 0.1, volume pace 1.37x
-- HWY.V (HIGHWAY 50 GOLD CORP): +24.1% at 0.36, volume pace 0.0x
-- MANU.V (MANHATTAN URANIUM DISCOVERY COR): +22.2% at 0.11, volume pace 2.18x
-- LTH.V (LITHIUM IONIC CORP): +21.8% at 0.335, volume pace 4.72x
-- OTMC.V (ORETERRA METALS CORP): +17.4% at 0.135, volume pace 3.43x
-- INXS.V (GOLDINXS MINING CORP): +14.3% at 0.08, volume pace 0.0x
-- UGD.V (UNIGOLD INC.): +14.3% at 0.16, volume pace 0.16x
-- SKP.V (STRIKEPOINT GOLD INC): +13.7% at 1.41, volume pace 1.35x
-- TOM.V (TRINITY SILVER CORP): +13.6% at 0.125, volume pace 1.33x
-- CDPR.V (CERRO DE PASCO RESOURCES INC): +13.3% at 0.51, volume pace 1.14x
+- GIII.V (REGEN III CORP): +28.6% at 0.09, volume pace 0.0x
+- LITH.V (LITHIUM CHILE INC): +21.4% at 0.17, volume pace 0.0x
+- WHN.V (WESTHAVEN GOLD CORP): +20.9% at 0.26, volume pace 6.36x
+- CGM.V (CANADIAN GOLDFIELDS DISCOVERY C): +20.0% at 0.12, volume pace 0.0x
+- RPX.V (RPX GOLD INC): +12.5% at 0.09, volume pace 0.54x
+- SMN.V (SUN SUMMIT MINERALS CORP): +12.5% at 0.09, volume pace 0.0x
+- ASE.V (ASANTE GOLD CORPORATION): +11.4% at 0.195, volume pace 0.06x
+- STMP.V (STAMPER OIL AND GAS CORP): +11.1% at 0.05, volume pace 0.0x
+- VRR.V (VR RESOURCES LTD): +10.7% at 0.31, volume pace 0.0x
+- AURO.V (AURO METALS INC): +10.2% at 1.08, volume pace 2.14x
 
 # TSX
 
@@ -89,7 +88,7 @@ Market: S&P/TSX Composite 34,956.56 on 2026-12-21 (day +0.5%, month +5.3%, year 
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- RIO.TO (RIO2 LIMITED): +3.1% today at 2.34, last 30m +0.9%, volume pace 1.9x, rising since 2026-12-21T21:00:00+00:00
+- none
 
 ## TSX: top by relative volume at last close
 
@@ -106,13 +105,13 @@ Market: S&P/TSX Composite 34,956.56 on 2026-12-21 (day +0.5%, month +5.3%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- SAU.TO (ST AUGUSTINE GOLD AND COPPER LT): +40.9% at 0.155, volume pace 1.19x
-- LAC.TO (LITHIUM AMERICAS CORP): +14.8% at 1.71, volume pace 1.39x
-- CAML.TO (CENTRAL ASIA METALS PLC): +9.5% at 2.08, volume pace 2.41x
-- ETG.TO (ENTREE RESOURCES LTD): +7.7% at 2.11, volume pace 1.09x
-- VGC.TO (VALOR GOLD CORP): +6.9% at 1.4, volume pace 0.88x
-- SVA.TO (SERNOVA BIOTHERAPEUTICS INC): +6.2% at 0.085, volume pace 0.25x
-- AGMR.TO (SILVER MOUNTAIN RESOURCES INC): +6.0% at 1.94, volume pace 0.96x
-- NAU.TO (Nevgold Corp.): +5.9% at 0.54, volume pace 2.05x
-- CIA.TO (CHAMPION IRON LIMITED): +5.1% at 1.65, volume pace 0.48x
-- JOY.TO (JOURNEY ENERGY INC): +5.0% at 4.88, volume pace 1.05x
+- AMC.TO (ARIZONA METALS CORP): +13.3% at 0.17, volume pace 12.88x
+- CFF.TO (CONIFEX TIMBER INC): +12.5% at 0.09, volume pace 0.0x
+- TELY.TO (TELYRX HOLDINGS INC): +11.4% at 0.98, volume pace 0.0x
+- NEXT.TO (NEXTSOURCE MATERIALS INC): +5.9% at 0.18, volume pace 0.17x
+- ILLM.TO (iLLUMIN HOLDINGS INC): +5.5% at 0.48, volume pace 10.87x
+- PCA.TO (PHOENIX METALS CORP CLASS A): +5.0% at 0.84, volume pace 0.0x
+- FT.TO (FORTUNE MNRL J): +3.9% at 0.0675, volume pace 0.28x
+- URE.TO (UR-ENERGY INC.): +3.9% at 0.54, volume pace 1.08x
+- SAU.TO (ST AUGUSTINE GOLD AND COPPER LT): +3.3% at 0.155, volume pace 0.0x
+- NCF.TO (NORTHCLIFF RESOURCES LTD): +3.2% at 0.325, volume pace 1.11x
