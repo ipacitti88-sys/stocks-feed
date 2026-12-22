@@ -1,4 +1,4 @@
-# Stock feed — 2026-12-22T14:01-07:00
+# Stock feed — 2026-12-22T14:06-07:00
 
 Tracking 752 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-21. Intraday data as of: 2026-12-22T21:00:00+00:00 (Yahoo, ~15 min delayed).
 
@@ -33,6 +33,7 @@ Market: S&P/TSX Composite 34,956.56 on 2026-12-21 (day +0.5%, month +5.3%, year 
 - EMO.V (EMERITA RESOURCES CORP): +23.8% today at 0.13, last 30m +4.0%, volume pace 2.47x, rising since 2026-12-22T20:30:00+00:00
 - BUFF.V (BUFFALO POTASH CORPORATION): +14.0% today at 1.06, last 30m +0.9%, volume pace 3.36x, rising since 2026-12-22T21:00:00+00:00
 - CGNT.V (COPPER GIANT RESOURCES CORP): +9.1% today at 0.72, last 30m +2.9%, volume pace 2.32x, rising since 2026-12-22T20:35:00+00:00
+- AFM.V (ALPHAMIN RESOURCES CORP.): +6.2% today at 1.19, last 30m +0.8%, volume pace 1.94x, rising since 2026-12-22T21:00:00+00:00
 - SCMI.V (SELKIRK COPPER MINES INC): +5.6% today at 0.76, last 30m +0.7%, volume pace 1.56x, rising since 2026-12-22T20:55:00+00:00
 
 ## TSX Venture: top by relative volume at last close
