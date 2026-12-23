@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-23T09:31-07:00
+# Stock feed — 2026-12-23T10:01-07:00
 
-Tracking 754 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-22. Intraday data as of: 2026-12-23T16:35:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 754 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-22. Intraday data as of: 2026-12-23T17:05:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 740.55 on 2026-12-22 (day -1.1%, month +3.9%, year -24.3%, downtrend); live +0.4% at 16:35
-Market: S&P/TSX Composite 34,952.24 on 2026-12-22 (day -0.0%, month +2.5%, year +10.1%, uptrend); live +0.5% at 16:35
+Market: S&P/TSX Venture Composite 740.55 on 2026-12-22 (day -1.1%, month +3.9%, year -24.3%, downtrend); live +0.5% at 17:05
+Market: S&P/TSX Composite 34,952.24 on 2026-12-22 (day -0.0%, month +2.5%, year +10.1%, uptrend); live +0.7% at 17:05
 
 # TSX Venture
 
@@ -36,15 +36,17 @@ Market: S&P/TSX Composite 34,952.24 on 2026-12-22 (day -0.0%, month +2.5%, year 
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- BUFF.V (BUFFALO POTASH CORPORATION): +12.4% today at 1.18, last 30m +5.4%, volume pace 4.34x, rising since 2026-12-23T16:15:00+00:00
-- PLSR.V (PULSAR HELIUM INC): +10.2% today at 0.81, last 30m +3.9%, volume pace 2.53x, rising since 2026-12-23T16:00:00+00:00
-- LIXX.V (SURGE BATTERY METALS INC): +9.5% today at 0.405, last 30m +8.0%, volume pace 1.56x, rising since 2026-12-23T16:35:00+00:00
-- UCU.V (UCORE RARE METALS INC): +8.9% today at 2.44, last 30m +1.7%, volume pace 6.82x, rising since 2026-12-23T16:30:00+00:00
-- KFR.V (KINGFISHER METALS CORP): +5.7% today at 1.29, last 30m +0.8%, volume pace 4.82x, rising since 2026-12-23T15:15:00+00:00
-- TUD.V (TUDOR GOLD CORP): +5.7% today at 0.465, last 30m +1.1%, volume pace 3.2x, rising since 2026-12-23T16:10:00+00:00
-- BRVO.V (BRAVO MINING CORP): +4.3% today at 1.7, last 30m +0.6%, volume pace 2.9x, rising since 2026-12-23T16:10:00+00:00
-- EOG.V (ECO ATLANTIC OIL AND GAS LTD): +3.7% today at 0.84, last 30m +1.2%, volume pace 3.36x, rising since 2026-12-23T16:30:00+00:00
-- KTN.V (KOOTENAY SILVER INC): +3.0% today at 0.68, last 30m +4.6%, volume pace 4.16x, rising since 2026-12-23T15:00:00+00:00
+- BUFF.V (BUFFALO POTASH CORPORATION): +15.2% today at 1.21, last 30m +2.5%, volume pace 8.39x, rising since 2026-12-23T16:15:00+00:00
+- WHN.V (WESTHAVEN GOLD CORP): +13.5% today at 0.295, last 30m +1.7%, volume pace 6.86x, rising since 2026-12-23T16:50:00+00:00
+- PLSR.V (PULSAR HELIUM INC): +8.8% today at 0.8, last 30m +2.6%, volume pace 2.42x, rising since 2026-12-23T16:00:00+00:00
+- CDPR.V (CERRO DE PASCO RESOURCES INC): +7.5% today at 0.57, last 30m +3.6%, volume pace 2.61x, rising since 2026-12-23T16:40:00+00:00
+- AGX.V (SILVER X MINING CORP): +7.5% today at 0.43, last 30m +3.6%, volume pace 1.77x, rising since 2026-12-23T16:45:00+00:00
+- KFR.V (KINGFISHER METALS CORP): +6.6% today at 1.3, last 30m +0.8%, volume pace 3.73x, rising since 2026-12-23T16:55:00+00:00
+- PAIN.V (VECTOR SCIENCE AND THERAPEUTICS): +5.5% today at 2.51, last 30m +0.8%, volume pace 7.74x, rising since 2026-12-23T16:45:00+00:00
+- RECO.V (RECONNAISSANCE ENERGY AFRICA LT): +4.8% today at 0.65, last 30m +1.6%, volume pace 2.54x, rising since 2026-12-23T16:55:00+00:00
+- ZDC.V (ZEDCOR INC): +4.5% today at 5.87, last 30m +0.3%, volume pace 1.92x, rising since 2026-12-23T16:35:00+00:00
+- NEXG.V (NEXGOLD MINING CORP): +3.8% today at 0.55, last 30m +1.9%, volume pace 3.21x, rising since 2026-12-23T17:00:00+00:00
+- REG.V (REGULUS RESOURCES INC): +3.5% today at 4.8, last 30m +1.1%, volume pace 3.25x, rising since 2026-12-23T17:00:00+00:00
 
 ## TSX Venture: top by relative volume at last close
 
@@ -61,16 +63,16 @@ Market: S&P/TSX Composite 34,952.24 on 2026-12-22 (day -0.0%, month +2.5%, year 
 
 ## TSX Venture: top gainers in latest intraday pass
 
-- STRM.V (STORM EXPLORATION INC): +33.3% at 0.4, volume pace 3.53x
+- STRM.V (STORM EXPLORATION INC): +33.3% at 0.4, volume pace 4.18x
 - SILV.V (SILVER VALLEY METALS CORP): +33.3% at 0.08, volume pace 0.0x
 - GIII.V (REGEN III CORP): +28.6% at 0.09, volume pace 2.19x
-- ALTU.V (ALTURA ENERGY CORP): +25.0% at 0.15, volume pace 2.74x
-- CCMM.V (COYOTE COPPER MINES INC): +20.9% at 0.26, volume pace 0.22x
-- ENW.V (ENWAVE CORP): +20.0% at 0.21, volume pace 6.37x
+- ALTU.V (ALTURA ENERGY CORP): +25.0% at 0.15, volume pace 3.79x
+- ENW.V (ENWAVE CORP): +22.9% at 0.215, volume pace 5.85x
+- CCMM.V (COYOTE COPPER MINES INC): +18.6% at 0.255, volume pace 1.1x
 - IRR.V (IRRUPTIVE METALS CORP): +16.7% at 0.7, volume pace 0.0x
-- EU.V (ENCORE ENERGY CORP): +14.6% at 0.63, volume pace 1.17x
+- BUFF.V (BUFFALO POTASH CORPORATION): +15.2% at 1.21, volume pace 8.39x
+- EU.V (ENCORE ENERGY CORP): +13.6% at 0.625, volume pace 1.18x
 - RZL.V (RZOLV TECHNOLOGIES INC): +13.6% at 0.125, volume pace 0.28x
-- SCD.V (SCANDIUM CANADA LTD): +13.3% at 0.17, volume pace 5.66x
 
 # TSX
 
@@ -99,11 +101,12 @@ Market: S&P/TSX Composite 34,952.24 on 2026-12-22 (day -0.0%, month +2.5%, year 
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- ARA.TO (ACLARA RESOURCES INC): +22.4% today at 2.68, last 30m +2.3%, volume pace 2.18x, rising since 2026-12-23T16:20:00+00:00
-- EDCU.TO (EDGE COPPER CORPORATION): +10.9% today at 0.305, last 30m +1.7%, volume pace 2.13x, rising since 2026-12-23T16:25:00+00:00
-- CHLT.TO (CUSTOM HEALTH HOLDINGS INC): +8.2% today at 4.49, last 30m +2.3%, volume pace 5.96x, rising since 2026-12-23T15:55:00+00:00
-- FWZ.TO (Fireweed Metals Corp.): +6.6% today at 2.025, last 30m +1.2%, volume pace 6.33x, rising since 2026-12-23T16:30:00+00:00
-- TMQ.TO (TRILOGY METALS INC): +5.5% today at 1.93, last 30m +1.6%, volume pace 2.48x, rising since 2026-12-23T16:25:00+00:00
+- ARA.TO (ACLARA RESOURCES INC): +26.5% today at 2.77, last 30m +3.4%, volume pace 2.88x, rising since 2026-12-23T16:20:00+00:00
+- CHLT.TO (CUSTOM HEALTH HOLDINGS INC): +8.7% today at 4.51, last 30m +2.7%, volume pace 5.09x, rising since 2026-12-23T15:55:00+00:00
+- NOU.TO (NOUVEAU MONDE GRAPHITE INC): +8.2% today at 1.06, last 30m +1.4%, volume pace 1.71x, rising since 2026-12-23T16:40:00+00:00
+- FWZ.TO (Fireweed Metals Corp.): +7.4% today at 2.04, last 30m +0.7%, volume pace 5.7x, rising since 2026-12-23T16:30:00+00:00
+- LAC.TO (LITHIUM AMERICAS CORP): +6.9% today at 1.785, last 30m +0.8%, volume pace 1.6x, rising since 2026-12-23T16:55:00+00:00
+- TMQ.TO (TRILOGY METALS INC): +6.6% today at 1.95, last 30m +0.8%, volume pace 2.29x, rising since 2026-12-23T16:25:00+00:00
 
 ## TSX: top by relative volume at last close
 
@@ -120,13 +123,13 @@ Market: S&P/TSX Composite 34,952.24 on 2026-12-22 (day -0.0%, month +2.5%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- LGO.TO (LARGO INC): +25.4% at 0.395, volume pace 4.75x
-- ARA.TO (ACLARA RESOURCES INC): +22.4% at 2.68, volume pace 2.18x
+- LGO.TO (LARGO INC): +28.6% at 0.405, volume pace 6.24x
+- ARA.TO (ACLARA RESOURCES INC): +26.5% at 2.77, volume pace 2.88x
 - CWEB.TO (CHARLOTTES WEB HOLDINGS INC): +13.5% at 0.21, volume pace 0.0x
-- EDCU.TO (EDGE COPPER CORPORATION): +10.9% at 0.305, volume pace 2.13x
-- ELR.TO (EASTERN PLATINUM LIMITED): +9.1% at 0.12, volume pace 2.5x
-- FT.TO (FORTUNE MNRL J): +8.3% at 0.065, volume pace 0.75x
-- DYA.TO (DYNACERT INC): +8.3% at 0.065, volume pace 1.14x
+- EDCU.TO (EDGE COPPER CORPORATION): +9.1% at 0.3, volume pace 2.24x
+- ELR.TO (EASTERN PLATINUM LIMITED): +9.1% at 0.12, volume pace 1.74x
+- CHLT.TO (CUSTOM HEALTH HOLDINGS INC): +8.7% at 4.51, volume pace 5.09x
+- AVL.TO (AVALON ADVANCED MATERIALS INC): +8.6% at 3.27, volume pace 1.0x
+- FT.TO (FORTUNE MNRL J): +8.3% at 0.065, volume pace 0.81x
+- DYA.TO (DYNACERT INC): +8.3% at 0.065, volume pace 1.3x
 - CORS.TO (CORUS ENTERTAINMENT HOLDINGS IN): +8.3% at 0.26, volume pace 0.53x
-- CHLT.TO (CUSTOM HEALTH HOLDINGS INC): +8.2% at 4.49, volume pace 5.96x
-- URE.TO (UR-ENERGY INC.): +7.4% at 0.58, volume pace 1.04x
