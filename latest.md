@@ -1,4 +1,4 @@
-# Stock feed — 2026-12-23T14:01-07:00
+# Stock feed — 2026-12-23T14:06-07:00
 
 Tracking 754 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-22. Intraday data as of: 2026-12-23T21:00:00+00:00 (Yahoo, ~15 min delayed).
 
@@ -41,6 +41,7 @@ Market: S&P/TSX Composite 34,952.24 on 2026-12-22 (day -0.0%, month +2.5%, year 
 - BOGO.V (BOREALIS MINING COMPANY LIMITED): +7.5% today at 0.57, last 30m +3.6%, volume pace 1.91x, rising since 2026-12-23T20:40:00+00:00
 - KFR.V (KINGFISHER METALS CORP): +7.4% today at 1.31, last 30m +3.1%, volume pace 2.51x, rising since 2026-12-23T20:45:00+00:00
 - SCMI.V (SELKIRK COPPER MINES INC): +3.9% today at 0.8, last 30m +2.6%, volume pace 1.58x, rising since 2026-12-23T21:00:00+00:00
+- PNPN.V (POWER METALLIC MINES INC): +3.6% today at 0.58, last 30m +1.8%, volume pace 1.55x, rising since 2026-12-23T21:00:00+00:00
 - REG.V (REGULUS RESOURCES INC): +3.5% today at 4.8, last 30m +0.2%, volume pace 1.68x, rising since 2026-12-23T19:30:00+00:00
 
 ## TSX Venture: top by relative volume at last close
