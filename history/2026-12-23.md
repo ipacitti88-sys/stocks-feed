@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-23T11:31-07:00
+# Stock feed — 2026-12-23T12:01-07:00
 
-Tracking 754 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-22. Intraday data as of: 2026-12-23T18:35:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 754 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-22. Intraday data as of: 2026-12-23T19:05:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 740.55 on 2026-12-22 (day -1.1%, month +3.9%, year -24.3%, downtrend); live +0.6% at 18:35
-Market: S&P/TSX Composite 34,952.24 on 2026-12-22 (day -0.0%, month +2.5%, year +10.1%, uptrend); live +0.8% at 18:35
+Market: S&P/TSX Venture Composite 740.55 on 2026-12-22 (day -1.1%, month +3.9%, year -24.3%, downtrend); live +0.6% at 19:05
+Market: S&P/TSX Composite 34,952.24 on 2026-12-22 (day -0.0%, month +2.5%, year +10.1%, uptrend); live +0.9% at 19:05
 
 # TSX Venture
 
@@ -36,12 +36,12 @@ Market: S&P/TSX Composite 34,952.24 on 2026-12-22 (day -0.0%, month +2.5%, year 
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- WHN.V (WESTHAVEN GOLD CORP): +17.3% today at 0.305, last 30m +3.4%, volume pace 4.35x, rising since 2026-12-23T18:25:00+00:00
-- TUF.V (HONEY BADGER SILVER INC): +12.5% today at 0.72, last 30m +0.7%, volume pace 2.37x, rising since 2026-12-23T17:10:00+00:00
-- CANX.V (CANEX METALS INC): +7.1% today at 0.3, last 30m +1.7%, volume pace 2.03x, rising since 2026-12-23T17:35:00+00:00
-- GOT.V (GOLIATH RESOURCES LIMITED): +4.5% today at 1.045, last 30m +0.5%, volume pace 2.39x, rising since 2026-12-23T18:30:00+00:00
-- SALT.V (ATLAS SALT INC): +4.2% today at 2.24, last 30m +0.9%, volume pace 2.62x, rising since 2026-12-23T18:10:00+00:00
-- OGG.V (OSISKO GOLD GROUP INC): +3.1% today at 2.64, last 30m +1.1%, volume pace 1.5x, rising since 2026-12-23T18:30:00+00:00
+- WHN.V (WESTHAVEN GOLD CORP): +15.4% today at 0.3, last 30m +1.7%, volume pace 4.58x, rising since 2026-12-23T18:25:00+00:00
+- SCD.V (SCANDIUM CANADA LTD): +13.3% today at 0.17, last 30m +3.0%, volume pace 2.78x, rising since 2026-12-23T19:00:00+00:00
+- TUF.V (HONEY BADGER SILVER INC): +13.3% today at 0.725, last 30m +0.7%, volume pace 2.15x, rising since 2026-12-23T19:00:00+00:00
+- PAIN.V (VECTOR SCIENCE AND THERAPEUTICS): +11.8% today at 2.66, last 30m +2.7%, volume pace 6.7x, rising since 2026-12-23T18:35:00+00:00
+- CDPR.V (CERRO DE PASCO RESOURCES INC): +8.5% today at 0.575, last 30m +0.9%, volume pace 2.54x, rising since 2026-12-23T19:00:00+00:00
+- KFR.V (KINGFISHER METALS CORP): +5.7% today at 1.29, last 30m +1.6%, volume pace 2.99x, rising since 2026-12-23T19:00:00+00:00
 
 ## TSX Venture: top by relative volume at last close
 
@@ -59,15 +59,15 @@ Market: S&P/TSX Composite 34,952.24 on 2026-12-22 (day -0.0%, month +2.5%, year 
 ## TSX Venture: top gainers in latest intraday pass
 
 - SILV.V (SILVER VALLEY METALS CORP): +33.3% at 0.08, volume pace 0.0x
-- KG.V (KLONDIKE GOLD CORP): +25.0% at 0.15, volume pace 0.44x
-- OCO.V (OROCO RESOURCE CORP.): +21.4% at 0.34, volume pace 2.25x
-- ENW.V (ENWAVE CORP): +20.0% at 0.21, volume pace 3.82x
-- WHN.V (WESTHAVEN GOLD CORP): +17.3% at 0.305, volume pace 4.35x
+- KG.V (KLONDIKE GOLD CORP): +20.8% at 0.145, volume pace 1.08x
+- ENW.V (ENWAVE CORP): +20.0% at 0.21, volume pace 3.33x
+- OCO.V (OROCO RESOURCE CORP.): +19.6% at 0.335, volume pace 2.41x
+- VUL.V (VULCAN MINERALS INC): +18.0% at 0.59, volume pace 8.59x
+- FTUR.V (FUTURE FUELS INC): +17.6% at 0.1, volume pace 0.76x
 - STRM.V (STORM EXPLORATION INC): +16.7% at 0.35, volume pace 3.03x
-- IRR.V (IRRUPTIVE METALS CORP): +16.7% at 0.7, volume pace 0.0x
-- CCMM.V (COYOTE COPPER MINES INC): +16.3% at 0.25, volume pace 1.67x
 - UTWO.V (U92 ENERGY CORP): +16.1% at 0.18, volume pace 5.08x
-- EU.V (ENCORE ENERGY CORP): +14.6% at 0.63, volume pace 0.77x
+- WHN.V (WESTHAVEN GOLD CORP): +15.4% at 0.3, volume pace 4.58x
+- HI.V (HIGHLAND COPPER COMPANY INC): +14.3% at 0.12, volume pace 1.08x
 
 # TSX
 
@@ -96,8 +96,9 @@ Market: S&P/TSX Composite 34,952.24 on 2026-12-22 (day -0.0%, month +2.5%, year 
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- CHLT.TO (CUSTOM HEALTH HOLDINGS INC): +14.5% today at 4.75, last 30m +2.6%, volume pace 4.48x, rising since 2026-12-23T18:20:00+00:00
-- EDCU.TO (EDGE COPPER CORPORATION): +10.9% today at 0.305, last 30m +3.4%, volume pace 1.52x, rising since 2026-12-23T18:15:00+00:00
+- ARA.TO (ACLARA RESOURCES INC): +32.4% today at 2.9, last 30m +0.3%, volume pace 4.85x, rising since 2026-12-23T18:35:00+00:00
+- AVL.TO (AVALON ADVANCED MATERIALS INC): +12.3% today at 3.38, last 30m +1.5%, volume pace 1.77x, rising since 2026-12-23T18:40:00+00:00
+- FWZ.TO (Fireweed Metals Corp.): +8.4% today at 2.06, last 30m +1.0%, volume pace 3.79x, rising since 2026-12-23T19:00:00+00:00
 
 ## TSX: top by relative volume at last close
 
@@ -114,13 +115,13 @@ Market: S&P/TSX Composite 34,952.24 on 2026-12-22 (day -0.0%, month +2.5%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- ARA.TO (ACLARA RESOURCES INC): +32.0% at 2.89, volume pace 5.05x
+- ARA.TO (ACLARA RESOURCES INC): +32.4% at 2.9, volume pace 4.85x
 - LGO.TO (LARGO INC): +22.2% at 0.385, volume pace 4.65x
-- FT.TO (FORTUNE MNRL J): +16.7% at 0.07, volume pace 0.61x
-- CHLT.TO (CUSTOM HEALTH HOLDINGS INC): +14.5% at 4.75, volume pace 4.48x
+- EDCU.TO (EDGE COPPER CORPORATION): +14.6% at 0.315, volume pace 1.25x
+- SVA.TO (SERNOVA BIOTHERAPEUTICS INC): +14.3% at 0.08, volume pace 0.6x
 - CWEB.TO (CHARLOTTES WEB HOLDINGS INC): +13.5% at 0.21, volume pace 0.0x
-- EDCU.TO (EDGE COPPER CORPORATION): +10.9% at 0.305, volume pace 1.52x
-- AVL.TO (AVALON ADVANCED MATERIALS INC): +10.3% at 3.32, volume pace 1.92x
-- NOU.TO (NOUVEAU MONDE GRAPHITE INC): +9.2% at 1.07, volume pace 1.34x
-- ELR.TO (EASTERN PLATINUM LIMITED): +9.1% at 0.12, volume pace 1.64x
-- DYA.TO (DYNACERT INC): +8.3% at 0.065, volume pace 1.48x
+- CHLT.TO (CUSTOM HEALTH HOLDINGS INC): +13.1% at 4.695, volume pace 4.01x
+- FT.TO (FORTUNE MNRL J): +12.5% at 0.0675, volume pace 0.53x
+- AVL.TO (AVALON ADVANCED MATERIALS INC): +12.3% at 3.38, volume pace 1.77x
+- ELR.TO (EASTERN PLATINUM LIMITED): +9.1% at 0.12, volume pace 1.65x
+- NOU.TO (NOUVEAU MONDE GRAPHITE INC): +8.7% at 1.065, volume pace 1.98x
