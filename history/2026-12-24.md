@@ -1,4 +1,4 @@
-# Stock feed — 2026-12-24T13:31-07:00
+# Stock feed — 2026-12-24T14:01-07:00
 
 Tracking 754 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-23. Intraday data as of: 2026-12-24T18:05:00+00:00 (Yahoo, ~15 min delayed).
 
@@ -38,7 +38,7 @@ Market: S&P/TSX Composite 35,274.84 on 2026-12-23 (day +0.9%, month +3.9%, year 
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- AFM.V (ALPHAMIN RESOURCES CORP.): +5.2% today at 1.22, last 30m +0.8%, volume pace 2.21x, rising since 2026-12-24T18:05:00+00:00
+- AFM.V (ALPHAMIN RESOURCES CORP.): +5.2% today at 1.22, last 30m +0.8%, volume pace 2.17x, rising since 2026-12-24T18:05:00+00:00
 - PAIN.V (VECTOR SCIENCE AND THERAPEUTICS): +4.6% today at 2.97, last 30m +0.3%, volume pace 5.12x, rising since 2026-12-24T18:00:00+00:00
 - CEI.V (COELACANTH ENERGY INC): +4.5% today at 0.69, last 30m +3.0%, volume pace 3.15x, rising since 2026-12-24T17:35:00+00:00
 - CCDS.V (CARRIER CONNECT DATA SOLUTIONS ): +3.5% today at 1.5, last 30m +0.7%, volume pace 4.0x, rising since 2026-12-24T17:20:00+00:00
