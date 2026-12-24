@@ -1,4 +1,4 @@
-# Stock feed — 2026-12-24T12:01-07:00
+# Stock feed — 2026-12-24T12:31-07:00
 
 Tracking 754 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-23. Intraday data as of: 2026-12-24T18:05:00+00:00 (Yahoo, ~15 min delayed).
 
