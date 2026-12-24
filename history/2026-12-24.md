@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-24T10:31-07:00
+# Stock feed — 2026-12-24T11:01-07:00
 
-Tracking 754 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-23. Intraday data as of: 2026-12-24T17:35:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 754 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-23. Intraday data as of: 2026-12-24T18:05:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 746.21 on 2026-12-23 (day +0.8%, month +8.1%, year -24.3%, downtrend); live +0.6% at 17:35
-Market: S&P/TSX Composite 35,274.84 on 2026-12-23 (day +0.9%, month +3.9%, year +10.2%, uptrend); live +0.7% at 17:35
+Market: S&P/TSX Venture Composite 746.21 on 2026-12-23 (day +0.8%, month +8.1%, year -24.3%, downtrend); live +0.6% at 18:05
+Market: S&P/TSX Composite 35,274.84 on 2026-12-23 (day +0.9%, month +3.9%, year +10.2%, uptrend); live +0.5% at 18:05
 
 # TSX Venture
 
@@ -38,14 +38,10 @@ Market: S&P/TSX Composite 35,274.84 on 2026-12-23 (day +0.9%, month +3.9%, year 
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- LIO.V (LION ONE METALS LIMITED): +20.7% today at 0.175, last 30m +2.9%, volume pace 1.99x, rising since 2026-12-24T17:35:00+00:00
-- VUL.V (VULCAN MINERALS INC): +12.1% today at 0.65, last 30m +3.2%, volume pace 7.17x, rising since 2026-12-24T16:40:00+00:00
-- PNG.V (KRAKEN ROBOTICS INC): +6.4% today at 3.48, last 30m +0.6%, volume pace 1.79x, rising since 2026-12-24T17:15:00+00:00
-- TIGR.V (TIGER GOLD CORP): +6.0% today at 0.445, last 30m +1.1%, volume pace 2.32x, rising since 2026-12-24T17:10:00+00:00
-- TUD.V (TUDOR GOLD CORP): +5.0% today at 0.4725, last 30m +0.5%, volume pace 1.58x, rising since 2026-12-24T17:35:00+00:00
-- PAIN.V (VECTOR SCIENCE AND THERAPEUTICS): +3.9% today at 2.95, last 30m +0.3%, volume pace 4.85x, rising since 2026-12-24T17:35:00+00:00
-- CAD.V (COLONIAL COAL INTERNATIONAL COR): +3.6% today at 2.01, last 30m +0.5%, volume pace 2.37x, rising since 2026-12-24T16:35:00+00:00
-- CCDS.V (CARRIER CONNECT DATA SOLUTIONS ): +3.5% today at 1.5, last 30m +0.7%, volume pace 3.95x, rising since 2026-12-24T17:20:00+00:00
+- AFM.V (ALPHAMIN RESOURCES CORP.): +5.2% today at 1.22, last 30m +0.8%, volume pace 2.16x, rising since 2026-12-24T18:05:00+00:00
+- PAIN.V (VECTOR SCIENCE AND THERAPEUTICS): +4.6% today at 2.97, last 30m +0.3%, volume pace 5.11x, rising since 2026-12-24T18:00:00+00:00
+- CEI.V (COELACANTH ENERGY INC): +4.5% today at 0.69, last 30m +3.0%, volume pace 3.15x, rising since 2026-12-24T17:35:00+00:00
+- CCDS.V (CARRIER CONNECT DATA SOLUTIONS ): +3.5% today at 1.5, last 30m +0.7%, volume pace 4.0x, rising since 2026-12-24T17:20:00+00:00
 
 ## TSX Venture: top by relative volume at last close
 
@@ -62,16 +58,16 @@ Market: S&P/TSX Composite 35,274.84 on 2026-12-23 (day +0.9%, month +3.9%, year 
 
 ## TSX Venture: top gainers in latest intraday pass
 
-- EDM.V (EDM RESOURCES INC): +60.0% at 0.48, volume pace 11.17x
+- EDM.V (EDM RESOURCES INC): +66.7% at 0.5, volume pace 10.07x
 - FHR.V (FIDDLEHEAD RESOURCES CORP): +50.0% at 0.075, volume pace 3.28x
+- PURO.V (PLATAURO METALS CORP): +40.0% at 0.07, volume pace 1.07x
 - SILV.V (SILVER VALLEY METALS CORP): +33.3% at 0.08, volume pace 0.0x
+- TMET.V (TORR METALS INC): +26.3% at 0.12, volume pace 0.96x
 - VLC.V (VELOCITY MINERALS LTD): +22.7% at 0.27, volume pace 0.0x
 - RSMX.V (REGENCY SILVER CORP): +21.4% at 0.085, volume pace 3.33x
-- LIO.V (LION ONE METALS LIMITED): +20.7% at 0.175, volume pace 1.99x
-- PURO.V (PLATAURO METALS CORP): +20.0% at 0.06, volume pace 1.47x
-- JTWO.V (J2 METALS INC): +16.7% at 0.07, volume pace 0.0x
-- OGO.V (ORGANTO FOODS INC): +16.7% at 0.35, volume pace 4.2x
-- PPX.V (PPX MINING CORP): +15.8% at 0.22, volume pace 0.0x
+- PINK.V (PERIMETER MEDICAL IMAGING AI IN): +18.2% at 0.13, volume pace 0.62x
+- NSU.V (NORTH SHORE URANIUM LTD): +18.2% at 0.13, volume pace 1.75x
+- LIO.V (LION ONE METALS LIMITED): +17.2% at 0.17, volume pace 1.83x
 
 # TSX
 
@@ -95,7 +91,7 @@ Market: S&P/TSX Composite 35,274.84 on 2026-12-23 (day +0.9%, month +3.9%, year 
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- OGI.TO (ORGANIGRAM GLOBAL INC): +21.9% today at 0.89, last 30m +1.1%, volume pace 4.24x, rising since 2026-12-24T16:45:00+00:00
+- QTRH.TO (QUARTERHILL INC): +6.0% today at 2.49, last 30m +3.8%, volume pace 4.09x, rising since 2026-12-24T17:55:00+00:00
 
 ## TSX: top by relative volume at last close
 
@@ -112,13 +108,13 @@ Market: S&P/TSX Composite 35,274.84 on 2026-12-23 (day +0.9%, month +3.9%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- OGI.TO (ORGANIGRAM GLOBAL INC): +21.9% at 0.89, volume pace 4.24x
-- CORS.TO (CORUS ENTERTAINMENT HOLDINGS IN): +19.2% at 0.31, volume pace 0.1x
-- NAU.TO (Nevgold Corp.): +10.9% at 0.61, volume pace 1.18x
-- XNDU.TO (XANADU QUANTUM TECHNOLOGIES LIM): +10.5% at 5.015, volume pace 1.29x
-- NPK.TO (VERDE AGRITECH LTD): +8.0% at 0.405, volume pace 3.37x
-- AGMR.TO (SILVER MOUNTAIN RESOURCES INC): +7.8% at 2.06, volume pace 0.53x
-- HIVE.TO (HIVE DIGITAL TECHNOLOGIES LTD): +7.5% at 2.44, volume pace 1.11x
-- CLCH.TO (CLINCH RESOURCES LTD): +7.2% at 0.89, volume pace 0.0x
-- CHLT.TO (CUSTOM HEALTH HOLDINGS INC): +6.2% at 4.78, volume pace 0.82x
-- MOLY.TO (GREENLAND RESOURCES INC): +4.5% at 1.275, volume pace 1.11x
+- CORS.TO (CORUS ENTERTAINMENT HOLDINGS IN): +21.1% at 0.315, volume pace 0.06x
+- OGI.TO (ORGANIGRAM GLOBAL INC): +19.2% at 0.87, volume pace 3.76x
+- XNDU.TO (XANADU QUANTUM TECHNOLOGIES LIM): +11.4% at 5.06, volume pace 1.28x
+- NAU.TO (Nevgold Corp.): +10.9% at 0.61, volume pace 0.98x
+- AGMR.TO (SILVER MOUNTAIN RESOURCES INC): +8.4% at 2.07, volume pace 0.53x
+- LGO.TO (LARGO INC): +8.1% at 0.4, volume pace 4.2x
+- HIVE.TO (HIVE DIGITAL TECHNOLOGIES LTD): +7.0% at 2.43, volume pace 1.3x
+- NPK.TO (VERDE AGRITECH LTD): +6.7% at 0.4, volume pace 2.76x
+- NDM.TO (NORTHERN DYNASTY MINERALS LTD.): +6.4% at 0.415, volume pace 0.3x
+- CFF.TO (CONIFEX TIMBER INC): +6.2% at 0.085, volume pace 1.99x
