@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-24T09:31-07:00
+# Stock feed — 2026-12-24T10:01-07:00
 
-Tracking 754 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-23. Intraday data as of: 2026-12-24T16:35:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 754 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-23. Intraday data as of: 2026-12-24T17:05:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 746.21 on 2026-12-23 (day +0.8%, month +8.1%, year -24.3%, downtrend); live +0.8% at 16:35
-Market: S&P/TSX Composite 35,274.84 on 2026-12-23 (day +0.9%, month +3.9%, year +10.2%, uptrend); live +0.7% at 16:35
+Market: S&P/TSX Venture Composite 746.21 on 2026-12-23 (day +0.8%, month +8.1%, year -24.3%, downtrend); live +0.7% at 17:05
+Market: S&P/TSX Composite 35,274.84 on 2026-12-23 (day +0.9%, month +3.9%, year +10.2%, uptrend); live +0.8% at 17:05
 
 # TSX Venture
 
@@ -38,13 +38,12 @@ Market: S&P/TSX Composite 35,274.84 on 2026-12-23 (day +0.9%, month +3.9%, year 
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- TIGR.V (TIGER GOLD CORP): +6.0% today at 0.445, last 30m +1.1%, volume pace 2.52x, rising since 2026-12-24T16:25:00+00:00
-- PNG.V (KRAKEN ROBOTICS INC): +5.5% today at 3.45, last 30m +1.5%, volume pace 2.38x, rising since 2026-12-24T15:55:00+00:00
-- GORO.V (GOLDGROUP MINING INC): +5.0% today at 4.45, last 30m +0.7%, volume pace 4.13x, rising since 2026-12-24T16:30:00+00:00
-- PAIN.V (VECTOR SCIENCE AND THERAPEUTICS): +3.9% today at 2.95, last 30m +0.3%, volume pace 7.52x, rising since 2026-12-24T15:45:00+00:00
-- EOG.V (ECO ATLANTIC OIL AND GAS LTD): +3.6% today at 0.87, last 30m +2.4%, volume pace 1.89x, rising since 2026-12-24T14:40:00+00:00
-- CCDS.V (CARRIER CONNECT DATA SOLUTIONS ): +3.5% today at 1.5, last 30m +1.4%, volume pace 7.0x, rising since 2026-12-24T16:00:00+00:00
-- AGAG.V (ARGENTA SILVER CORP): +3.3% today at 0.31, last 30m +2.5%, volume pace 2.02x, rising since 2026-12-24T16:25:00+00:00
+- LIO.V (LION ONE METALS LIMITED): +13.8% today at 0.165, last 30m +3.1%, volume pace 1.97x, rising since 2026-12-24T16:45:00+00:00
+- VUL.V (VULCAN MINERALS INC): +12.1% today at 0.65, last 30m +4.8%, volume pace 6.21x, rising since 2026-12-24T16:40:00+00:00
+- PNG.V (KRAKEN ROBOTICS INC): +6.1% today at 3.47, last 30m +0.9%, volume pace 1.96x, rising since 2026-12-24T15:55:00+00:00
+- GSVR.V (GUANAJUATO SILVER COMPANY LTD): +5.6% today at 0.2375, last 30m +1.1%, volume pace 1.77x, rising since 2026-12-24T16:55:00+00:00
+- GORO.V (GOLDGROUP MINING INC): +5.2% today at 4.46, last 30m +0.2%, volume pace 3.65x, rising since 2026-12-24T16:50:00+00:00
+- CAD.V (COLONIAL COAL INTERNATIONAL COR): +3.6% today at 2.01, last 30m +0.5%, volume pace 2.62x, rising since 2026-12-24T16:35:00+00:00
 
 ## TSX Venture: top by relative volume at last close
 
@@ -61,16 +60,16 @@ Market: S&P/TSX Composite 35,274.84 on 2026-12-23 (day +0.9%, month +3.9%, year 
 
 ## TSX Venture: top gainers in latest intraday pass
 
-- EDM.V (EDM RESOURCES INC): +63.3% at 0.49, volume pace 14.25x
+- EDM.V (EDM RESOURCES INC): +63.3% at 0.49, volume pace 13.3x
 - SILV.V (SILVER VALLEY METALS CORP): +33.3% at 0.08, volume pace 0.0x
 - VLC.V (VELOCITY MINERALS LTD): +22.7% at 0.27, volume pace 0.0x
-- PURO.V (PLATAURO METALS CORP): +20.0% at 0.06, volume pace 0.0x
-- PER.V (PERUVIAN METALS CORP): +18.8% at 0.095, volume pace 0.0x
-- OGO.V (ORGANTO FOODS INC): +16.7% at 0.35, volume pace 4.9x
+- RSMX.V (REGENCY SILVER CORP): +21.4% at 0.085, volume pace 3.33x
+- PURO.V (PLATAURO METALS CORP): +20.0% at 0.06, volume pace 1.47x
 - PPX.V (PPX MINING CORP): +15.8% at 0.22, volume pace 0.0x
-- VRR.V (VR RESOURCES LTD): +15.6% at 0.37, volume pace 2.35x
+- VRR.V (VR RESOURCES LTD): +15.6% at 0.37, volume pace 2.95x
 - ANK.V (ANGKOR RESOURCES CORP): +14.6% at 0.275, volume pace 0.22x
 - GRG.V (GRG RESOURCES CORP): +14.3% at 0.08, volume pace 0.07x
+- LIO.V (LION ONE METALS LIMITED): +13.8% at 0.165, volume pace 1.97x
 
 # TSX
 
@@ -94,7 +93,8 @@ Market: S&P/TSX Composite 35,274.84 on 2026-12-23 (day +0.9%, month +3.9%, year 
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- NAU.TO (Nevgold Corp.): +7.3% today at 0.59, last 30m +1.7%, volume pace 1.5x, rising since 2026-12-24T16:30:00+00:00
+- OGI.TO (ORGANIGRAM GLOBAL INC): +20.6% today at 0.88, last 30m +1.7%, volume pace 4.42x, rising since 2026-12-24T16:45:00+00:00
+- FLT.TO (VOLATUS AEROSPACE INC): +5.1% today at 0.41, last 30m +1.2%, volume pace 1.65x, rising since 2026-12-24T16:45:00+00:00
 
 ## TSX: top by relative volume at last close
 
@@ -111,13 +111,13 @@ Market: S&P/TSX Composite 35,274.84 on 2026-12-23 (day +0.9%, month +3.9%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- OGI.TO (ORGANIGRAM GLOBAL INC): +18.5% at 0.865, volume pace 4.89x
-- XNDU.TO (XANADU QUANTUM TECHNOLOGIES LIM): +10.6% at 5.02, volume pace 1.3x
-- AGMR.TO (SILVER MOUNTAIN RESOURCES INC): +7.8% at 2.06, volume pace 0.71x
-- CORS.TO (CORUS ENTERTAINMENT HOLDINGS IN): +7.7% at 0.28, volume pace 0.05x
-- NAU.TO (Nevgold Corp.): +7.3% at 0.59, volume pace 1.5x
+- OGI.TO (ORGANIGRAM GLOBAL INC): +20.6% at 0.88, volume pace 4.42x
+- CORS.TO (CORUS ENTERTAINMENT HOLDINGS IN): +19.2% at 0.31, volume pace 0.03x
+- NAU.TO (Nevgold Corp.): +10.9% at 0.61, volume pace 1.48x
+- XNDU.TO (XANADU QUANTUM TECHNOLOGIES LIM): +10.6% at 5.02, volume pace 1.31x
+- AGMR.TO (SILVER MOUNTAIN RESOURCES INC): +7.8% at 2.06, volume pace 0.61x
+- CHLT.TO (CUSTOM HEALTH HOLDINGS INC): +7.6% at 4.84, volume pace 0.84x
+- HIVE.TO (HIVE DIGITAL TECHNOLOGIES LTD): +7.5% at 2.44, volume pace 1.31x
 - CLCH.TO (CLINCH RESOURCES LTD): +7.2% at 0.89, volume pace 0.0x
-- NPK.TO (VERDE AGRITECH LTD): +6.7% at 0.4, volume pace 4.37x
-- HIVE.TO (HIVE DIGITAL TECHNOLOGIES LTD): +6.0% at 2.405, volume pace 1.46x
-- CHLT.TO (CUSTOM HEALTH HOLDINGS INC): +5.3% at 4.74, volume pace 0.24x
-- GAL.TO (Galantas Gold Corporation): +5.3% at 0.4, volume pace 0.01x
+- NPK.TO (VERDE AGRITECH LTD): +6.7% at 0.4, volume pace 3.83x
+- ILLM.TO (iLLUMIN HOLDINGS INC): +5.3% at 0.495, volume pace 0.64x

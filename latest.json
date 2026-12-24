@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T09:31-07:00",
+ "generated": "2026-12-24T10:01-07:00",
  "last_close_day": "2026-12-23",
  "tracked": 754,
  "tracked_by_market": {
@@ -520,106 +520,106 @@
    "added": "2026-10-14"
   }
  ],
- "live_as_of": "2026-12-24T16:35:00+00:00",
+ "live_as_of": "2026-12-24T17:05:00+00:00",
  "rising": [
   {
-   "ticker": "NAU.TO",
-   "name": "Nevgold Corp.",
-   "as_of": "2026-12-24T16:30:00+00:00",
-   "last": 0.59,
-   "pct_day": 7.27,
-   "pct_30m": 1.72,
-   "volume_pace": 1.5,
+   "ticker": "OGI.TO",
+   "name": "ORGANIGRAM GLOBAL INC",
+   "as_of": "2026-12-24T17:00:00+00:00",
+   "last": 0.88,
+   "pct_day": 20.55,
+   "pct_30m": 1.73,
+   "volume_pace": 4.42,
    "rising": true,
-   "rising_since": "2026-12-24T16:30:00+00:00"
+   "rising_since": "2026-12-24T16:45:00+00:00"
   },
   {
-   "ticker": "TIGR.V",
-   "name": "TIGER GOLD CORP",
-   "as_of": "2026-12-24T16:25:00+00:00",
-   "last": 0.445,
-   "pct_day": 5.95,
-   "pct_30m": 1.14,
-   "volume_pace": 2.52,
+   "ticker": "LIO.V",
+   "name": "LION ONE METALS LIMITED",
+   "as_of": "2026-12-24T17:00:00+00:00",
+   "last": 0.165,
+   "pct_day": 13.79,
+   "pct_30m": 3.13,
+   "volume_pace": 1.97,
    "rising": true,
-   "rising_since": "2026-12-24T16:25:00+00:00"
+   "rising_since": "2026-12-24T16:45:00+00:00"
+  },
+  {
+   "ticker": "VUL.V",
+   "name": "VULCAN MINERALS INC",
+   "as_of": "2026-12-24T17:00:00+00:00",
+   "last": 0.65,
+   "pct_day": 12.07,
+   "pct_30m": 4.84,
+   "volume_pace": 6.21,
+   "rising": true,
+   "rising_since": "2026-12-24T16:40:00+00:00"
   },
   {
    "ticker": "PNG.V",
    "name": "KRAKEN ROBOTICS INC",
-   "as_of": "2026-12-24T16:30:00+00:00",
-   "last": 3.45,
-   "pct_day": 5.5,
-   "pct_30m": 1.47,
-   "volume_pace": 2.38,
+   "as_of": "2026-12-24T17:05:00+00:00",
+   "last": 3.47,
+   "pct_day": 6.12,
+   "pct_30m": 0.87,
+   "volume_pace": 1.96,
    "rising": true,
    "rising_since": "2026-12-24T15:55:00+00:00"
   },
   {
+   "ticker": "GSVR.V",
+   "name": "GUANAJUATO SILVER COMPANY LTD",
+   "as_of": "2026-12-24T16:55:00+00:00",
+   "last": 0.2375,
+   "pct_day": 5.56,
+   "pct_30m": 1.06,
+   "volume_pace": 1.77,
+   "rising": true,
+   "rising_since": "2026-12-24T16:55:00+00:00"
+  },
+  {
    "ticker": "GORO.V",
    "name": "GOLDGROUP MINING INC",
-   "as_of": "2026-12-24T16:30:00+00:00",
-   "last": 4.45,
-   "pct_day": 4.95,
-   "pct_30m": 0.68,
-   "volume_pace": 4.13,
+   "as_of": "2026-12-24T17:00:00+00:00",
+   "last": 4.46,
+   "pct_day": 5.19,
+   "pct_30m": 0.22,
+   "volume_pace": 3.65,
    "rising": true,
-   "rising_since": "2026-12-24T16:30:00+00:00"
+   "rising_since": "2026-12-24T16:50:00+00:00"
   },
   {
-   "ticker": "PAIN.V",
-   "name": "VECTOR SCIENCE AND THERAPEUTICS",
-   "as_of": "2026-12-24T16:20:00+00:00",
-   "last": 2.95,
-   "pct_day": 3.87,
-   "pct_30m": 0.34,
-   "volume_pace": 7.52,
+   "ticker": "FLT.TO",
+   "name": "VOLATUS AEROSPACE INC",
+   "as_of": "2026-12-24T17:00:00+00:00",
+   "last": 0.41,
+   "pct_day": 5.13,
+   "pct_30m": 1.23,
+   "volume_pace": 1.65,
    "rising": true,
-   "rising_since": "2026-12-24T15:45:00+00:00"
+   "rising_since": "2026-12-24T16:45:00+00:00"
   },
   {
-   "ticker": "EOG.V",
-   "name": "ECO ATLANTIC OIL AND GAS LTD",
-   "as_of": "2026-12-24T14:40:00+00:00",
-   "last": 0.87,
-   "pct_day": 3.57,
-   "pct_30m": 2.35,
-   "volume_pace": 1.89,
+   "ticker": "CAD.V",
+   "name": "COLONIAL COAL INTERNATIONAL COR",
+   "as_of": "2026-12-24T17:05:00+00:00",
+   "last": 2.01,
+   "pct_day": 3.61,
+   "pct_30m": 0.5,
+   "volume_pace": 2.62,
    "rising": true,
-   "rising_since": "2026-12-24T14:40:00+00:00"
-  },
-  {
-   "ticker": "CCDS.V",
-   "name": "CARRIER CONNECT DATA SOLUTIONS ",
-   "as_of": "2026-12-24T16:05:00+00:00",
-   "last": 1.5,
-   "pct_day": 3.45,
-   "pct_30m": 1.35,
-   "volume_pace": 7.0,
-   "rising": true,
-   "rising_since": "2026-12-24T16:00:00+00:00"
-  },
-  {
-   "ticker": "AGAG.V",
-   "name": "ARGENTA SILVER CORP",
-   "as_of": "2026-12-24T16:25:00+00:00",
-   "last": 0.31,
-   "pct_day": 3.33,
-   "pct_30m": 2.48,
-   "volume_pace": 2.02,
-   "rising": true,
-   "rising_since": "2026-12-24T16:25:00+00:00"
+   "rising_since": "2026-12-24T16:35:00+00:00"
   }
  ],
  "top_gainers_today": [
   {
    "ticker": "EDM.V",
    "name": "EDM RESOURCES INC",
-   "as_of": "2026-12-24T16:25:00+00:00",
+   "as_of": "2026-12-24T16:50:00+00:00",
    "last": 0.49,
    "pct_day": 63.33,
-   "pct_30m": -1.01,
-   "volume_pace": 14.25,
+   "pct_30m": 0.0,
+   "volume_pace": 13.3,
    "rising": false,
    "rising_since": null
   },
@@ -646,35 +646,24 @@
    "rising_since": null
   },
   {
+   "ticker": "RSMX.V",
+   "name": "REGENCY SILVER CORP",
+   "as_of": "2026-12-24T16:45:00+00:00",
+   "last": 0.085,
+   "pct_day": 21.43,
+   "pct_30m": 13.33,
+   "volume_pace": 3.33,
+   "rising": false,
+   "rising_since": null
+  },
+  {
    "ticker": "PURO.V",
    "name": "PLATAURO METALS CORP",
-   "as_of": "2026-12-24T16:15:00+00:00",
+   "as_of": "2026-12-24T16:40:00+00:00",
    "last": 0.06,
    "pct_day": 20.0,
    "pct_30m": 0.0,
-   "volume_pace": 0.0,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "PER.V",
-   "name": "PERUVIAN METALS CORP",
-   "as_of": "2026-12-24T15:10:00+00:00",
-   "last": 0.095,
-   "pct_day": 18.75,
-   "pct_30m": 0.0,
-   "volume_pace": 0.0,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "OGO.V",
-   "name": "ORGANTO FOODS INC",
-   "as_of": "2026-12-24T16:25:00+00:00",
-   "last": 0.35,
-   "pct_day": 16.67,
-   "pct_30m": 4.48,
-   "volume_pace": 4.9,
+   "volume_pace": 1.47,
    "rising": false,
    "rising_since": null
   },
@@ -692,11 +681,11 @@
   {
    "ticker": "VRR.V",
    "name": "VR RESOURCES LTD",
-   "as_of": "2026-12-24T16:25:00+00:00",
+   "as_of": "2026-12-24T16:55:00+00:00",
    "last": 0.37,
    "pct_day": 15.63,
-   "pct_30m": 1.37,
-   "volume_pace": 2.35,
+   "pct_30m": 0.0,
+   "volume_pace": 2.95,
    "rising": false,
    "rising_since": null
   },
@@ -723,59 +712,92 @@
    "rising_since": null
   },
   {
+   "ticker": "LIO.V",
+   "name": "LION ONE METALS LIMITED",
+   "as_of": "2026-12-24T17:00:00+00:00",
+   "last": 0.165,
+   "pct_day": 13.79,
+   "pct_30m": 3.13,
+   "volume_pace": 1.97,
+   "rising": true,
+   "rising_since": "2026-12-24T16:45:00+00:00"
+  },
+  {
    "ticker": "OGI.TO",
    "name": "ORGANIGRAM GLOBAL INC",
-   "as_of": "2026-12-24T16:30:00+00:00",
-   "last": 0.865,
-   "pct_day": 18.49,
-   "pct_30m": -1.14,
-   "volume_pace": 4.89,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "XNDU.TO",
-   "name": "XANADU QUANTUM TECHNOLOGIES LIM",
-   "as_of": "2026-12-24T16:35:00+00:00",
-   "last": 5.02,
-   "pct_day": 10.57,
-   "pct_30m": 1.52,
-   "volume_pace": 1.3,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "AGMR.TO",
-   "name": "SILVER MOUNTAIN RESOURCES INC",
-   "as_of": "2026-12-24T16:30:00+00:00",
-   "last": 2.06,
-   "pct_day": 7.85,
-   "pct_30m": 1.48,
-   "volume_pace": 0.71,
-   "rising": false,
-   "rising_since": null
+   "as_of": "2026-12-24T17:00:00+00:00",
+   "last": 0.88,
+   "pct_day": 20.55,
+   "pct_30m": 1.73,
+   "volume_pace": 4.42,
+   "rising": true,
+   "rising_since": "2026-12-24T16:45:00+00:00"
   },
   {
    "ticker": "CORS.TO",
    "name": "CORUS ENTERTAINMENT HOLDINGS IN",
-   "as_of": "2026-12-24T14:50:00+00:00",
-   "last": 0.28,
-   "pct_day": 7.69,
-   "pct_30m": 12.0,
-   "volume_pace": 0.05,
+   "as_of": "2026-12-24T16:50:00+00:00",
+   "last": 0.31,
+   "pct_day": 19.23,
+   "pct_30m": 10.71,
+   "volume_pace": 0.03,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "NAU.TO",
    "name": "Nevgold Corp.",
-   "as_of": "2026-12-24T16:30:00+00:00",
-   "last": 0.59,
-   "pct_day": 7.27,
-   "pct_30m": 1.72,
-   "volume_pace": 1.5,
-   "rising": true,
-   "rising_since": "2026-12-24T16:30:00+00:00"
+   "as_of": "2026-12-24T16:45:00+00:00",
+   "last": 0.61,
+   "pct_day": 10.91,
+   "pct_30m": 3.39,
+   "volume_pace": 1.48,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "XNDU.TO",
+   "name": "XANADU QUANTUM TECHNOLOGIES LIM",
+   "as_of": "2026-12-24T17:05:00+00:00",
+   "last": 5.02,
+   "pct_day": 10.57,
+   "pct_30m": -0.4,
+   "volume_pace": 1.31,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "AGMR.TO",
+   "name": "SILVER MOUNTAIN RESOURCES INC",
+   "as_of": "2026-12-24T17:00:00+00:00",
+   "last": 2.06,
+   "pct_day": 7.85,
+   "pct_30m": 0.0,
+   "volume_pace": 0.61,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "CHLT.TO",
+   "name": "CUSTOM HEALTH HOLDINGS INC",
+   "as_of": "2026-12-24T16:35:00+00:00",
+   "last": 4.84,
+   "pct_day": 7.56,
+   "pct_30m": 5.22,
+   "volume_pace": 0.84,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "HIVE.TO",
+   "name": "HIVE DIGITAL TECHNOLOGIES LTD",
+   "as_of": "2026-12-24T17:00:00+00:00",
+   "last": 2.44,
+   "pct_day": 7.49,
+   "pct_30m": 1.24,
+   "volume_pace": 1.31,
+   "rising": false,
+   "rising_since": null
   },
   {
    "ticker": "CLCH.TO",
@@ -791,44 +813,22 @@
   {
    "ticker": "NPK.TO",
    "name": "VERDE AGRITECH LTD",
-   "as_of": "2026-12-24T16:30:00+00:00",
+   "as_of": "2026-12-24T16:55:00+00:00",
    "last": 0.4,
    "pct_day": 6.67,
-   "pct_30m": 1.27,
-   "volume_pace": 4.37,
+   "pct_30m": 0.0,
+   "volume_pace": 3.83,
    "rising": false,
    "rising_since": null
   },
   {
-   "ticker": "HIVE.TO",
-   "name": "HIVE DIGITAL TECHNOLOGIES LTD",
-   "as_of": "2026-12-24T16:35:00+00:00",
-   "last": 2.405,
-   "pct_day": 5.95,
-   "pct_30m": -0.21,
-   "volume_pace": 1.46,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "CHLT.TO",
-   "name": "CUSTOM HEALTH HOLDINGS INC",
-   "as_of": "2026-12-24T16:30:00+00:00",
-   "last": 4.74,
-   "pct_day": 5.33,
-   "pct_30m": 3.04,
-   "volume_pace": 0.24,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "GAL.TO",
-   "name": "Galantas Gold Corporation",
-   "as_of": "2026-12-24T16:20:00+00:00",
-   "last": 0.4,
-   "pct_day": 5.26,
-   "pct_30m": 2.56,
-   "volume_pace": 0.01,
+   "ticker": "ILLM.TO",
+   "name": "iLLUMIN HOLDINGS INC",
+   "as_of": "2026-12-24T17:00:00+00:00",
+   "last": 0.495,
+   "pct_day": 5.32,
+   "pct_30m": 3.13,
+   "volume_pace": 0.64,
    "rising": false,
    "rising_since": null
   }
@@ -1432,9 +1432,9 @@
    "ma200": 907.81,
    "above_ma200": false,
    "live": {
-    "as_of": "2026-12-24T16:35:00+00:00",
-    "last": 752.33,
-    "pct_day": 0.82
+    "as_of": "2026-12-24T17:05:00+00:00",
+    "last": 751.28,
+    "pct_day": 0.68
    }
   },
   "^GSPTSE": {
@@ -2035,9 +2035,9 @@
    "ma200": 34943.4,
    "above_ma200": true,
    "live": {
-    "as_of": "2026-12-24T16:35:00+00:00",
-    "last": 35526.95,
-    "pct_day": 0.71
+    "as_of": "2026-12-24T17:05:00+00:00",
+    "last": 35544.66,
+    "pct_day": 0.76
    }
   }
  },
