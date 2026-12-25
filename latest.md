@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-25T14:06-07:00
+# Stock feed — 2026-12-25T15:28-07:00
 
 Tracking 755 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-24. Intraday data as of: 2026-12-24T18:05:00+00:00 (Yahoo, ~15 min delayed).
 
 Market: S&P/TSX Venture Composite 750.47 on 2026-12-24 (day +0.6%, month +6.0%, year -24.2%, downtrend)
-Market: S&P/TSX Composite 35,460.25 on 2026-12-24 (day +0.5%, month +3.8%, year +10.6%, uptrend)
+Market: S&P/TSX Composite 35,460.30 on 2026-12-24 (day +0.5%, month +3.8%, year +10.6%, uptrend)
 
 # TSX Venture
 
@@ -24,7 +24,7 @@ Market: S&P/TSX Composite 35,460.25 on 2026-12-24 (day +0.5%, month +3.8%, year 
 
 ## TSX Venture: flagged at last close (2+ of: above 50-day avg, volume spike >2x, new 52-week high)
 
-- VUL.V (VULCAN MINERALS INC): 3/3, close 0.635, rel vol 3.39x, 20d +92.4%, +0.0% vs 52w high
+- VUL.V (VULCAN MINERALS INC): 3/3, close 0.64, rel vol 3.39x, 20d +93.9%, +0.0% vs 52w high
 - MMET.V (MIATA METALS CORP): 2/3, close 0.7, rel vol 3.74x, 20d +18.6%, -14.6% vs 52w high
 - PAIN.V (VECTOR SCIENCE AND THERAPEUTICS): 2/3, close 2.97, rel vol 3.07x, 20d +20.2%, -5.1% vs 52w high
 - BUFF.V (BUFFALO POTASH CORPORATION): 2/3, close 1.24, rel vol 1.73x, 20d +55.0%, +0.0% vs 52w high
@@ -42,7 +42,7 @@ Market: S&P/TSX Composite 35,460.25 on 2026-12-24 (day +0.5%, month +3.8%, year 
 ## TSX Venture: top by relative volume at last close
 
 - MMET.V (MIATA METALS CORP): rel vol 3.74x, close 0.7, 20d +18.6%
-- VUL.V (VULCAN MINERALS INC): rel vol 3.39x, close 0.635, 20d +92.4%
+- VUL.V (VULCAN MINERALS INC): rel vol 3.39x, close 0.64, 20d +93.9%
 - PAIN.V (VECTOR SCIENCE AND THERAPEUTICS): rel vol 3.07x, close 2.97, 20d +20.2%
 - LVG.V (LAKE VICTORIA GOLD LTD): rel vol 2.94x, close 0.28, 20d -11.1%
 - CCDS.V (CARRIER CONNECT DATA SOLUTIONS ): rel vol 1.86x, close 1.5, 20d +26.1%
@@ -92,8 +92,8 @@ Market: S&P/TSX Composite 35,460.25 on 2026-12-24 (day +0.5%, month +3.8%, year 
 
 - MAXQ.TO (Maritime Launch Services Inc.): rel vol 7.99x, close 0.38, 20d -5.0%
 - YGR.TO (YANGARRA RESOURCES LTD): rel vol 3.8x, close 1.19, 20d -11.2%
-- PGIC.TO (PREMIUM GLOBAL INCOME SPLIT FUN): rel vol 2.96x, close 5.15, 20d -7.7%
-- PNE.TO (PINE CLIFF ENERGY LTD): rel vol 2.76x, close 0.465, 20d -21.2%
+- PGIC.TO (PREMIUM GLOBAL INCOME SPLIT FUN): rel vol 2.97x, close 5.15, 20d -7.7%
+- PNE.TO (PINE CLIFF ENERGY LTD): rel vol 2.76x, close 0.47, 20d -20.3%
 - QTRH.TO (QUARTERHILL INC): rel vol 2.3x, close 2.49, 20d +17.5%
 - OGI.TO (ORGANIGRAM GLOBAL INC): rel vol 2.05x, close 0.87, 20d -2.8%
 - ARA.TO (ACLARA RESOURCES INC): rel vol 1.56x, close 2.71, 20d +14.3%
