@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-29T11:31-07:00
+# Stock feed — 2026-12-29T12:01-07:00
 
-Tracking 755 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-24. Intraday data as of: 2026-12-29T18:35:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 755 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-24. Intraday data as of: 2026-12-29T19:05:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 750.47 on 2026-12-24 (day +0.6%, month +6.0%, year -24.2%, downtrend); live -2.1% at 18:35
-Market: S&P/TSX Composite 35,460.30 on 2026-12-24 (day +0.5%, month +3.8%, year +10.6%, uptrend); live -0.0% at 18:35
+Market: S&P/TSX Venture Composite 750.47 on 2026-12-24 (day +0.6%, month +6.0%, year -24.2%, downtrend); live -2.2% at 19:05
+Market: S&P/TSX Composite 35,460.30 on 2026-12-24 (day +0.5%, month +3.8%, year +10.6%, uptrend); live -0.0% at 19:05
 
 # TSX Venture
 
@@ -34,10 +34,8 @@ Market: S&P/TSX Composite 35,460.30 on 2026-12-24 (day +0.5%, month +3.8%, year 
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- UCU.V (UCORE RARE METALS INC): +8.5% today at 2.56, last 30m +1.2%, volume pace 6.47x, rising since 2026-12-29T18:20:00+00:00
-- COV.V (COVALON TECHNOLOGIES LTD): +5.5% today at 5.19, last 30m +0.2%, volume pace 1.96x, rising since 2026-12-29T17:40:00+00:00
-- WI.V (THE WESTERN INVESTMENT CO OF CD): +4.9% today at 1.49, last 30m +0.7%, volume pace 1.88x, rising since 2026-12-29T17:40:00+00:00
-- RECO.V (RECONNAISSANCE ENERGY AFRICA LT): +3.1% today at 0.67, last 30m +1.5%, volume pace 3.6x, rising since 2026-12-29T18:10:00+00:00
+- COV.V (COVALON TECHNOLOGIES LTD): +6.9% today at 5.26, last 30m +1.5%, volume pace 1.87x, rising since 2026-12-29T17:40:00+00:00
+- WI.V (THE WESTERN INVESTMENT CO OF CD): +5.6% today at 1.5, last 30m +0.7%, volume pace 1.95x, rising since 2026-12-29T17:40:00+00:00
 
 ## TSX Venture: top by relative volume at last close
 
@@ -54,16 +52,16 @@ Market: S&P/TSX Composite 35,460.30 on 2026-12-24 (day +0.5%, month +3.8%, year 
 
 ## TSX Venture: top gainers in latest intraday pass
 
-- UTWO.V (U92 ENERGY CORP): +38.9% at 0.25, volume pace 1.15x
-- W.V (SPARTAN METALS CORP): +30.4% at 0.3, volume pace 13.65x
-- RK.V (ROCKHAVEN RESOURCES LTD.): +25.0% at 0.175, volume pace 5.09x
-- PTU.V (PUREPOINT URANIUM GROUP INC.): +21.1% at 0.23, volume pace 1.41x
-- GSR.V (GOLD STRIKE RESOURCES CORP): +16.7% at 0.49, volume pace 1.41x
-- SCY.V (SCANDIUM INTERNATIONAL MINING C): +15.4% at 0.075, volume pace 2.95x
+- UTWO.V (U92 ENERGY CORP): +38.9% at 0.25, volume pace 1.21x
+- W.V (SPARTAN METALS CORP): +28.3% at 0.295, volume pace 11.47x
+- PTU.V (PUREPOINT URANIUM GROUP INC.): +26.3% at 0.24, volume pace 1.04x
+- RK.V (ROCKHAVEN RESOURCES LTD.): +25.0% at 0.175, volume pace 5.14x
+- GSR.V (GOLD STRIKE RESOURCES CORP): +16.7% at 0.49, volume pace 1.33x
+- SCY.V (SCANDIUM INTERNATIONAL MINING C): +15.4% at 0.075, volume pace 1.89x
 - MHUB.V (MINEHUB TECHNOLOGIES INC): +15.4% at 0.225, volume pace 6.42x
+- JUNO.V (Juno Industries Ltd.): +14.5% at 0.79, volume pace 17.3x
 - HDRO.V (PRIMARY HYDROGEN CORP): +14.3% at 0.8, volume pace 2.4x
 - BEAR.V (BIG BEAR GOLD CORP): +14.3% at 0.08, volume pace 0.0x
-- GRG.V (GRG RESOURCES CORP): +12.5% at 0.09, volume pace 0.11x
 
 # TSX
 
@@ -86,13 +84,11 @@ Market: S&P/TSX Composite 35,460.30 on 2026-12-24 (day +0.5%, month +3.8%, year 
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- S.TO (SHERRITT INTL RV): +67.5% today at 0.335, last 30m +0.8%, volume pace 28.45x, rising since 2026-12-29T18:30:00+00:00
-- ARA.TO (ACLARA RESOURCES INC): +12.6% today at 3.05, last 30m +0.2%, volume pace 2.11x, rising since 2026-12-29T18:30:00+00:00
-- QTRH.TO (QUARTERHILL INC): +8.4% today at 2.7, last 30m +0.4%, volume pace 6.28x, rising since 2026-12-29T17:25:00+00:00
-- BRE.TO (BRIDGEMARQ REAL ESTATE SERVICES): +6.2% today at 2.75, last 30m +0.4%, volume pace 1.79x, rising since 2026-12-29T18:25:00+00:00
-- AIM.TO (AIMIA INC): +5.4% today at 3.3, last 30m +0.3%, volume pace 2.03x, rising since 2026-12-29T17:55:00+00:00
-- TSND.TO (TERRASCEND CORP): +4.9% today at 0.32, last 30m +0.8%, volume pace 6.02x, rising since 2026-12-29T18:10:00+00:00
-- ELVA.TO (ELECTROVAYA INC): +4.6% today at 5.24, last 30m +0.2%, volume pace 3.23x, rising since 2026-12-29T18:30:00+00:00
+- S.TO (SHERRITT INTL RV): +68.8% today at 0.3375, last 30m +0.8%, volume pace 26.76x, rising since 2026-12-29T19:00:00+00:00
+- ARA.TO (ACLARA RESOURCES INC): +13.7% today at 3.08, last 30m +1.0%, volume pace 1.91x, rising since 2026-12-29T19:00:00+00:00
+- BRE.TO (BRIDGEMARQ REAL ESTATE SERVICES): +7.7% today at 2.79, last 30m +1.4%, volume pace 1.68x, rising since 2026-12-29T18:45:00+00:00
+- ELVA.TO (ELECTROVAYA INC): +5.2% today at 5.27, last 30m +0.4%, volume pace 3.02x, rising since 2026-12-29T18:50:00+00:00
+- TRZ.TO (TRANSAT AT INC): +3.4% today at 1.23, last 30m +0.8%, volume pace 2.3x, rising since 2026-12-29T19:00:00+00:00
 
 ## TSX: top by relative volume at last close
 
@@ -109,13 +105,13 @@ Market: S&P/TSX Composite 35,460.30 on 2026-12-24 (day +0.5%, month +3.8%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- S.TO (SHERRITT INTL RV): +67.5% at 0.335, volume pace 28.45x
-- TI.TO (TITAN MINING CORPORATION): +19.5% at 2.27, volume pace 4.97x
+- S.TO (SHERRITT INTL RV): +68.8% at 0.3375, volume pace 26.76x
 - NCF.TO (NORTHCLIFF RESOURCES LTD): +19.4% at 0.37, volume pace 2.04x
 - TELY.TO (TELYRX HOLDINGS INC): +16.7% at 0.98, volume pace 2.53x
-- EDCU.TO (EDGE COPPER CORPORATION): +12.9% at 0.35, volume pace 0.83x
-- ARA.TO (ACLARA RESOURCES INC): +12.6% at 3.05, volume pace 2.11x
+- TI.TO (TITAN MINING CORPORATION): +16.3% at 2.21, volume pace 3.91x
+- ARA.TO (ACLARA RESOURCES INC): +13.7% at 3.08, volume pace 1.91x
+- EDCU.TO (EDGE COPPER CORPORATION): +12.9% at 0.35, volume pace 0.85x
 - NPK.TO (VERDE AGRITECH LTD): +10.0% at 0.44, volume pace 6.15x
-- QTRH.TO (QUARTERHILL INC): +8.4% at 2.7, volume pace 6.28x
+- BRE.TO (BRIDGEMARQ REAL ESTATE SERVICES): +7.7% at 2.79, volume pace 1.68x
 - DYA.TO (DYNACERT INC): +7.7% at 0.07, volume pace 7.87x
-- CDR.TO (CONDOR ENERGIES INC): +6.6% at 3.73, volume pace 2.33x
+- QTRH.TO (QUARTERHILL INC): +7.6% at 2.68, volume pace 5.81x
