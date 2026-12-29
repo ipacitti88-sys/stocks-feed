@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T11:01-07:00",
+ "generated": "2026-12-29T11:31-07:00",
  "last_close_day": "2026-12-24",
  "tracked": 755,
  "tracked_by_market": {
@@ -430,40 +430,73 @@
    "added": "2026-10-14"
   }
  ],
- "live_as_of": "2026-12-29T18:05:00+00:00",
+ "live_as_of": "2026-12-29T18:35:00+00:00",
  "rising": [
+  {
+   "ticker": "S.TO",
+   "name": "SHERRITT INTL RV",
+   "as_of": "2026-12-29T18:30:00+00:00",
+   "last": 0.335,
+   "pct_day": 67.5,
+   "pct_30m": 0.75,
+   "volume_pace": 28.45,
+   "rising": true,
+   "rising_since": "2026-12-29T18:30:00+00:00"
+  },
   {
    "ticker": "ARA.TO",
    "name": "ACLARA RESOURCES INC",
-   "as_of": "2026-12-29T18:00:00+00:00",
-   "last": 3.045,
-   "pct_day": 12.36,
+   "as_of": "2026-12-29T18:30:00+00:00",
+   "last": 3.05,
+   "pct_day": 12.55,
    "pct_30m": 0.16,
-   "volume_pace": 2.34,
+   "volume_pace": 2.11,
    "rising": true,
-   "rising_since": "2026-12-29T18:00:00+00:00"
+   "rising_since": "2026-12-29T18:30:00+00:00"
+  },
+  {
+   "ticker": "UCU.V",
+   "name": "UCORE RARE METALS INC",
+   "as_of": "2026-12-29T18:30:00+00:00",
+   "last": 2.56,
+   "pct_day": 8.47,
+   "pct_30m": 1.19,
+   "volume_pace": 6.47,
+   "rising": true,
+   "rising_since": "2026-12-29T18:20:00+00:00"
   },
   {
    "ticker": "QTRH.TO",
    "name": "QUARTERHILL INC",
-   "as_of": "2026-12-29T18:00:00+00:00",
-   "last": 2.68,
-   "pct_day": 7.63,
-   "pct_30m": 0.56,
-   "volume_pace": 7.24,
+   "as_of": "2026-12-29T18:35:00+00:00",
+   "last": 2.7,
+   "pct_day": 8.43,
+   "pct_30m": 0.37,
+   "volume_pace": 6.28,
    "rising": true,
    "rising_since": "2026-12-29T17:25:00+00:00"
   },
   {
    "ticker": "BRE.TO",
    "name": "BRIDGEMARQ REAL ESTATE SERVICES",
-   "as_of": "2026-12-29T18:00:00+00:00",
-   "last": 2.74,
-   "pct_day": 5.79,
-   "pct_30m": 2.24,
-   "volume_pace": 2.0,
+   "as_of": "2026-12-29T18:30:00+00:00",
+   "last": 2.75,
+   "pct_day": 6.18,
+   "pct_30m": 0.36,
+   "volume_pace": 1.79,
    "rising": true,
-   "rising_since": "2026-12-29T17:45:00+00:00"
+   "rising_since": "2026-12-29T18:25:00+00:00"
+  },
+  {
+   "ticker": "COV.V",
+   "name": "COVALON TECHNOLOGIES LTD",
+   "as_of": "2026-12-29T18:20:00+00:00",
+   "last": 5.19,
+   "pct_day": 5.49,
+   "pct_30m": 0.19,
+   "volume_pace": 1.96,
+   "rising": true,
+   "rising_since": "2026-12-29T17:40:00+00:00"
   },
   {
    "ticker": "AIM.TO",
@@ -472,34 +505,67 @@
    "last": 3.3,
    "pct_day": 5.43,
    "pct_30m": 0.3,
-   "volume_pace": 2.02,
+   "volume_pace": 2.03,
    "rising": true,
    "rising_since": "2026-12-29T17:55:00+00:00"
   },
   {
-   "ticker": "COV.V",
-   "name": "COVALON TECHNOLOGIES LTD",
-   "as_of": "2026-12-29T17:50:00+00:00",
-   "last": 5.18,
-   "pct_day": 5.28,
-   "pct_30m": 0.97,
-   "volume_pace": 2.23,
+   "ticker": "WI.V",
+   "name": "THE WESTERN INVESTMENT CO OF CD",
+   "as_of": "2026-12-29T18:25:00+00:00",
+   "last": 1.49,
+   "pct_day": 4.93,
+   "pct_30m": 0.68,
+   "volume_pace": 1.88,
    "rising": true,
    "rising_since": "2026-12-29T17:40:00+00:00"
   },
   {
-   "ticker": "WI.V",
-   "name": "THE WESTERN INVESTMENT CO OF CD",
-   "as_of": "2026-12-29T18:00:00+00:00",
-   "last": 1.48,
-   "pct_day": 4.23,
-   "pct_30m": 0.68,
-   "volume_pace": 1.59,
+   "ticker": "TSND.TO",
+   "name": "TERRASCEND CORP",
+   "as_of": "2026-12-29T18:35:00+00:00",
+   "last": 0.32,
+   "pct_day": 4.92,
+   "pct_30m": 0.79,
+   "volume_pace": 6.02,
    "rising": true,
-   "rising_since": "2026-12-29T17:40:00+00:00"
+   "rising_since": "2026-12-29T18:10:00+00:00"
+  },
+  {
+   "ticker": "ELVA.TO",
+   "name": "ELECTROVAYA INC",
+   "as_of": "2026-12-29T18:30:00+00:00",
+   "last": 5.24,
+   "pct_day": 4.59,
+   "pct_30m": 0.19,
+   "volume_pace": 3.23,
+   "rising": true,
+   "rising_since": "2026-12-29T18:30:00+00:00"
+  },
+  {
+   "ticker": "RECO.V",
+   "name": "RECONNAISSANCE ENERGY AFRICA LT",
+   "as_of": "2026-12-29T18:30:00+00:00",
+   "last": 0.67,
+   "pct_day": 3.08,
+   "pct_30m": 1.52,
+   "volume_pace": 3.6,
+   "rising": true,
+   "rising_since": "2026-12-29T18:10:00+00:00"
   }
  ],
  "top_gainers_today": [
+  {
+   "ticker": "UTWO.V",
+   "name": "U92 ENERGY CORP",
+   "as_of": "2026-12-29T18:30:00+00:00",
+   "last": 0.25,
+   "pct_day": 38.89,
+   "pct_30m": 13.64,
+   "volume_pace": 1.15,
+   "rising": false,
+   "rising_since": null
+  },
   {
    "ticker": "W.V",
    "name": "SPARTAN METALS CORP",
@@ -507,29 +573,18 @@
    "last": 0.3,
    "pct_day": 30.43,
    "pct_30m": 0.0,
-   "volume_pace": 13.48,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "UTWO.V",
-   "name": "U92 ENERGY CORP",
-   "as_of": "2026-12-29T17:55:00+00:00",
-   "last": 0.22,
-   "pct_day": 22.22,
-   "pct_30m": 12.82,
-   "volume_pace": 0.13,
+   "volume_pace": 13.65,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "RK.V",
    "name": "ROCKHAVEN RESOURCES LTD.",
-   "as_of": "2026-12-29T18:05:00+00:00",
-   "last": 0.17,
-   "pct_day": 21.43,
-   "pct_30m": 0.0,
-   "volume_pace": 4.58,
+   "as_of": "2026-12-29T18:30:00+00:00",
+   "last": 0.175,
+   "pct_day": 25.0,
+   "pct_30m": 2.94,
+   "volume_pace": 5.09,
    "rising": false,
    "rising_since": null
   },
@@ -540,6 +595,17 @@
    "last": 0.23,
    "pct_day": 21.05,
    "pct_30m": 0.0,
+   "volume_pace": 1.41,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "GSR.V",
+   "name": "GOLD STRIKE RESOURCES CORP",
+   "as_of": "2026-12-29T18:20:00+00:00",
+   "last": 0.49,
+   "pct_day": 16.67,
+   "pct_30m": 6.52,
    "volume_pace": 1.41,
    "rising": false,
    "rising_since": null
@@ -589,48 +655,26 @@
    "rising_since": null
   },
   {
-   "ticker": "GSR.V",
-   "name": "GOLD STRIKE RESOURCES CORP",
-   "as_of": "2026-12-29T18:00:00+00:00",
-   "last": 0.475,
-   "pct_day": 13.1,
-   "pct_30m": 3.26,
-   "volume_pace": 1.19,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "JUNO.V",
-   "name": "Juno Industries Ltd.",
-   "as_of": "2026-12-29T17:50:00+00:00",
-   "last": 0.78,
-   "pct_day": 13.04,
+   "ticker": "GRG.V",
+   "name": "GRG RESOURCES CORP",
+   "as_of": "2026-12-29T16:10:00+00:00",
+   "last": 0.09,
+   "pct_day": 12.5,
    "pct_30m": 0.0,
-   "volume_pace": 16.09,
+   "volume_pace": 0.11,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "S.TO",
    "name": "SHERRITT INTL RV",
-   "as_of": "2026-12-29T18:00:00+00:00",
-   "last": 0.3325,
-   "pct_day": 66.25,
-   "pct_30m": -0.75,
-   "volume_pace": 32.15,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "NCF.TO",
-   "name": "NORTHCLIFF RESOURCES LTD",
-   "as_of": "2026-12-29T17:50:00+00:00",
-   "last": 0.375,
-   "pct_day": 20.97,
-   "pct_30m": 2.74,
-   "volume_pace": 2.21,
-   "rising": false,
-   "rising_since": null
+   "as_of": "2026-12-29T18:30:00+00:00",
+   "last": 0.335,
+   "pct_day": 67.5,
+   "pct_30m": 0.75,
+   "volume_pace": 28.45,
+   "rising": true,
+   "rising_since": "2026-12-29T18:30:00+00:00"
   },
   {
    "ticker": "TI.TO",
@@ -639,7 +683,18 @@
    "last": 2.27,
    "pct_day": 19.47,
    "pct_30m": -1.73,
-   "volume_pace": 4.96,
+   "volume_pace": 4.97,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "NCF.TO",
+   "name": "NORTHCLIFF RESOURCES LTD",
+   "as_of": "2026-12-29T18:10:00+00:00",
+   "last": 0.37,
+   "pct_day": 19.35,
+   "pct_30m": 0.0,
+   "volume_pace": 2.04,
    "rising": false,
    "rising_since": null
   },
@@ -650,31 +705,31 @@
    "last": 0.98,
    "pct_day": 16.67,
    "pct_30m": 8.89,
-   "volume_pace": 1.82,
+   "volume_pace": 2.53,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "EDCU.TO",
    "name": "EDGE COPPER CORPORATION",
-   "as_of": "2026-12-29T17:35:00+00:00",
+   "as_of": "2026-12-29T18:25:00+00:00",
    "last": 0.35,
    "pct_day": 12.9,
    "pct_30m": 0.0,
-   "volume_pace": 1.01,
+   "volume_pace": 0.83,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "ARA.TO",
    "name": "ACLARA RESOURCES INC",
-   "as_of": "2026-12-29T18:00:00+00:00",
-   "last": 3.045,
-   "pct_day": 12.36,
+   "as_of": "2026-12-29T18:30:00+00:00",
+   "last": 3.05,
+   "pct_day": 12.55,
    "pct_30m": 0.16,
-   "volume_pace": 2.34,
+   "volume_pace": 2.11,
    "rising": true,
-   "rising_since": "2026-12-29T18:00:00+00:00"
+   "rising_since": "2026-12-29T18:30:00+00:00"
   },
   {
    "ticker": "NPK.TO",
@@ -688,37 +743,37 @@
    "rising_since": null
   },
   {
-   "ticker": "CDR.TO",
-   "name": "CONDOR ENERGIES INC",
-   "as_of": "2026-12-29T18:00:00+00:00",
-   "last": 3.77,
-   "pct_day": 7.71,
-   "pct_30m": -0.26,
-   "volume_pace": 2.59,
-   "rising": false,
-   "rising_since": null
-  },
-  {
    "ticker": "QTRH.TO",
    "name": "QUARTERHILL INC",
-   "as_of": "2026-12-29T18:00:00+00:00",
-   "last": 2.68,
-   "pct_day": 7.63,
-   "pct_30m": 0.56,
-   "volume_pace": 7.24,
+   "as_of": "2026-12-29T18:35:00+00:00",
+   "last": 2.7,
+   "pct_day": 8.43,
+   "pct_30m": 0.37,
+   "volume_pace": 6.28,
    "rising": true,
    "rising_since": "2026-12-29T17:25:00+00:00"
   },
   {
-   "ticker": "BRE.TO",
-   "name": "BRIDGEMARQ REAL ESTATE SERVICES",
-   "as_of": "2026-12-29T18:00:00+00:00",
-   "last": 2.74,
-   "pct_day": 5.79,
-   "pct_30m": 2.24,
-   "volume_pace": 2.0,
-   "rising": true,
-   "rising_since": "2026-12-29T17:45:00+00:00"
+   "ticker": "DYA.TO",
+   "name": "DYNACERT INC",
+   "as_of": "2026-12-29T18:15:00+00:00",
+   "last": 0.07,
+   "pct_day": 7.69,
+   "pct_30m": 7.69,
+   "volume_pace": 7.87,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "CDR.TO",
+   "name": "CONDOR ENERGIES INC",
+   "as_of": "2026-12-29T18:30:00+00:00",
+   "last": 3.73,
+   "pct_day": 6.57,
+   "pct_30m": -1.06,
+   "volume_pace": 2.33,
+   "rising": false,
+   "rising_since": null
   }
  ],
  "benchmarks": {
@@ -1316,9 +1371,9 @@
    "ma200": 906.18,
    "above_ma200": false,
    "live": {
-    "as_of": "2026-12-29T18:05:00+00:00",
-    "last": 733.66,
-    "pct_day": -2.24
+    "as_of": "2026-12-29T18:35:00+00:00",
+    "last": 734.32,
+    "pct_day": -2.15
    }
   },
   "^GSPTSE": {
@@ -1915,9 +1970,9 @@
    "ma200": 34955.1,
    "above_ma200": true,
    "live": {
-    "as_of": "2026-12-29T18:05:00+00:00",
-    "last": 35459.09,
-    "pct_day": -0.0
+    "as_of": "2026-12-29T18:35:00+00:00",
+    "last": 35448.88,
+    "pct_day": -0.03
    }
   }
  },
