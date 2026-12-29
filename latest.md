@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-29T09:31-07:00
+# Stock feed — 2026-12-29T10:01-07:00
 
-Tracking 755 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-24. Intraday data as of: 2026-12-29T16:35:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 755 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-24. Intraday data as of: 2026-12-29T17:05:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 750.47 on 2026-12-24 (day +0.6%, month +6.0%, year -24.2%, downtrend); live -1.9% at 16:35
-Market: S&P/TSX Composite 35,460.30 on 2026-12-24 (day +0.5%, month +3.8%, year +10.6%, uptrend); live -0.1% at 16:35
+Market: S&P/TSX Venture Composite 750.47 on 2026-12-24 (day +0.6%, month +6.0%, year -24.2%, downtrend); live -2.0% at 17:05
+Market: S&P/TSX Composite 35,460.30 on 2026-12-24 (day +0.5%, month +3.8%, year +10.6%, uptrend); live -0.1% at 17:05
 
 # TSX Venture
 
@@ -34,8 +34,9 @@ Market: S&P/TSX Composite 35,460.30 on 2026-12-24 (day +0.5%, month +3.8%, year 
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- CEI.V (COELACANTH ENERGY INC): +4.3% today at 0.72, last 30m +4.3%, volume pace 3.75x, rising since 2026-12-29T16:05:00+00:00
-- COV.V (COVALON TECHNOLOGIES LTD): +4.3% today at 5.13, last 30m +1.6%, volume pace 2.92x, rising since 2026-12-29T16:20:00+00:00
+- UCU.V (UCORE RARE METALS INC): +8.9% today at 2.57, last 30m +0.4%, volume pace 9.41x, rising since 2026-12-29T16:55:00+00:00
+- LVG.V (LAKE VICTORIA GOLD LTD): +5.4% today at 0.295, last 30m +3.5%, volume pace 4.31x, rising since 2026-12-29T17:00:00+00:00
+- COV.V (COVALON TECHNOLOGIES LTD): +4.3% today at 5.13, last 30m +1.6%, volume pace 2.79x, rising since 2026-12-29T16:20:00+00:00
 
 ## TSX Venture: top by relative volume at last close
 
@@ -52,16 +53,16 @@ Market: S&P/TSX Composite 35,460.30 on 2026-12-24 (day +0.5%, month +3.8%, year 
 
 ## TSX Venture: top gainers in latest intraday pass
 
-- W.V (SPARTAN METALS CORP): +30.4% at 0.3, volume pace 16.94x
-- MHUB.V (MINEHUB TECHNOLOGIES INC): +25.6% at 0.245, volume pace 11.52x
-- SCY.V (SCANDIUM INTERNATIONAL MINING C): +23.1% at 0.08, volume pace 5.74x
-- PTU.V (PUREPOINT URANIUM GROUP INC.): +21.1% at 0.23, volume pace 1.87x
-- JUNO.V (Juno Industries Ltd.): +17.4% at 0.81, volume pace 23.46x
-- LVX.V (LEVIATHAN METALS CORP): +15.8% at 0.22, volume pace 2.57x
-- GPG.V (GRANDE PORTAGE RESOURCES LTD.): +12.5% at 0.225, volume pace 3.39x
-- GRG.V (GRG RESOURCES CORP): +12.5% at 0.09, volume pace 0.0x
-- ECU.V (ELEMENT 29 RESOURCES INC): +11.4% at 1.85, volume pace 3.29x
+- W.V (SPARTAN METALS CORP): +28.3% at 0.295, volume pace 16.87x
+- PTU.V (PUREPOINT URANIUM GROUP INC.): +21.1% at 0.23, volume pace 1.92x
+- JUNO.V (Juno Industries Ltd.): +15.9% at 0.8, volume pace 21.47x
+- KNOX.V (VAULT STRATEGIC MINING CORP): +15.4% at 0.075, volume pace 0.0x
+- SCY.V (SCANDIUM INTERNATIONAL MINING C): +15.4% at 0.075, volume pace 3.17x
+- MHUB.V (MINEHUB TECHNOLOGIES INC): +15.4% at 0.225, volume pace 6.36x
+- HDRO.V (PRIMARY HYDROGEN CORP): +14.3% at 0.8, volume pace 0.0x
+- GRG.V (GRG RESOURCES CORP): +12.5% at 0.09, volume pace 0.11x
 - STRM.V (STORM EXPLORATION INC): +11.1% at 0.4, volume pace 5.72x
+- FCLX.V (FCL X FIRE AND SAFETY INC): +10.7% at 0.155, volume pace 3.32x
 
 # TSX
 
@@ -84,11 +85,11 @@ Market: S&P/TSX Composite 35,460.30 on 2026-12-24 (day +0.5%, month +3.8%, year 
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- S.TO (SHERRITT INTL RV): +67.5% today at 0.335, last 30m +3.1%, volume pace 55.57x, rising since 2026-12-29T16:20:00+00:00
-- CDR.TO (CONDOR ENERGIES INC): +7.7% today at 3.77, last 30m +1.1%, volume pace 1.77x, rising since 2026-12-29T16:20:00+00:00
-- TSND.TO (TERRASCEND CORP): +6.6% today at 0.325, last 30m +3.2%, volume pace 8.53x, rising since 2026-12-29T16:25:00+00:00
-- BRE.TO (BRIDGEMARQ REAL ESTATE SERVICES): +5.2% today at 2.725, last 30m +3.2%, volume pace 3.17x, rising since 2026-12-29T16:25:00+00:00
-- AIM.TO (AIMIA INC): +5.1% today at 3.29, last 30m +1.2%, volume pace 3.47x, rising since 2026-12-29T15:50:00+00:00
+- S.TO (SHERRITT INTL RV): +70.0% today at 0.34, last 30m +1.5%, volume pace 42.7x, rising since 2026-12-29T16:55:00+00:00
+- ARA.TO (ACLARA RESOURCES INC): +12.9% today at 3.06, last 30m +1.2%, volume pace 2.91x, rising since 2026-12-29T16:55:00+00:00
+- CDR.TO (CONDOR ENERGIES INC): +8.9% today at 3.81, last 30m +1.6%, volume pace 1.75x, rising since 2026-12-29T16:20:00+00:00
+- NOU.TO (NOUVEAU MONDE GRAPHITE INC): +6.5% today at 1.15, last 30m +0.9%, volume pace 1.93x, rising since 2026-12-29T16:55:00+00:00
+- AIM.TO (AIMIA INC): +5.1% today at 3.29, last 30m +0.3%, volume pace 2.83x, rising since 2026-12-29T15:50:00+00:00
 
 ## TSX: top by relative volume at last close
 
@@ -105,13 +106,13 @@ Market: S&P/TSX Composite 35,460.30 on 2026-12-24 (day +0.5%, month +3.8%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- S.TO (SHERRITT INTL RV): +67.5% at 0.335, volume pace 55.57x
-- TI.TO (TITAN MINING CORPORATION): +17.9% at 2.24, volume pace 8.47x
-- NCF.TO (NORTHCLIFF RESOURCES LTD): +17.7% at 0.365, volume pace 1.86x
+- S.TO (SHERRITT INTL RV): +70.0% at 0.34, volume pace 42.7x
+- NCF.TO (NORTHCLIFF RESOURCES LTD): +17.7% at 0.365, volume pace 3.2x
+- TI.TO (TITAN MINING CORPORATION): +16.3% at 2.21, volume pace 6.84x
+- ARA.TO (ACLARA RESOURCES INC): +12.9% at 3.06, volume pace 2.91x
 - EDCU.TO (EDGE COPPER CORPORATION): +12.9% at 0.35, volume pace 2.54x
-- ARA.TO (ACLARA RESOURCES INC): +11.6% at 3.025, volume pace 3.37x
-- NPK.TO (VERDE AGRITECH LTD): +11.2% at 0.445, volume pace 7.7x
-- CDR.TO (CONDOR ENERGIES INC): +7.7% at 3.77, volume pace 1.77x
+- NPK.TO (VERDE AGRITECH LTD): +10.0% at 0.44, volume pace 6.13x
+- CDR.TO (CONDOR ENERGIES INC): +8.9% at 3.81, volume pace 1.75x
 - CWEB.TO (CHARLOTTES WEB HOLDINGS INC): +7.5% at 0.215, volume pace 1.25x
 - TELY.TO (TELYRX HOLDINGS INC): +7.1% at 0.9, volume pace 4.15x
-- TSND.TO (TERRASCEND CORP): +6.6% at 0.325, volume pace 8.53x
+- NOU.TO (NOUVEAU MONDE GRAPHITE INC): +6.5% at 1.15, volume pace 1.93x
