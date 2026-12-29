@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T14:01-07:00",
+ "generated": "2026-12-29T14:06-07:00",
  "last_close_day": "2026-12-24",
  "tracked": 755,
  "tracked_by_market": {
@@ -644,17 +644,6 @@
    "rising_since": null
   },
   {
-   "ticker": "MHUB.V",
-   "name": "MINEHUB TECHNOLOGIES INC",
-   "as_of": "2026-12-29T20:40:00+00:00",
-   "last": 0.225,
-   "pct_day": 15.38,
-   "pct_30m": 0.0,
-   "volume_pace": 2.57,
-   "rising": false,
-   "rising_since": null
-  },
-  {
    "ticker": "GSR.V",
    "name": "GOLD STRIKE RESOURCES CORP",
    "as_of": "2026-12-29T20:45:00+00:00",
@@ -662,6 +651,17 @@
    "pct_day": 14.29,
    "pct_30m": 0.0,
    "volume_pace": 1.23,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "HDRO.V",
+   "name": "PRIMARY HYDROGEN CORP",
+   "as_of": "2026-12-29T16:50:00+00:00",
+   "last": 0.8,
+   "pct_day": 14.29,
+   "pct_30m": 14.29,
+   "volume_pace": 2.4,
    "rising": false,
    "rising_since": null
   },
@@ -710,6 +710,17 @@
    "rising_since": null
   },
   {
+   "ticker": "TI.TO",
+   "name": "TITAN MINING CORPORATION",
+   "as_of": "2026-12-29T21:00:00+00:00",
+   "last": 2.16,
+   "pct_day": 13.68,
+   "pct_30m": -0.92,
+   "volume_pace": 4.78,
+   "rising": false,
+   "rising_since": null
+  },
+  {
    "ticker": "CLCH.TO",
    "name": "CLINCH RESOURCES LTD",
    "as_of": "2026-12-29T21:00:00+00:00",
@@ -719,17 +730,6 @@
    "volume_pace": 9.39,
    "rising": true,
    "rising_since": "2026-12-29T21:00:00+00:00"
-  },
-  {
-   "ticker": "TI.TO",
-   "name": "TITAN MINING CORPORATION",
-   "as_of": "2026-12-29T21:00:00+00:00",
-   "last": 2.1,
-   "pct_day": 10.53,
-   "pct_30m": -3.67,
-   "volume_pace": 4.78,
-   "rising": false,
-   "rising_since": null
   },
   {
    "ticker": "QTRH.TO",

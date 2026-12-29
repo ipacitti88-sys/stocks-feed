@@ -1,4 +1,4 @@
-# Stock feed — 2026-12-29T14:01-07:00
+# Stock feed — 2026-12-29T14:06-07:00
 
 Tracking 755 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-24. Intraday data as of: 2026-12-29T21:00:00+00:00 (Yahoo, ~15 min delayed).
 
@@ -63,8 +63,8 @@ Market: S&P/TSX Composite 35,460.30 on 2026-12-24 (day +0.5%, month +3.8%, year 
 - NVRO.V (NVRO METALS LIMITED): +17.6% at 0.1, volume pace 2.33x
 - LVX.V (LEVIATHAN METALS CORP): +15.8% at 0.22, volume pace 1.89x
 - SCY.V (SCANDIUM INTERNATIONAL MINING C): +15.4% at 0.075, volume pace 1.95x
-- MHUB.V (MINEHUB TECHNOLOGIES INC): +15.4% at 0.225, volume pace 2.57x
 - GSR.V (GOLD STRIKE RESOURCES CORP): +14.3% at 0.48, volume pace 1.23x
+- HDRO.V (PRIMARY HYDROGEN CORP): +14.3% at 0.8, volume pace 2.4x
 
 # TSX
 
@@ -113,8 +113,8 @@ Market: S&P/TSX Composite 35,460.30 on 2026-12-24 (day +0.5%, month +3.8%, year 
 - NCF.TO (NORTHCLIFF RESOURCES LTD): +21.0% at 0.375, volume pace 1.58x
 - ARA.TO (ACLARA RESOURCES INC): +19.2% at 3.23, volume pace 2.43x
 - TELY.TO (TELYRX HOLDINGS INC): +15.5% at 0.97, volume pace 1.5x
+- TI.TO (TITAN MINING CORPORATION): +13.7% at 2.16, volume pace 4.78x
 - CLCH.TO (CLINCH RESOURCES LTD): +12.9% at 0.96, volume pace 9.39x
-- TI.TO (TITAN MINING CORPORATION): +10.5% at 2.1, volume pace 4.78x
 - QTRH.TO (QUARTERHILL INC): +10.4% at 2.75, volume pace 4.63x
 - SAU.TO (ST AUGUSTINE GOLD AND COPPER LT): +9.4% at 0.175, volume pace 0.16x
 - BRE.TO (BRIDGEMARQ REAL ESTATE SERVICES): +8.1% at 2.8, volume pace 1.49x
