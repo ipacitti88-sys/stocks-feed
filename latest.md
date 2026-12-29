@@ -1,15 +1,16 @@
-# Stock feed — 2026-12-29T14:06-07:00
+# Stock feed — 2026-12-29T15:27-07:00
 
-Tracking 755 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-24. Intraday data as of: 2026-12-29T21:00:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 757 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-29. Intraday data as of: 2026-12-29T21:00:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 750.47 on 2026-12-24 (day +0.6%, month +6.0%, year -24.2%, downtrend); live -2.0% at 21:00
-Market: S&P/TSX Composite 35,460.30 on 2026-12-24 (day +0.5%, month +3.8%, year +10.6%, uptrend); live +0.2% at 21:00
+Market: S&P/TSX Venture Composite 735.59 on 2026-12-29 (day -2.0%, month +2.1%, year -26.2%, downtrend)
+Market: S&P/TSX Composite 35,533.16 on 2026-12-29 (day +0.2%, month +3.2%, year +11.0%, uptrend)
 
 # TSX Venture
 
 ## TSX Venture: breakouts at last close (C$0.50+: new 60-day high after a quiet 20-day range, volume 2x+)
 
-- none
+- RECO.V (RECONNAISSANCE ENERGY AFRICA LT): close 0.67, volume 2.5x
+- WI.V (THE WESTERN INVESTMENT CO OF CD): close 1.57, volume 2.2x
 
 ## TSX Venture: washouts at last close (down 20%+ over 5 days, then an up day on above-normal volume; hold ~20 days)
 
@@ -17,20 +18,31 @@ Market: S&P/TSX Composite 35,460.30 on 2026-12-24 (day +0.5%, month +3.8%, year 
 
 ## TSX Venture: washout watch (down 15%+ over 5 days, not fired yet; ready = already down 20%+)
 
-- QNC.V (QUANTUM EMOTION CORP): close 2.08, 5d -20.9%, ready, C$2,660k a day
-- RDU.V (RADIUS GOLD INC.): close 0.35, 5d -20.5%, ready, C$299k a day
-- CKG.V (CHESAPEAKE GOLD CORP.): close 2.05, 5d -16.3%, C$55k a day
-- ASE.V (ASANTE GOLD CORPORATION): close 0.16, 5d -15.8%, C$214k a day
+- RDU.V (RADIUS GOLD INC.): close 0.3375, 5d -29.7%, ready, C$304k a day
+- ASE.V (ASANTE GOLD CORPORATION): close 0.145, 5d -23.7%, ready, C$187k a day
+- QNC.V (QUANTUM EMOTION CORP): close 1.97, 5d -21.8%, ready, C$2,711k a day
+- IDEX.V (IDEX METALS CORP): close 0.145, 5d -21.6%, ready, C$62k a day
+- SGLD.V (SCORPIO GOLD CORPORATION): close 0.16, 5d -20.0%, ready, C$60k a day
+- DMX.V (DISTRICT METALS CORP): close 0.225, 5d -19.6%, C$142k a day
+- EXN.V (EXCELLON RESOURCES INC): close 0.185, 5d -19.6%, C$117k a day
+- BPAG.V (BP SILVER CORP): close 0.76, 5d -19.1%, C$89k a day
+- ONE.V (01 Quantum): close 0.38, 5d -17.4%, C$67k a day
+- NSE.V (NEW STRATUS ENERGY INC): close 0.43, 5d -17.3%, C$60k a day
+- WPG.V (WEST POINT GOLD CORP): close 0.68, 5d -16.0%, C$145k a day
 
 ## TSX Venture: flagged at last close (2+ of: above 50-day avg, volume spike >2x, new 52-week high)
 
-- VUL.V (VULCAN MINERALS INC): 3/3, close 0.64, rel vol 3.39x, 20d +93.9%, +0.0% vs 52w high
-- MMET.V (MIATA METALS CORP): 2/3, close 0.7, rel vol 3.74x, 20d +18.6%, -14.6% vs 52w high
-- PAIN.V (VECTOR SCIENCE AND THERAPEUTICS): 2/3, close 2.97, rel vol 3.07x, 20d +20.2%, -5.1% vs 52w high
-- BUFF.V (BUFFALO POTASH CORPORATION): 2/3, close 1.24, rel vol 1.73x, 20d +55.0%, +0.0% vs 52w high
-- SALT.V (ATLAS SALT INC): 2/3, close 2.3, rel vol 0.75x, 20d +75.6%, +0.0% vs 52w high
-- TIG.V (TRIUMPH GOLD CORP): 2/3, close 0.94, rel vol 0.27x, 20d +13.3%, +0.0% vs 52w high
-- PESO.V (PESORAMA INC): 2/3, close 0.96, rel vol 0.22x, 20d +57.4%, +0.0% vs 52w high
+- COV.V (COVALON TECHNOLOGIES LTD): 3/3, close 5.27, rel vol 2.29x, 20d +32.1%, +0.0% vs 52w high
+- WI.V (THE WESTERN INVESTMENT CO OF CD): 3/3, close 1.57, rel vol 2.21x, 20d +9.8%, +0.0% vs 52w high
+- EDM.V (EDM RESOURCES INC): 2/3, close 0.54, rel vol 3.78x, 20d +35.0%, -32.5% vs 52w high
+- THX.V (THOR EXPLORATIONS LTD.): 2/3, close 0.99, rel vol 2.59x, 20d +4.2%, -45.0% vs 52w high
+- RECO.V (RECONNAISSANCE ENERGY AFRICA LT): 2/3, close 0.67, rel vol 2.5x, 20d +17.5%, -49.2% vs 52w high
+- UCU.V (UCORE RARE METALS INC): 2/3, close 2.7, rel vol 2.43x, 20d +45.2%, -72.7% vs 52w high
+- TIG.V (TRIUMPH GOLD CORP): 2/3, close 0.92, rel vol 2.41x, 20d +2.2%, -2.1% vs 52w high
+- DGC.V (DAURA GOLD CORP): 2/3, close 0.315, rel vol 2.39x, 20d +21.2%, -30.0% vs 52w high
+- EMPR.V (EMPRESS ROYALTY CORP): 2/3, close 0.94, rel vol 2.09x, 20d +6.8%, -25.4% vs 52w high
+- SALT.V (ATLAS SALT INC): 2/3, close 2.19, rel vol 2.09x, 20d +59.9%, -4.8% vs 52w high
+- SDI.V (STAMPEDE DRILLING INC): 2/3, close 0.265, rel vol 0.05x, 20d +6.0%, +0.0% vs 52w high
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
@@ -42,16 +54,16 @@ Market: S&P/TSX Composite 35,460.30 on 2026-12-24 (day +0.5%, month +3.8%, year 
 
 ## TSX Venture: top by relative volume at last close
 
-- MMET.V (MIATA METALS CORP): rel vol 3.74x, close 0.7, 20d +18.6%
-- VUL.V (VULCAN MINERALS INC): rel vol 3.39x, close 0.64, 20d +93.9%
-- PAIN.V (VECTOR SCIENCE AND THERAPEUTICS): rel vol 3.07x, close 2.97, 20d +20.2%
-- LVG.V (LAKE VICTORIA GOLD LTD): rel vol 2.94x, close 0.28, 20d -11.1%
-- CCDS.V (CARRIER CONNECT DATA SOLUTIONS ): rel vol 1.86x, close 1.5, 20d +26.1%
-- PPP.V (PROSPECTOR METALS CORP): rel vol 1.74x, close 0.51, 20d +8.5%
-- BUFF.V (BUFFALO POTASH CORPORATION): rel vol 1.73x, close 1.24, 20d +55.0%
-- CEI.V (COELACANTH ENERGY INC): rel vol 1.72x, close 0.69, 20d +3.0%
-- GORO.V (GOLDGROUP MINING INC): rel vol 1.65x, close 4.44, 20d +6.7%
-- LIB.V (LIBERTYSTREAM INFRASTRUCTURE PA): rel vol 1.64x, close 7.01, 20d -33.7%
+- BIG.V (HERCULES METALS CORP): rel vol 10.93x, close 0.99, 20d -2.0%
+- SEI.V (SINTANA ENERGY INC): rel vol 6.7x, close 0.325, 20d +14.0%
+- CNC.V (CANADA NICKEL COMPANY INC): rel vol 4.48x, close 0.8, 20d -8.0%
+- NSE.V (NEW STRATUS ENERGY INC): rel vol 4.11x, close 0.43, 20d -25.9%
+- CBR.V (CABRAL GOLD INC): rel vol 3.98x, close 1.15, 20d -7.3%
+- EDM.V (EDM RESOURCES INC): rel vol 3.78x, close 0.54, 20d +35.0%
+- BOGO.V (BOREALIS MINING COMPANY LIMITED): rel vol 3.76x, close 0.51, 20d -7.3%
+- KTN.V (KOOTENAY SILVER INC): rel vol 3.3x, close 0.64, 20d -17.9%
+- LIB.V (LIBERTYSTREAM INFRASTRUCTURE PA): rel vol 3.27x, close 7.67, 20d -30.3%
+- MFG.V (MAYFAIR GOLD CORP): rel vol 3.24x, close 2.58, 20d -6.2%
 
 ## TSX Venture: top gainers in latest intraday pass
 
@@ -74,16 +86,23 @@ Market: S&P/TSX Composite 35,460.30 on 2026-12-24 (day +0.5%, month +3.8%, year 
 
 ## TSX: washouts at last close (down 20%+ over 5 days, then an up day on above-normal volume; hold ~20 days)
 
-- none
+- TSND.TO (TERRASCEND CORP): close 0.32, 5d -22.0%, day +4.9%, rel vol 4.6x
 
 ## TSX: washout watch (down 15%+ over 5 days, not fired yet; ready = already down 20%+)
 
-- TSND.TO (TERRASCEND CORP): close 0.305, 5d -43.5%, ready, C$107k a day
-- TRZ.TO (TRANSAT AT INC): close 1.19, 5d -16.8%, C$149k a day
+- URE.TO (UR-ENERGY INC.): close 0.53, 5d -19.7%, C$422k a day
+- ELO.TO (ELORO RESOURCES LTD): close 1.01, 5d -17.2%, C$187k a day
+- DND.TO (DYE AND DURHAM LIMITED): close 1.13, 5d -16.3%, C$552k a day
 
 ## TSX: flagged at last close (2+ of: above 50-day avg, volume spike >2x, new 52-week high)
 
-- QTRH.TO (QUARTERHILL INC): 2/3, close 2.49, rel vol 2.3x, 20d +17.5%, -22.7% vs 52w high
+- S.TO (SHERRITT INTL RV): 2/3, close 0.35, rel vol 32.09x, 20d +84.2%, -27.1% vs 52w high
+- AKT.TO (AKITA DRILLING LTD): 2/3, close 3.58, rel vol 6.24x, 20d +5.3%, -50.6% vs 52w high
+- FAR.TO (FORACO INTERNATIONAL SA): 2/3, close 2.46, rel vol 3.41x, 20d +16.0%, -27.6% vs 52w high
+- FAP.TO (abrdn ASIA PACIFIC INCOME FUND ): 2/3, close 2.67, rel vol 3.35x, 20d +2.3%, -7.0% vs 52w high
+- QTRH.TO (QUARTERHILL INC): 2/3, close 2.73, rel vol 2.79x, 20d +25.2%, -15.2% vs 52w high
+- ARA.TO (ACLARA RESOURCES INC): 2/3, close 3.19, rel vol 2.52x, 20d +36.9%, -38.9% vs 52w high
+- AIM.TO (AIMIA INC): 2/3, close 3.25, rel vol 1.94x, 20d +24.0%, +0.0% vs 52w high
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
@@ -96,16 +115,16 @@ Market: S&P/TSX Composite 35,460.30 on 2026-12-24 (day +0.5%, month +3.8%, year 
 
 ## TSX: top by relative volume at last close
 
-- MAXQ.TO (Maritime Launch Services Inc.): rel vol 7.99x, close 0.38, 20d -5.0%
-- YGR.TO (YANGARRA RESOURCES LTD): rel vol 3.8x, close 1.19, 20d -11.2%
-- PGIC.TO (PREMIUM GLOBAL INCOME SPLIT FUN): rel vol 2.97x, close 5.15, 20d -7.7%
-- PNE.TO (PINE CLIFF ENERGY LTD): rel vol 2.76x, close 0.47, 20d -20.3%
-- QTRH.TO (QUARTERHILL INC): rel vol 2.3x, close 2.49, 20d +17.5%
-- OGI.TO (ORGANIGRAM GLOBAL INC): rel vol 2.05x, close 0.87, 20d -2.8%
-- ARA.TO (ACLARA RESOURCES INC): rel vol 1.56x, close 2.71, 20d +14.3%
-- BNKR.TO (BUNKER HILL MINING CORP): rel vol 1.38x, close 0.9, 20d -49.4%
-- STGO.TO (STEPPE GOLD LTD): rel vol 1.31x, close 1.15, 20d -7.3%
-- CVO.TO (COVEO SOLUTIONS INC): rel vol 1.29x, close 4.43, 20d -4.3%
+- S.TO (SHERRITT INTL RV): rel vol 32.09x, close 0.35, 20d +84.2%
+- SXP.TO (SUPREMEX INC.): rel vol 9.2x, close 2.88, 20d -8.6%
+- AKT.TO (AKITA DRILLING LTD): rel vol 6.24x, close 3.58, 20d +5.3%
+- CLCH.TO (CLINCH RESOURCES LTD): rel vol 4.77x, close 0.9, 20d -4.3%
+- TSND.TO (TERRASCEND CORP): rel vol 4.58x, close 0.32, 20d -42.9%
+- FAR.TO (FORACO INTERNATIONAL SA): rel vol 3.41x, close 2.46, 20d +16.0%
+- FAP.TO (abrdn ASIA PACIFIC INCOME FUND ): rel vol 3.35x, close 2.67, 20d +2.3%
+- OCG.TO (OUTCROP SILVER & GOLD CORPORATI): rel vol 3.08x, close 0.16, 20d -27.3%
+- QTRH.TO (QUARTERHILL INC): rel vol 2.79x, close 2.73, 20d +25.2%
+- ARA.TO (ACLARA RESOURCES INC): rel vol 2.52x, close 3.19, 20d +36.9%
 
 ## TSX: top gainers in latest intraday pass
 
