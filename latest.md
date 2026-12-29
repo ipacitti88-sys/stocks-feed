@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-29T08:01-07:00
+# Stock feed — 2026-12-29T08:31-07:00
 
-Tracking 755 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-24. Intraday data as of: 2026-12-29T15:05:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 755 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-24. Intraday data as of: 2026-12-29T15:35:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 750.47 on 2026-12-24 (day +0.6%, month +6.0%, year -24.2%, downtrend); live -0.9% at 15:05
-Market: S&P/TSX Composite 35,460.30 on 2026-12-24 (day +0.5%, month +3.8%, year +10.6%, uptrend); live +0.1% at 15:05
+Market: S&P/TSX Venture Composite 750.47 on 2026-12-24 (day +0.6%, month +6.0%, year -24.2%, downtrend); live -1.4% at 15:35
+Market: S&P/TSX Composite 35,460.30 on 2026-12-24 (day +0.5%, month +3.8%, year +10.6%, uptrend); live +0.0% at 15:35
 
 # TSX Venture
 
@@ -34,13 +34,10 @@ Market: S&P/TSX Composite 35,460.30 on 2026-12-24 (day +0.5%, month +3.8%, year 
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- B.V (BCM RESOURCES CORPORATION): +15.6% today at 0.185, last 30m +19.4%, volume pace 3.59x, rising since 2026-12-29T14:40:00+00:00
-- ECU.V (ELEMENT 29 RESOURCES INC): +10.2% today at 1.83, last 30m +7.7%, volume pace 3.37x, rising since 2026-12-29T14:50:00+00:00
-- GSR.V (GOLD STRIKE RESOURCES CORP): +9.5% today at 0.46, last 30m +9.5%, volume pace 3.09x, rising since 2026-12-29T14:50:00+00:00
-- UCU.V (UCORE RARE METALS INC): +8.9% today at 2.57, last 30m +2.8%, volume pace 10.39x, rising since 2026-12-29T14:50:00+00:00
-- RECO.V (RECONNAISSANCE ENERGY AFRICA LT): +4.6% today at 0.68, last 30m +1.5%, volume pace 7.06x, rising since 2026-12-29T14:50:00+00:00
-- COV.V (COVALON TECHNOLOGIES LTD): +3.2% today at 5.08, last 30m +2.0%, volume pace 2.75x, rising since 2026-12-29T14:40:00+00:00
-- SCD.V (SCANDIUM CANADA LTD): +3.0% today at 0.17, last 30m +3.0%, volume pace 3.75x, rising since 2026-12-29T15:05:00+00:00
+- B.V (BCM RESOURCES CORPORATION): +21.9% today at 0.195, last 30m +5.4%, volume pace 2.89x, rising since 2026-12-29T14:40:00+00:00
+- ECU.V (ELEMENT 29 RESOURCES INC): +12.7% today at 1.87, last 30m +2.2%, volume pace 4.56x, rising since 2026-12-29T14:50:00+00:00
+- GSR.V (GOLD STRIKE RESOURCES CORP): +9.5% today at 0.46, last 30m +2.2%, volume pace 3.32x, rising since 2026-12-29T15:20:00+00:00
+- KFR.V (KINGFISHER METALS CORP): +6.4% today at 1.33, last 30m +3.9%, volume pace 3.23x, rising since 2026-12-29T15:10:00+00:00
 
 ## TSX Venture: top by relative volume at last close
 
@@ -57,16 +54,16 @@ Market: S&P/TSX Composite 35,460.30 on 2026-12-24 (day +0.5%, month +3.8%, year 
 
 ## TSX Venture: top gainers in latest intraday pass
 
-- W.V (SPARTAN METALS CORP): +30.4% at 0.3, volume pace 23.82x
-- JUNO.V (Juno Industries Ltd.): +15.9% at 0.8, volume pace 67.6x
-- B.V (BCM RESOURCES CORPORATION): +15.6% at 0.185, volume pace 3.59x
-- GPG.V (GRANDE PORTAGE RESOURCES LTD.): +12.5% at 0.225, volume pace 0.0x
-- HEVI.V (HELIUM EVOLUTION INCORPORATED): +12.0% at 0.14, volume pace 0.0x
+- W.V (SPARTAN METALS CORP): +28.3% at 0.295, volume pace 22.96x
+- SCY.V (SCANDIUM INTERNATIONAL MINING C): +23.1% at 0.08, volume pace 4.17x
+- B.V (BCM RESOURCES CORPORATION): +21.9% at 0.195, volume pace 2.89x
+- JUNO.V (Juno Industries Ltd.): +15.9% at 0.8, volume pace 44.67x
+- LVX.V (LEVIATHAN METALS CORP): +15.8% at 0.22, volume pace 1.53x
+- ECU.V (ELEMENT 29 RESOURCES INC): +12.7% at 1.87, volume pace 4.56x
+- GPG.V (GRANDE PORTAGE RESOURCES LTD.): +12.5% at 0.225, volume pace 3.29x
+- GRG.V (GRG RESOURCES CORP): +12.5% at 0.09, volume pace 0.0x
 - GCUC.V (GREEN CANADA URANIUM CORP): +11.1% at 0.1, volume pace 0.0x
-- ECU.V (ELEMENT 29 RESOURCES INC): +10.2% at 1.83, volume pace 3.37x
-- SAGE.V (SAGE POTASH CORP): +10.0% at 0.055, volume pace 0.0x
-- STUV.V (STUVE GOLD CORP): +10.0% at 0.55, volume pace 0.0x
-- GSR.V (GOLD STRIKE RESOURCES CORP): +9.5% at 0.46, volume pace 3.09x
+- PTU.V (PUREPOINT URANIUM GROUP INC.): +10.5% at 0.21, volume pace 3.06x
 
 # TSX
 
@@ -89,15 +86,8 @@ Market: S&P/TSX Composite 35,460.30 on 2026-12-24 (day +0.5%, month +3.8%, year 
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- TI.TO (TITAN MINING CORPORATION): +21.1% today at 2.3, last 30m +4.5%, volume pace 5.21x, rising since 2026-12-29T14:45:00+00:00
-- EDCU.TO (EDGE COPPER CORPORATION): +12.9% today at 0.35, last 30m +14.8%, volume pace 2.37x, rising since 2026-12-29T14:45:00+00:00
-- ARA.TO (ACLARA RESOURCES INC): +12.6% today at 3.05, last 30m +4.1%, volume pace 4.49x, rising since 2026-12-29T14:50:00+00:00
-- ELVA.TO (ELECTROVAYA INC): +8.8% today at 5.45, last 30m +4.2%, volume pace 2.26x, rising since 2026-12-29T14:50:00+00:00
-- NOU.TO (NOUVEAU MONDE GRAPHITE INC): +5.6% today at 1.14, last 30m +5.6%, volume pace 1.83x, rising since 2026-12-29T14:50:00+00:00
-- BLDP.TO (BALLARD POWER SYSTEMS INC): +5.0% today at 1.69, last 30m +7.0%, volume pace 2.36x, rising since 2026-12-29T14:50:00+00:00
-- TMQ.TO (TRILOGY METALS INC): +3.7% today at 1.97, last 30m +2.1%, volume pace 4.38x, rising since 2026-12-29T14:55:00+00:00
-- QTRH.TO (QUARTERHILL INC): +3.6% today at 2.58, last 30m +3.2%, volume pace 7.53x, rising since 2026-12-29T15:00:00+00:00
-- MDP.TO (MEDEXUS PHARMACEUTICALS INC): +3.4% today at 6.62, last 30m +1.4%, volume pace 3.21x, rising since 2026-12-29T14:45:00+00:00
+- ARA.TO (ACLARA RESOURCES INC): +14.0% today at 3.09, last 30m +1.1%, volume pace 4.12x, rising since 2026-12-29T14:50:00+00:00
+- NOU.TO (NOUVEAU MONDE GRAPHITE INC): +6.5% today at 1.15, last 30m +0.9%, volume pace 3.61x, rising since 2026-12-29T14:50:00+00:00
 
 ## TSX: top by relative volume at last close
 
@@ -114,13 +104,13 @@ Market: S&P/TSX Composite 35,460.30 on 2026-12-24 (day +0.5%, month +3.8%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- S.TO (SHERRITT INTL RV): +67.5% at 0.335, volume pace 85.11x
-- TI.TO (TITAN MINING CORPORATION): +21.1% at 2.3, volume pace 5.21x
-- EDCU.TO (EDGE COPPER CORPORATION): +12.9% at 0.35, volume pace 2.37x
-- NCF.TO (NORTHCLIFF RESOURCES LTD): +12.9% at 0.35, volume pace 4.06x
-- ARA.TO (ACLARA RESOURCES INC): +12.6% at 3.05, volume pace 4.49x
-- ELVA.TO (ELECTROVAYA INC): +8.8% at 5.45, volume pace 2.26x
-- NPK.TO (VERDE AGRITECH LTD): +7.5% at 0.43, volume pace 7.2x
-- TSND.TO (TERRASCEND CORP): +6.6% at 0.325, volume pace 5.86x
-- NOU.TO (NOUVEAU MONDE GRAPHITE INC): +5.6% at 1.14, volume pace 1.83x
-- BLDP.TO (BALLARD POWER SYSTEMS INC): +5.0% at 1.69, volume pace 2.36x
+- S.TO (SHERRITT INTL RV): +62.5% at 0.325, volume pace 59.78x
+- TI.TO (TITAN MINING CORPORATION): +20.0% at 2.28, volume pace 4.68x
+- NCF.TO (NORTHCLIFF RESOURCES LTD): +14.5% at 0.355, volume pace 5.5x
+- ARA.TO (ACLARA RESOURCES INC): +14.0% at 3.09, volume pace 4.12x
+- EDCU.TO (EDGE COPPER CORPORATION): +9.7% at 0.34, volume pace 2.34x
+- DYA.TO (DYNACERT INC): +7.7% at 0.07, volume pace 26.18x
+- NPK.TO (VERDE AGRITECH LTD): +7.5% at 0.43, volume pace 9.28x
+- ELVA.TO (ELECTROVAYA INC): +6.6% at 5.34, volume pace 4.95x
+- NOU.TO (NOUVEAU MONDE GRAPHITE INC): +6.5% at 1.15, volume pace 3.61x
+- CDR.TO (CONDOR ENERGIES INC): +5.7% at 3.7, volume pace 1.22x
