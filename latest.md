@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-30T10:31-07:00
+# Stock feed — 2026-12-30T11:01-07:00
 
-Tracking 757 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-29. Intraday data as of: 2026-12-30T17:35:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 757 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-29. Intraday data as of: 2026-12-30T18:05:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 735.59 on 2026-12-29 (day -2.0%, month +2.1%, year -26.2%, downtrend); live -1.1% at 17:35
-Market: S&P/TSX Composite 35,533.16 on 2026-12-29 (day +0.2%, month +3.2%, year +11.0%, uptrend); live -0.3% at 17:35
+Market: S&P/TSX Venture Composite 735.59 on 2026-12-29 (day -2.0%, month +2.1%, year -26.2%, downtrend); live -1.3% at 18:05
+Market: S&P/TSX Composite 35,533.16 on 2026-12-29 (day +0.2%, month +3.2%, year +11.0%, uptrend); live -0.3% at 18:05
 
 # TSX Venture
 
@@ -47,7 +47,7 @@ Market: S&P/TSX Composite 35,533.16 on 2026-12-29 (day +0.2%, month +3.2%, year 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
 - EMO.V (EMERITA RESOURCES CORP): +11.5% today at 0.145, last 30m +3.6%, volume pace 1.6x, rising since 2026-12-30T17:05:00+00:00
-- OGO.V (ORGANTO FOODS INC): +8.2% today at 0.395, last 30m +5.3%, volume pace 1.63x, rising since 2026-12-30T16:55:00+00:00
+- EXN.V (EXCELLON RESOURCES INC): +5.4% today at 0.195, last 30m +2.6%, volume pace 2.3x, rising since 2026-12-30T17:50:00+00:00
 
 ## TSX Venture: top by relative volume at last close
 
@@ -64,16 +64,16 @@ Market: S&P/TSX Composite 35,533.16 on 2026-12-29 (day +0.2%, month +3.2%, year 
 
 ## TSX Venture: top gainers in latest intraday pass
 
-- FCLX.V (FCL X FIRE AND SAFETY INC): +33.3% at 0.2, volume pace 5.93x
-- STUV.V (STUVE GOLD CORP): +17.3% at 0.61, volume pace 10.3x
-- VML.V (VISCOUNT MINING CORP): +14.9% at 0.27, volume pace 6.0x
+- FCLX.V (FCL X FIRE AND SAFETY INC): +33.3% at 0.2, volume pace 5.34x
 - TWR.V (TOWER RESOURCES LTD): +13.6% at 0.125, volume pace 0.0x
 - RZL.V (RZOLV TECHNOLOGIES INC): +13.6% at 0.125, volume pace 0.11x
+- VML.V (VISCOUNT MINING CORP): +12.8% at 0.265, volume pace 5.28x
 - GSP.V (GENSOURCE POTASH CORPORATION): +11.8% at 0.095, volume pace 0.33x
 - EMO.V (EMERITA RESOURCES CORP): +11.5% at 0.145, volume pace 1.6x
-- CENT.V (CENTAURI MINERALS INC): +10.7% at 0.93, volume pace 0.43x
-- ASE.V (ASANTE GOLD CORPORATION): +10.3% at 0.16, volume pace 2.13x
-- AMCO.V (AMERICORE RESOURCES CORP): +10.0% at 0.275, volume pace 0.0x
+- STUV.V (STUVE GOLD CORP): +11.5% at 0.58, volume pace 8.7x
+- CENT.V (CENTAURI MINERALS INC): +10.7% at 0.93, volume pace 0.48x
+- ASE.V (ASANTE GOLD CORPORATION): +10.3% at 0.16, volume pace 1.91x
+- W.V (SPARTAN METALS CORP): +10.3% at 0.32, volume pace 3.28x
 
 # TSX
 
@@ -103,7 +103,7 @@ Market: S&P/TSX Composite 35,533.16 on 2026-12-29 (day +0.2%, month +3.2%, year 
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- SNDY.TO (Sunday Lake Gold Corp.): +7.6% today at 1.41, last 30m +1.4%, volume pace 5.19x, rising since 2026-12-30T17:00:00+00:00
+- none
 
 ## TSX: top by relative volume at last close
 
@@ -120,13 +120,13 @@ Market: S&P/TSX Composite 35,533.16 on 2026-12-29 (day +0.2%, month +3.2%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- SVB.TO (SILVER BULL RESOURCES INC): +28.6% at 0.18, volume pace 13.57x
-- SVA.TO (SERNOVA BIOTHERAPEUTICS INC): +14.3% at 0.08, volume pace 0.77x
-- SNDY.TO (Sunday Lake Gold Corp.): +7.6% at 1.41, volume pace 5.19x
-- SYZ.TO (SYLOGIST LTD): +6.8% at 2.19, volume pace 9.28x
+- SVB.TO (SILVER BULL RESOURCES INC): +17.9% at 0.165, volume pace 12.15x
+- SVA.TO (SERNOVA BIOTHERAPEUTICS INC): +14.3% at 0.08, volume pace 1.09x
+- SNDY.TO (Sunday Lake Gold Corp.): +8.4% at 1.42, volume pace 4.82x
 - ECO.TO (ECOSYNTHETIX INC): +6.2% at 1.38, volume pace 0.3x
-- SAU.TO (ST AUGUSTINE GOLD AND COPPER LT): +5.9% at 0.18, volume pace 1.35x
-- QTRH.TO (QUARTERHILL INC): +5.7% at 2.885, volume pace 2.85x
-- FURY.TO (FURY GOLD MINES LIMITED): +5.1% at 0.515, volume pace 1.2x
-- EDCU.TO (EDGE COPPER CORPORATION): +4.5% at 0.35, volume pace 0.15x
-- GENM.TO (GENERATION MINING LIMITED): +4.2% at 0.37, volume pace 1.48x
+- EDCU.TO (EDGE COPPER CORPORATION): +6.0% at 0.355, volume pace 0.1x
+- CFF.TO (CONIFEX TIMBER INC): +5.9% at 0.09, volume pace 0.06x
+- SAU.TO (ST AUGUSTINE GOLD AND COPPER LT): +5.9% at 0.18, volume pace 1.64x
+- QTRH.TO (QUARTERHILL INC): +5.5% at 2.88, volume pace 2.56x
+- SYZ.TO (SYLOGIST LTD): +5.4% at 2.16, volume pace 9.26x
+- OM.TO (OSISKO METALS INCORPORATED): +4.5% at 1.035, volume pace 0.96x
