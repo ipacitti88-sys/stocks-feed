@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T14:01-07:00",
+ "generated": "2026-12-30T14:06-07:00",
  "last_close_day": "2026-12-29",
  "tracked": 757,
  "tracked_by_market": {
@@ -631,11 +631,11 @@
   {
    "ticker": "FCLX.V",
    "name": "FCL X FIRE AND SAFETY INC",
-   "as_of": "2026-12-30T19:25:00+00:00",
+   "as_of": "2026-12-30T20:45:00+00:00",
    "last": 0.205,
    "pct_day": 36.67,
-   "pct_30m": 2.5,
-   "volume_pace": 3.68,
+   "pct_30m": 0.0,
+   "volume_pace": 2.92,
    "rising": false,
    "rising_since": null
   },

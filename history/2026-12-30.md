@@ -1,4 +1,4 @@
-# Stock feed — 2026-12-30T14:01-07:00
+# Stock feed — 2026-12-30T14:06-07:00
 
 Tracking 757 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-29. Intraday data as of: 2026-12-30T21:00:00+00:00 (Yahoo, ~15 min delayed).
 
@@ -66,7 +66,7 @@ Market: S&P/TSX Composite 35,533.16 on 2026-12-29 (day +0.2%, month +3.2%, year 
 
 ## TSX Venture: top gainers in latest intraday pass
 
-- FCLX.V (FCL X FIRE AND SAFETY INC): +36.7% at 0.205, volume pace 3.68x
+- FCLX.V (FCL X FIRE AND SAFETY INC): +36.7% at 0.205, volume pace 2.92x
 - STUV.V (STUVE GOLD CORP): +25.0% at 0.65, volume pace 5.89x
 - MINE.V (INOMIN MINES INC): +23.1% at 0.08, volume pace 1.38x
 - AUAU.V (A2 GOLD CORP): +15.8% at 0.33, volume pace 0.8x
