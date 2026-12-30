@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T09:31-07:00",
+ "generated": "2026-12-30T10:01-07:00",
  "last_close_day": "2026-12-29",
  "tracked": 757,
  "tracked_by_market": {
@@ -580,54 +580,87 @@
    "added": "2026-10-14"
   }
  ],
- "live_as_of": "2026-12-30T16:35:00+00:00",
+ "live_as_of": "2026-12-30T17:05:00+00:00",
  "rising": [
-  {
-   "ticker": "ASE.V",
-   "name": "ASANTE GOLD CORPORATION",
-   "as_of": "2026-12-30T16:35:00+00:00",
-   "last": 0.16,
-   "pct_day": 10.34,
-   "pct_30m": 3.23,
-   "volume_pace": 2.77,
-   "rising": true,
-   "rising_since": "2026-12-30T16:20:00+00:00"
-  },
   {
    "ticker": "APGO.V",
    "name": "APOLLO SILVER CORP",
-   "as_of": "2026-12-30T15:30:00+00:00",
+   "as_of": "2026-12-30T17:00:00+00:00",
+   "last": 1.46,
+   "pct_day": 10.61,
+   "pct_30m": 5.04,
+   "volume_pace": 2.2,
+   "rising": true,
+   "rising_since": "2026-12-30T16:50:00+00:00"
+  },
+  {
+   "ticker": "ASE.V",
+   "name": "ASANTE GOLD CORPORATION",
+   "as_of": "2026-12-30T17:05:00+00:00",
+   "last": 0.16,
+   "pct_day": 10.34,
+   "pct_30m": 3.23,
+   "volume_pace": 2.42,
+   "rising": true,
+   "rising_since": "2026-12-30T17:05:00+00:00"
+  },
+  {
+   "ticker": "SNDY.TO",
+   "name": "Sunday Lake Gold Corp.",
+   "as_of": "2026-12-30T17:00:00+00:00",
    "last": 1.39,
-   "pct_day": 5.3,
-   "pct_30m": 3.73,
-   "volume_pace": 2.91,
+   "pct_day": 6.11,
+   "pct_30m": 1.46,
+   "volume_pace": 2.89,
    "rising": true,
-   "rising_since": "2026-12-30T15:10:00+00:00"
+   "rising_since": "2026-12-30T17:00:00+00:00"
   },
   {
-   "ticker": "GENM.TO",
-   "name": "GENERATION MINING LIMITED",
-   "as_of": "2026-12-30T16:10:00+00:00",
-   "last": 0.3675,
-   "pct_day": 3.52,
-   "pct_30m": 0.68,
-   "volume_pace": 2.18,
+   "ticker": "QTRH.TO",
+   "name": "QUARTERHILL INC",
+   "as_of": "2026-12-30T17:00:00+00:00",
+   "last": 2.895,
+   "pct_day": 6.04,
+   "pct_30m": 0.52,
+   "volume_pace": 3.27,
    "rising": true,
-   "rising_since": "2026-12-30T15:50:00+00:00"
+   "rising_since": "2026-12-30T16:40:00+00:00"
   },
   {
-   "ticker": "SEI.V",
-   "name": "SINTANA ENERGY INC",
-   "as_of": "2026-12-30T14:40:00+00:00",
-   "last": 0.335,
-   "pct_day": 3.08,
-   "pct_30m": 4.69,
-   "volume_pace": 3.13,
+   "ticker": "EXN.V",
+   "name": "EXCELLON RESOURCES INC",
+   "as_of": "2026-12-30T16:40:00+00:00",
+   "last": 0.1925,
+   "pct_day": 4.05,
+   "pct_30m": 1.32,
+   "volume_pace": 2.5,
    "rising": true,
-   "rising_since": "2026-12-30T14:40:00+00:00"
+   "rising_since": "2026-12-30T16:40:00+00:00"
+  },
+  {
+   "ticker": "BOIL.TO",
+   "name": "BEYOND OIL LTD",
+   "as_of": "2026-12-30T16:55:00+00:00",
+   "last": 0.99,
+   "pct_day": 3.13,
+   "pct_30m": 4.21,
+   "volume_pace": 1.97,
+   "rising": true,
+   "rising_since": "2026-12-30T16:55:00+00:00"
   }
  ],
  "top_gainers_today": [
+  {
+   "ticker": "FCLX.V",
+   "name": "FCL X FIRE AND SAFETY INC",
+   "as_of": "2026-12-30T17:00:00+00:00",
+   "last": 0.2,
+   "pct_day": 33.33,
+   "pct_30m": 42.86,
+   "volume_pace": 2.22,
+   "rising": false,
+   "rising_since": null
+  },
   {
    "ticker": "TWR.V",
    "name": "TOWER RESOURCES LTD",
@@ -673,112 +706,101 @@
    "rising_since": null
   },
   {
-   "ticker": "VML.V",
-   "name": "VISCOUNT MINING CORP",
-   "as_of": "2026-12-30T16:15:00+00:00",
-   "last": 0.26,
-   "pct_day": 10.64,
-   "pct_30m": 1.96,
-   "volume_pace": 3.66,
+   "ticker": "ROB.V",
+   "name": "ROBINSON ENERGY LIMITED",
+   "as_of": "2026-12-30T17:00:00+00:00",
+   "last": 2.5,
+   "pct_day": 11.11,
+   "pct_30m": 15.74,
+   "volume_pace": 0.5,
    "rising": false,
    "rising_since": null
+  },
+  {
+   "ticker": "VML.V",
+   "name": "VISCOUNT MINING CORP",
+   "as_of": "2026-12-30T17:00:00+00:00",
+   "last": 0.26,
+   "pct_day": 10.64,
+   "pct_30m": 0.0,
+   "volume_pace": 5.81,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "APGO.V",
+   "name": "APOLLO SILVER CORP",
+   "as_of": "2026-12-30T17:00:00+00:00",
+   "last": 1.46,
+   "pct_day": 10.61,
+   "pct_30m": 5.04,
+   "volume_pace": 2.2,
+   "rising": true,
+   "rising_since": "2026-12-30T16:50:00+00:00"
   },
   {
    "ticker": "ASE.V",
    "name": "ASANTE GOLD CORPORATION",
-   "as_of": "2026-12-30T16:35:00+00:00",
+   "as_of": "2026-12-30T17:05:00+00:00",
    "last": 0.16,
    "pct_day": 10.34,
    "pct_30m": 3.23,
-   "volume_pace": 2.77,
+   "volume_pace": 2.42,
    "rising": true,
-   "rising_since": "2026-12-30T16:20:00+00:00"
+   "rising_since": "2026-12-30T17:05:00+00:00"
   },
   {
-   "ticker": "AMCO.V",
-   "name": "AMERICORE RESOURCES CORP",
-   "as_of": "2026-12-30T15:00:00+00:00",
-   "last": 0.275,
-   "pct_day": 10.0,
-   "pct_30m": 0.0,
-   "volume_pace": 0.0,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "GQC.V",
-   "name": "GOLDQUEST MINING CORP.",
-   "as_of": "2026-12-30T16:25:00+00:00",
-   "last": 0.68,
-   "pct_day": 9.68,
-   "pct_30m": 0.0,
-   "volume_pace": 16.84,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "WIL.V",
-   "name": "WILTON RESOURCES INC",
-   "as_of": "2026-12-30T14:35:00+00:00",
-   "last": 0.17,
-   "pct_day": 9.68,
-   "pct_30m": 0.0,
-   "volume_pace": 0.0,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "RUSH.V",
-   "name": "CAROLINA RUSH CORPORATION",
-   "as_of": "2026-12-30T14:35:00+00:00",
-   "last": 0.06,
-   "pct_day": 9.09,
-   "pct_30m": 0.0,
-   "volume_pace": 0.0,
+   "ticker": "CENT.V",
+   "name": "CENTAURI MINERALS INC",
+   "as_of": "2026-12-30T16:50:00+00:00",
+   "last": 0.925,
+   "pct_day": 10.12,
+   "pct_30m": 1.65,
+   "volume_pace": 0.4,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "SVB.TO",
    "name": "SILVER BULL RESOURCES INC",
-   "as_of": "2026-12-30T16:15:00+00:00",
-   "last": 0.2,
-   "pct_day": 42.86,
-   "pct_30m": -6.98,
-   "volume_pace": 22.33,
+   "as_of": "2026-12-30T16:55:00+00:00",
+   "last": 0.18,
+   "pct_day": 28.57,
+   "pct_30m": -10.0,
+   "volume_pace": 16.27,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "SAU.TO",
    "name": "ST AUGUSTINE GOLD AND COPPER LT",
-   "as_of": "2026-12-30T16:20:00+00:00",
+   "as_of": "2026-12-30T16:50:00+00:00",
    "last": 0.185,
    "pct_day": 8.82,
-   "pct_30m": 2.78,
-   "volume_pace": 0.16,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "FT.TO",
-   "name": "FORTUNE MNRL J",
-   "as_of": "2026-12-30T14:35:00+00:00",
-   "last": 0.065,
-   "pct_day": 8.33,
    "pct_30m": 0.0,
-   "volume_pace": 0.0,
+   "volume_pace": 0.17,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "SYZ.TO",
    "name": "SYLOGIST LTD",
-   "as_of": "2026-12-30T16:30:00+00:00",
-   "last": 2.2,
-   "pct_day": 7.32,
-   "pct_30m": -2.22,
-   "volume_pace": 6.12,
+   "as_of": "2026-12-30T16:55:00+00:00",
+   "last": 2.21,
+   "pct_day": 7.8,
+   "pct_30m": 0.45,
+   "volume_pace": 11.11,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "SVA.TO",
+   "name": "SERNOVA BIOTHERAPEUTICS INC",
+   "as_of": "2026-12-30T16:35:00+00:00",
+   "last": 0.075,
+   "pct_day": 7.14,
+   "pct_30m": 7.14,
+   "volume_pace": 1.08,
    "rising": false,
    "rising_since": null
   },
@@ -794,46 +816,35 @@
    "rising_since": null
   },
   {
-   "ticker": "EDCU.TO",
-   "name": "EDGE COPPER CORPORATION",
-   "as_of": "2026-12-30T15:30:00+00:00",
-   "last": 0.355,
-   "pct_day": 5.97,
-   "pct_30m": 1.43,
-   "volume_pace": 0.25,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "CFF.TO",
-   "name": "CONIFEX TIMBER INC",
-   "as_of": "2026-12-30T14:45:00+00:00",
-   "last": 0.09,
-   "pct_day": 5.88,
-   "pct_30m": 0.0,
-   "volume_pace": 0.0,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "CLCH.TO",
-   "name": "CLINCH RESOURCES LTD",
-   "as_of": "2026-12-30T16:20:00+00:00",
-   "last": 0.95,
-   "pct_day": 5.56,
-   "pct_30m": 5.56,
-   "volume_pace": 0.56,
-   "rising": false,
-   "rising_since": null
+   "ticker": "SNDY.TO",
+   "name": "Sunday Lake Gold Corp.",
+   "as_of": "2026-12-30T17:00:00+00:00",
+   "last": 1.39,
+   "pct_day": 6.11,
+   "pct_30m": 1.46,
+   "volume_pace": 2.89,
+   "rising": true,
+   "rising_since": "2026-12-30T17:00:00+00:00"
   },
   {
    "ticker": "QTRH.TO",
    "name": "QUARTERHILL INC",
-   "as_of": "2026-12-30T16:30:00+00:00",
-   "last": 2.88,
-   "pct_day": 5.49,
-   "pct_30m": -0.69,
-   "volume_pace": 3.87,
+   "as_of": "2026-12-30T17:00:00+00:00",
+   "last": 2.895,
+   "pct_day": 6.04,
+   "pct_30m": 0.52,
+   "volume_pace": 3.27,
+   "rising": true,
+   "rising_since": "2026-12-30T16:40:00+00:00"
+  },
+  {
+   "ticker": "CLCH.TO",
+   "name": "CLINCH RESOURCES LTD",
+   "as_of": "2026-12-30T16:50:00+00:00",
+   "last": 0.95,
+   "pct_day": 5.56,
+   "pct_30m": 0.0,
+   "volume_pace": 1.37,
    "rising": false,
    "rising_since": null
   },
@@ -844,7 +855,18 @@
    "last": 0.515,
    "pct_day": 5.1,
    "pct_30m": 0.98,
-   "volume_pace": 1.19,
+   "volume_pace": 1.2,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "ORIO.TO",
+   "name": "ORION DIGITAL CORP",
+   "as_of": "2026-12-30T16:45:00+00:00",
+   "last": 1.54,
+   "pct_day": 4.76,
+   "pct_30m": 3.36,
+   "volume_pace": 0.54,
    "rising": false,
    "rising_since": null
   }
@@ -1444,9 +1466,9 @@
    "ma200": 904.63,
    "above_ma200": false,
    "live": {
-    "as_of": "2026-12-30T16:35:00+00:00",
-    "last": 728.9,
-    "pct_day": -0.91
+    "as_of": "2026-12-30T17:05:00+00:00",
+    "last": 728.83,
+    "pct_day": -0.92
    }
   },
   "^GSPTSE": {
@@ -2043,9 +2065,9 @@
    "ma200": 34968.57,
    "above_ma200": true,
    "live": {
-    "as_of": "2026-12-30T16:35:00+00:00",
-    "last": 35476.85,
-    "pct_day": -0.16
+    "as_of": "2026-12-30T17:05:00+00:00",
+    "last": 35455.95,
+    "pct_day": -0.22
    }
   }
  },
