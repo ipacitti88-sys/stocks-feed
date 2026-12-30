@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T13:31-07:00",
+ "generated": "2026-12-30T14:01-07:00",
  "last_close_day": "2026-12-29",
  "tracked": 757,
  "tracked_by_market": {
@@ -580,18 +580,51 @@
    "added": "2026-10-14"
   }
  ],
- "live_as_of": "2026-12-30T20:35:00+00:00",
+ "live_as_of": "2026-12-30T21:00:00+00:00",
  "rising": [
   {
    "ticker": "APGO.V",
    "name": "APOLLO SILVER CORP",
-   "as_of": "2026-12-30T20:30:00+00:00",
-   "last": 1.51,
-   "pct_day": 14.39,
-   "pct_30m": 2.72,
-   "volume_pace": 1.93,
+   "as_of": "2026-12-30T21:00:00+00:00",
+   "last": 1.52,
+   "pct_day": 15.15,
+   "pct_30m": 0.66,
+   "volume_pace": 1.96,
    "rising": true,
    "rising_since": "2026-12-30T20:10:00+00:00"
+  },
+  {
+   "ticker": "LIXX.V",
+   "name": "SURGE BATTERY METALS INC",
+   "as_of": "2026-12-30T21:00:00+00:00",
+   "last": 0.4,
+   "pct_day": 3.9,
+   "pct_30m": 2.56,
+   "volume_pace": 1.55,
+   "rising": true,
+   "rising_since": "2026-12-30T20:50:00+00:00"
+  },
+  {
+   "ticker": "ASE.V",
+   "name": "ASANTE GOLD CORPORATION",
+   "as_of": "2026-12-30T21:00:00+00:00",
+   "last": 0.15,
+   "pct_day": 3.45,
+   "pct_30m": 3.45,
+   "volume_pace": 2.13,
+   "rising": true,
+   "rising_since": "2026-12-30T21:00:00+00:00"
+  },
+  {
+   "ticker": "PPP.V",
+   "name": "PROSPECTOR METALS CORP",
+   "as_of": "2026-12-30T21:00:00+00:00",
+   "last": 0.485,
+   "pct_day": 3.19,
+   "pct_30m": 1.04,
+   "volume_pace": 2.75,
+   "rising": true,
+   "rising_since": "2026-12-30T20:50:00+00:00"
   }
  ],
  "top_gainers_today": [
@@ -607,24 +640,24 @@
    "rising_since": null
   },
   {
+   "ticker": "STUV.V",
+   "name": "STUVE GOLD CORP",
+   "as_of": "2026-12-30T20:50:00+00:00",
+   "last": 0.65,
+   "pct_day": 25.0,
+   "pct_30m": 3.17,
+   "volume_pace": 5.89,
+   "rising": false,
+   "rising_since": null
+  },
+  {
    "ticker": "MINE.V",
    "name": "INOMIN MINES INC",
    "as_of": "2026-12-30T20:30:00+00:00",
    "last": 0.08,
    "pct_day": 23.08,
    "pct_30m": 14.29,
-   "volume_pace": 1.26,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "STUV.V",
-   "name": "STUVE GOLD CORP",
-   "as_of": "2026-12-30T20:10:00+00:00",
-   "last": 0.63,
-   "pct_day": 21.15,
-   "pct_30m": 1.61,
-   "volume_pace": 6.07,
+   "volume_pace": 1.38,
    "rising": false,
    "rising_since": null
   },
@@ -640,15 +673,37 @@
    "rising_since": null
   },
   {
+   "ticker": "MTT.V",
+   "name": "MAGNA TERRA MINERALS INC",
+   "as_of": "2026-12-30T20:50:00+00:00",
+   "last": 0.15,
+   "pct_day": 15.38,
+   "pct_30m": 11.11,
+   "volume_pace": 1.73,
+   "rising": false,
+   "rising_since": null
+  },
+  {
    "ticker": "APGO.V",
    "name": "APOLLO SILVER CORP",
-   "as_of": "2026-12-30T20:30:00+00:00",
-   "last": 1.51,
-   "pct_day": 14.39,
-   "pct_30m": 2.72,
-   "volume_pace": 1.93,
+   "as_of": "2026-12-30T21:00:00+00:00",
+   "last": 1.52,
+   "pct_day": 15.15,
+   "pct_30m": 0.66,
+   "volume_pace": 1.96,
    "rising": true,
    "rising_since": "2026-12-30T20:10:00+00:00"
+  },
+  {
+   "ticker": "EML.V",
+   "name": "ELECTRIC METALS USA LIMITED",
+   "as_of": "2026-12-30T21:00:00+00:00",
+   "last": 0.08,
+   "pct_day": 14.29,
+   "pct_30m": 6.67,
+   "volume_pace": 0.91,
+   "rising": false,
+   "rising_since": null
   },
   {
    "ticker": "WGF.V",
@@ -664,154 +719,132 @@
   {
    "ticker": "W.V",
    "name": "SPARTAN METALS CORP",
-   "as_of": "2026-12-30T20:30:00+00:00",
+   "as_of": "2026-12-30T20:35:00+00:00",
    "last": 0.325,
    "pct_day": 12.07,
-   "pct_30m": -1.52,
+   "pct_30m": 3.17,
    "volume_pace": 2.73,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "GSP.V",
-   "name": "GENSOURCE POTASH CORPORATION",
-   "as_of": "2026-12-30T19:40:00+00:00",
-   "last": 0.095,
-   "pct_day": 11.76,
-   "pct_30m": 0.0,
-   "volume_pace": 0.26,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "EMO.V",
-   "name": "EMERITA RESOURCES CORP",
-   "as_of": "2026-12-30T20:00:00+00:00",
-   "last": 0.145,
-   "pct_day": 11.54,
-   "pct_30m": 1.75,
-   "volume_pace": 0.77,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "CENT.V",
    "name": "CENTAURI MINERALS INC",
-   "as_of": "2026-12-30T20:30:00+00:00",
-   "last": 0.93,
-   "pct_day": 10.71,
-   "pct_30m": -2.11,
-   "volume_pace": 0.31,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "SVB.TO",
-   "name": "SILVER BULL RESOURCES INC",
-   "as_of": "2026-12-30T20:05:00+00:00",
-   "last": 0.17,
-   "pct_day": 21.43,
-   "pct_30m": 13.33,
-   "volume_pace": 9.75,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "SVA.TO",
-   "name": "SERNOVA BIOTHERAPEUTICS INC",
-   "as_of": "2026-12-30T17:25:00+00:00",
-   "last": 0.08,
-   "pct_day": 14.29,
-   "pct_30m": 6.67,
-   "volume_pace": 1.09,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "BOIL.TO",
-   "name": "BEYOND OIL LTD",
-   "as_of": "2026-12-30T20:30:00+00:00",
-   "last": 1.06,
-   "pct_day": 10.42,
-   "pct_30m": -2.75,
-   "volume_pace": 2.65,
+   "as_of": "2026-12-30T20:35:00+00:00",
+   "last": 0.94,
+   "pct_day": 11.9,
+   "pct_30m": -1.05,
+   "volume_pace": 0.47,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "ECO.TO",
    "name": "ECOSYNTHETIX INC",
-   "as_of": "2026-12-30T20:00:00+00:00",
-   "last": 1.4,
-   "pct_day": 7.69,
-   "pct_30m": 2.94,
-   "volume_pace": 0.07,
+   "as_of": "2026-12-30T21:00:00+00:00",
+   "last": 1.45,
+   "pct_day": 11.54,
+   "pct_30m": 3.57,
+   "volume_pace": 0.14,
    "rising": false,
    "rising_since": null
   },
   {
-   "ticker": "EDCU.TO",
-   "name": "EDGE COPPER CORPORATION",
-   "as_of": "2026-12-30T20:25:00+00:00",
-   "last": 0.36,
-   "pct_day": 7.46,
-   "pct_30m": -2.7,
-   "volume_pace": 0.49,
+   "ticker": "SVB.TO",
+   "name": "SILVER BULL RESOURCES INC",
+   "as_of": "2026-12-30T21:00:00+00:00",
+   "last": 0.155,
+   "pct_day": 10.71,
+   "pct_30m": -8.82,
+   "volume_pace": 8.39,
    "rising": false,
    "rising_since": null
   },
   {
-   "ticker": "AVCN.TO",
-   "name": "AVICANNA INC",
-   "as_of": "2026-12-30T20:30:00+00:00",
-   "last": 0.075,
-   "pct_day": 7.14,
-   "pct_30m": 0.0,
-   "volume_pace": 0.04,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "SNDY.TO",
-   "name": "Sunday Lake Gold Corp.",
-   "as_of": "2026-12-30T20:35:00+00:00",
-   "last": 1.4,
-   "pct_day": 6.87,
-   "pct_30m": 0.0,
-   "volume_pace": 2.86,
+   "ticker": "BOIL.TO",
+   "name": "BEYOND OIL LTD",
+   "as_of": "2026-12-30T21:00:00+00:00",
+   "last": 1.05,
+   "pct_day": 9.37,
+   "pct_30m": -0.94,
+   "volume_pace": 2.65,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "HOT-UN.TO",
    "name": "AMERICAN HOTEL INCOME PROPERTIE",
-   "as_of": "2026-12-30T19:45:00+00:00",
-   "last": 0.5,
-   "pct_day": 6.38,
-   "pct_30m": 4.17,
-   "volume_pace": 2.2,
+   "as_of": "2026-12-30T21:00:00+00:00",
+   "last": 0.51,
+   "pct_day": 8.51,
+   "pct_30m": 2.0,
+   "volume_pace": 1.9,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "EDCU.TO",
+   "name": "EDGE COPPER CORPORATION",
+   "as_of": "2026-12-30T21:00:00+00:00",
+   "last": 0.36,
+   "pct_day": 7.46,
+   "pct_30m": 0.0,
+   "volume_pace": 0.46,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "SVA.TO",
+   "name": "SERNOVA BIOTHERAPEUTICS INC",
+   "as_of": "2026-12-30T20:55:00+00:00",
+   "last": 0.075,
+   "pct_day": 7.14,
+   "pct_30m": -6.25,
+   "volume_pace": 2.37,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "AVCN.TO",
+   "name": "AVICANNA INC",
+   "as_of": "2026-12-30T20:40:00+00:00",
+   "last": 0.075,
+   "pct_day": 7.14,
+   "pct_30m": 7.14,
+   "volume_pace": 1.57,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "SNDY.TO",
+   "name": "Sunday Lake Gold Corp.",
+   "as_of": "2026-12-30T20:40:00+00:00",
+   "last": 1.4,
+   "pct_day": 6.87,
+   "pct_30m": 0.0,
+   "volume_pace": 2.82,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "SAU.TO",
    "name": "ST AUGUSTINE GOLD AND COPPER LT",
-   "as_of": "2026-12-30T17:25:00+00:00",
+   "as_of": "2026-12-30T20:40:00+00:00",
    "last": 0.18,
    "pct_day": 5.88,
-   "pct_30m": -2.7,
-   "volume_pace": 1.64,
+   "pct_30m": 0.0,
+   "volume_pace": 0.82,
    "rising": false,
    "rising_since": null
   },
   {
-   "ticker": "SYZ.TO",
-   "name": "SYLOGIST LTD",
-   "as_of": "2026-12-30T20:10:00+00:00",
-   "last": 2.15,
-   "pct_day": 4.88,
-   "pct_30m": -0.46,
-   "volume_pace": 7.24,
+   "ticker": "IMP.TO",
+   "name": "INTERMAP TECHNOLOGIES CORPORATI",
+   "as_of": "2026-12-30T21:00:00+00:00",
+   "last": 0.56,
+   "pct_day": 5.66,
+   "pct_30m": 7.69,
+   "volume_pace": 0.59,
    "rising": false,
    "rising_since": null
   }
@@ -1411,9 +1444,9 @@
    "ma200": 904.63,
    "above_ma200": false,
    "live": {
-    "as_of": "2026-12-30T20:35:00+00:00",
-    "last": 726.89,
-    "pct_day": -1.18
+    "as_of": "2026-12-30T21:00:00+00:00",
+    "last": 727.99,
+    "pct_day": -1.03
    }
   },
   "^GSPTSE": {
@@ -2010,9 +2043,9 @@
    "ma200": 34968.57,
    "above_ma200": true,
    "live": {
-    "as_of": "2026-12-30T20:35:00+00:00",
-    "last": 35373.94,
-    "pct_day": -0.45
+    "as_of": "2026-12-30T21:00:00+00:00",
+    "last": 35327.47,
+    "pct_day": -0.58
    }
   }
  },
