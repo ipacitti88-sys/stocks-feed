@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T10:31-07:00",
+ "generated": "2026-12-31T11:01-07:00",
  "last_close_day": "2026-12-30",
  "tracked": 760,
  "tracked_by_market": {
@@ -430,84 +430,73 @@
    "added": "2026-10-14"
   }
  ],
- "live_as_of": "2026-12-31T17:35:00+00:00",
+ "live_as_of": "2026-12-31T18:05:00+00:00",
  "rising": [
   {
    "ticker": "GCU.TO",
    "name": "GUNNISON COPPER CORP",
-   "as_of": "2026-12-31T17:30:00+00:00",
-   "last": 0.35,
-   "pct_day": 22.81,
-   "pct_30m": 0.72,
-   "volume_pace": 4.71,
+   "as_of": "2026-12-31T18:00:00+00:00",
+   "last": 0.355,
+   "pct_day": 24.56,
+   "pct_30m": 1.43,
+   "volume_pace": 4.15,
    "rising": true,
-   "rising_since": "2026-12-31T16:55:00+00:00"
-  },
-  {
-   "ticker": "TMQ.TO",
-   "name": "TRILOGY METALS INC",
-   "as_of": "2026-12-31T17:25:00+00:00",
-   "last": 2.06,
-   "pct_day": 13.19,
-   "pct_30m": 0.98,
-   "volume_pace": 6.66,
-   "rising": true,
-   "rising_since": "2026-12-31T17:00:00+00:00"
+   "rising_since": "2026-12-31T17:40:00+00:00"
   },
   {
    "ticker": "CHLT.TO",
    "name": "CUSTOM HEALTH HOLDINGS INC",
-   "as_of": "2026-12-31T17:25:00+00:00",
-   "last": 4.55,
-   "pct_day": 12.35,
-   "pct_30m": 1.34,
-   "volume_pace": 1.92,
+   "as_of": "2026-12-31T18:00:00+00:00",
+   "last": 4.64,
+   "pct_day": 14.57,
+   "pct_30m": 1.98,
+   "volume_pace": 1.68,
    "rising": true,
    "rising_since": "2026-12-31T15:40:00+00:00"
   },
   {
    "ticker": "HHH.V",
    "name": "HELIUS MINERALS LIMITED",
-   "as_of": "2026-12-31T17:15:00+00:00",
-   "last": 3.6,
-   "pct_day": 12.15,
-   "pct_30m": 3.75,
-   "volume_pace": 2.52,
+   "as_of": "2026-12-31T18:00:00+00:00",
+   "last": 3.65,
+   "pct_day": 13.71,
+   "pct_30m": 1.39,
+   "volume_pace": 2.42,
    "rising": true,
-   "rising_since": "2026-12-31T16:05:00+00:00"
+   "rising_since": "2026-12-31T17:50:00+00:00"
   },
   {
-   "ticker": "OCO.V",
-   "name": "OROCO RESOURCE CORP.",
-   "as_of": "2026-12-31T17:30:00+00:00",
-   "last": 0.28,
-   "pct_day": 7.69,
-   "pct_30m": 5.66,
-   "volume_pace": 2.94,
+   "ticker": "LUCA.V",
+   "name": "LUCA MINING CORP",
+   "as_of": "2026-12-31T18:00:00+00:00",
+   "last": 0.87,
+   "pct_day": 12.99,
+   "pct_30m": 1.16,
+   "volume_pace": 2.2,
    "rising": true,
-   "rising_since": "2026-12-31T17:05:00+00:00"
+   "rising_since": "2026-12-31T17:35:00+00:00"
   },
   {
-   "ticker": "GMG.V",
-   "name": "GRAPHENE MANUFACTURING GROUP LT",
-   "as_of": "2026-12-31T17:30:00+00:00",
-   "last": 1.34,
-   "pct_day": 7.2,
-   "pct_30m": 2.29,
-   "volume_pace": 4.14,
+   "ticker": "NDM.TO",
+   "name": "NORTHERN DYNASTY MINERALS LTD.",
+   "as_of": "2026-12-31T18:00:00+00:00",
+   "last": 0.415,
+   "pct_day": 12.16,
+   "pct_30m": 1.22,
+   "volume_pace": 1.87,
    "rising": true,
-   "rising_since": "2026-12-31T16:45:00+00:00"
+   "rising_since": "2026-12-31T17:55:00+00:00"
   },
   {
-   "ticker": "NCX.V",
-   "name": "NORTHISLE COPPER AND GOLD INC",
-   "as_of": "2026-12-31T17:30:00+00:00",
-   "last": 2.9,
-   "pct_day": 7.01,
-   "pct_30m": 0.35,
-   "volume_pace": 1.71,
+   "ticker": "EDCU.TO",
+   "name": "EDGE COPPER CORPORATION",
+   "as_of": "2026-12-31T18:00:00+00:00",
+   "last": 0.4,
+   "pct_day": 11.11,
+   "pct_30m": 2.56,
+   "volume_pace": 3.22,
    "rising": true,
-   "rising_since": "2026-12-31T17:25:00+00:00"
+   "rising_since": "2026-12-31T17:55:00+00:00"
   },
   {
    "ticker": "MMA.V",
@@ -516,86 +505,53 @@
    "last": 0.345,
    "pct_day": 6.15,
    "pct_30m": 2.99,
-   "volume_pace": 4.63,
+   "volume_pace": 4.73,
    "rising": true,
    "rising_since": "2026-12-31T17:30:00+00:00"
   },
   {
-   "ticker": "RIO.TO",
-   "name": "RIO2 LIMITED",
-   "as_of": "2026-12-31T17:30:00+00:00",
-   "last": 2.37,
-   "pct_day": 5.8,
-   "pct_30m": 0.85,
-   "volume_pace": 3.14,
-   "rising": true,
-   "rising_since": "2026-12-31T17:05:00+00:00"
-  },
-  {
    "ticker": "ERD.TO",
    "name": "ERDENE RESOURCE DEVELOPMENT COR",
-   "as_of": "2026-12-31T17:30:00+00:00",
-   "last": 4.47,
-   "pct_day": 5.67,
-   "pct_30m": 0.45,
-   "volume_pace": 2.58,
+   "as_of": "2026-12-31T18:05:00+00:00",
+   "last": 4.49,
+   "pct_day": 6.15,
+   "pct_30m": 0.67,
+   "volume_pace": 2.32,
    "rising": true,
-   "rising_since": "2026-12-31T17:15:00+00:00"
+   "rising_since": "2026-12-31T18:05:00+00:00"
   },
   {
    "ticker": "BUFF.V",
    "name": "BUFFALO POTASH CORPORATION",
-   "as_of": "2026-12-31T17:30:00+00:00",
-   "last": 1.28,
-   "pct_day": 4.92,
-   "pct_30m": 2.4,
-   "volume_pace": 2.22,
+   "as_of": "2026-12-31T18:00:00+00:00",
+   "last": 1.29,
+   "pct_day": 5.74,
+   "pct_30m": 0.78,
+   "volume_pace": 2.81,
    "rising": true,
    "rising_since": "2026-12-31T17:05:00+00:00"
   },
   {
    "ticker": "LGC.V",
    "name": "LAVRAS GOLD CORP",
-   "as_of": "2026-12-31T17:30:00+00:00",
-   "last": 1.44,
-   "pct_day": 4.35,
-   "pct_30m": 0.7,
-   "volume_pace": 2.69,
+   "as_of": "2026-12-31T17:50:00+00:00",
+   "last": 1.45,
+   "pct_day": 5.07,
+   "pct_30m": 1.4,
+   "volume_pace": 2.46,
    "rising": true,
    "rising_since": "2026-12-31T17:25:00+00:00"
   },
   {
-   "ticker": "HAI.TO",
-   "name": "HAIVISION SYSTEMS INC",
-   "as_of": "2026-12-31T17:20:00+00:00",
-   "last": 3.9,
-   "pct_day": 3.72,
-   "pct_30m": 0.52,
-   "volume_pace": 6.61,
+   "ticker": "NSE.V",
+   "name": "NEW STRATUS ENERGY INC",
+   "as_of": "2026-12-31T17:55:00+00:00",
+   "last": 0.42,
+   "pct_day": 5.0,
+   "pct_30m": 10.53,
+   "volume_pace": 6.86,
    "rising": true,
-   "rising_since": "2026-12-31T17:20:00+00:00"
-  },
-  {
-   "ticker": "AXL.V",
-   "name": "ARROW EXPLORATION CORP",
-   "as_of": "2026-12-31T17:00:00+00:00",
-   "last": 0.47,
-   "pct_day": 3.3,
-   "pct_30m": 1.08,
-   "volume_pace": 2.23,
-   "rising": true,
-   "rising_since": "2026-12-31T16:45:00+00:00"
-  },
-  {
-   "ticker": "GSKR.V",
-   "name": "GOLDSKY RESOURCES CORP",
-   "as_of": "2026-12-31T17:25:00+00:00",
-   "last": 2.02,
-   "pct_day": 3.06,
-   "pct_30m": 1.0,
-   "volume_pace": 1.51,
-   "rising": true,
-   "rising_since": "2026-12-31T17:25:00+00:00"
+   "rising_since": "2026-12-31T17:55:00+00:00"
   }
  ],
  "top_gainers_today": [
@@ -646,44 +602,33 @@
   {
    "ticker": "USCU.V",
    "name": "US COPPER CORP",
-   "as_of": "2026-12-31T17:25:00+00:00",
+   "as_of": "2026-12-31T17:35:00+00:00",
    "last": 0.085,
    "pct_day": 21.43,
    "pct_30m": 0.0,
-   "volume_pace": 1.28,
+   "volume_pace": 1.5,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "SURG.V",
    "name": "SURGE COPPER CORP",
-   "as_of": "2026-12-31T17:15:00+00:00",
+   "as_of": "2026-12-31T18:00:00+00:00",
    "last": 0.285,
    "pct_day": 18.75,
    "pct_30m": 0.0,
-   "volume_pace": 6.42,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "PER.V",
-   "name": "PERUVIAN METALS CORP",
-   "as_of": "2026-12-31T17:25:00+00:00",
-   "last": 0.1,
-   "pct_day": 17.65,
-   "pct_30m": 0.0,
-   "volume_pace": 2.35,
+   "volume_pace": 5.05,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "CYBE.V",
    "name": "CYBERCATCH HOLDINGS INC",
-   "as_of": "2026-12-31T17:30:00+00:00",
+   "as_of": "2026-12-31T17:50:00+00:00",
    "last": 0.76,
    "pct_day": 16.92,
    "pct_30m": 10.14,
-   "volume_pace": 0.54,
+   "volume_pace": 0.51,
    "rising": false,
    "rising_since": null
   },
@@ -710,15 +655,26 @@
    "rising_since": null
   },
   {
+   "ticker": "AUX.V",
+   "name": "GOLDEN CROSS RESOURCES INC",
+   "as_of": "2026-12-31T16:50:00+00:00",
+   "last": 0.075,
+   "pct_day": 15.38,
+   "pct_30m": -11.76,
+   "volume_pace": 1.83,
+   "rising": false,
+   "rising_since": null
+  },
+  {
    "ticker": "GCU.TO",
    "name": "GUNNISON COPPER CORP",
-   "as_of": "2026-12-31T17:30:00+00:00",
-   "last": 0.35,
-   "pct_day": 22.81,
-   "pct_30m": 0.72,
-   "volume_pace": 4.71,
+   "as_of": "2026-12-31T18:00:00+00:00",
+   "last": 0.355,
+   "pct_day": 24.56,
+   "pct_30m": 1.43,
+   "volume_pace": 4.15,
    "rising": true,
-   "rising_since": "2026-12-31T16:55:00+00:00"
+   "rising_since": "2026-12-31T17:40:00+00:00"
   },
   {
    "ticker": "HOT-U.TO",
@@ -732,6 +688,28 @@
    "rising_since": null
   },
   {
+   "ticker": "MTEK.TO",
+   "name": "METATEK GROUP LTD",
+   "as_of": "2026-12-31T17:55:00+00:00",
+   "last": 3.4,
+   "pct_day": 14.86,
+   "pct_30m": 3.03,
+   "volume_pace": 6.01,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "CHLT.TO",
+   "name": "CUSTOM HEALTH HOLDINGS INC",
+   "as_of": "2026-12-31T18:00:00+00:00",
+   "last": 4.64,
+   "pct_day": 14.57,
+   "pct_30m": 1.98,
+   "volume_pace": 1.68,
+   "rising": true,
+   "rising_since": "2026-12-31T15:40:00+00:00"
+  },
+  {
    "ticker": "ELR.TO",
    "name": "EASTERN PLATINUM LIMITED",
    "as_of": "2026-12-31T15:25:00+00:00",
@@ -743,81 +721,59 @@
    "rising_since": null
   },
   {
-   "ticker": "TMQ.TO",
-   "name": "TRILOGY METALS INC",
-   "as_of": "2026-12-31T17:25:00+00:00",
-   "last": 2.06,
-   "pct_day": 13.19,
-   "pct_30m": 0.98,
-   "volume_pace": 6.66,
-   "rising": true,
-   "rising_since": "2026-12-31T17:00:00+00:00"
-  },
-  {
    "ticker": "ATX.TO",
    "name": "ATEX RESOURCES INC",
-   "as_of": "2026-12-31T17:30:00+00:00",
+   "as_of": "2026-12-31T18:00:00+00:00",
    "last": 1.56,
    "pct_day": 13.04,
-   "pct_30m": 0.32,
-   "volume_pace": 1.47,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "CHLT.TO",
-   "name": "CUSTOM HEALTH HOLDINGS INC",
-   "as_of": "2026-12-31T17:25:00+00:00",
-   "last": 4.55,
-   "pct_day": 12.35,
-   "pct_30m": 1.34,
-   "volume_pace": 1.92,
-   "rising": true,
-   "rising_since": "2026-12-31T15:40:00+00:00"
-  },
-  {
-   "ticker": "FDY.TO",
-   "name": "FARADAY COPPER CORP",
-   "as_of": "2026-12-31T17:30:00+00:00",
-   "last": 3.5,
-   "pct_day": 11.82,
-   "pct_30m": -0.43,
-   "volume_pace": 1.67,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "MTEK.TO",
-   "name": "METATEK GROUP LTD",
-   "as_of": "2026-12-31T17:00:00+00:00",
-   "last": 3.3,
-   "pct_day": 11.49,
    "pct_30m": 0.0,
-   "volume_pace": 6.93,
-   "rising": false,
-   "rising_since": null
-  },
-  {
-   "ticker": "OM.TO",
-   "name": "OSISKO METALS INCORPORATED",
-   "as_of": "2026-12-31T17:35:00+00:00",
-   "last": 1.135,
-   "pct_day": 11.27,
-   "pct_30m": 0.0,
-   "volume_pace": 1.52,
+   "volume_pace": 1.36,
    "rising": false,
    "rising_since": null
   },
   {
    "ticker": "NDM.TO",
    "name": "NORTHERN DYNASTY MINERALS LTD.",
-   "as_of": "2026-12-31T17:30:00+00:00",
-   "last": 0.41,
-   "pct_day": 10.81,
-   "pct_30m": -2.38,
-   "volume_pace": 0.94,
+   "as_of": "2026-12-31T18:00:00+00:00",
+   "last": 0.415,
+   "pct_day": 12.16,
+   "pct_30m": 1.22,
+   "volume_pace": 1.87,
+   "rising": true,
+   "rising_since": "2026-12-31T17:55:00+00:00"
+  },
+  {
+   "ticker": "TMQ.TO",
+   "name": "TRILOGY METALS INC",
+   "as_of": "2026-12-31T18:00:00+00:00",
+   "last": 2.03,
+   "pct_day": 11.54,
+   "pct_30m": -1.46,
+   "volume_pace": 5.71,
    "rising": false,
    "rising_since": null
+  },
+  {
+   "ticker": "FDY.TO",
+   "name": "FARADAY COPPER CORP",
+   "as_of": "2026-12-31T18:00:00+00:00",
+   "last": 3.49,
+   "pct_day": 11.5,
+   "pct_30m": -0.29,
+   "volume_pace": 1.5,
+   "rising": false,
+   "rising_since": null
+  },
+  {
+   "ticker": "EDCU.TO",
+   "name": "EDGE COPPER CORPORATION",
+   "as_of": "2026-12-31T18:00:00+00:00",
+   "last": 0.4,
+   "pct_day": 11.11,
+   "pct_30m": 2.56,
+   "volume_pace": 3.22,
+   "rising": true,
+   "rising_since": "2026-12-31T17:55:00+00:00"
   }
  ],
  "benchmarks": {
@@ -1415,9 +1371,9 @@
    "ma200": 903.18,
    "above_ma200": false,
    "live": {
-    "as_of": "2026-12-31T17:35:00+00:00",
-    "last": 735.51,
-    "pct_day": 0.98
+    "as_of": "2026-12-31T18:05:00+00:00",
+    "last": 734.2,
+    "pct_day": 0.8
    }
   },
   "^GSPTSE": {
@@ -2014,9 +1970,9 @@
    "ma200": 34982.45,
    "above_ma200": true,
    "live": {
-    "as_of": "2026-12-31T17:35:00+00:00",
-    "last": 35112.66,
-    "pct_day": -0.58
+    "as_of": "2026-12-31T18:05:00+00:00",
+    "last": 35109.53,
+    "pct_day": -0.59
    }
   }
  },
