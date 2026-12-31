@@ -1,4 +1,4 @@
-# Stock feed — 2026-12-31T14:01-07:00
+# Stock feed — 2026-12-31T14:06-07:00
 
 Tracking 760 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-30. Intraday data as of: 2026-12-31T21:00:00+00:00 (Yahoo, ~15 min delayed).
 
@@ -40,7 +40,7 @@ Market: S&P/TSX Composite 35,318.87 on 2026-12-30 (day -0.6%, month +1.4%, year 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
 - SURG.V (SURGE COPPER CORP): +20.8% today at 0.29, last 30m +1.8%, volume pace 2.76x, rising since 2026-12-31T21:00:00+00:00
-- FAN.V (FIRST ATLANTIC NICKEL AND COBAL): +19.4% today at 0.4, last 30m +3.9%, volume pace 2.13x, rising since 2026-12-31T21:00:00+00:00
+- FAN.V (FIRST ATLANTIC NICKEL AND COBAL): +17.9% today at 0.395, last 30m +2.6%, volume pace 2.13x, rising since 2026-12-31T21:00:00+00:00
 - TUNG.V (AMERICAN TUNGSTEN CORP): +8.6% today at 0.76, last 30m +5.6%, volume pace 1.79x, rising since 2026-12-31T20:55:00+00:00
 - NSE.V (NEW STRATUS ENERGY INC): +7.5% today at 0.43, last 30m +7.5%, volume pace 4.92x, rising since 2026-12-31T20:45:00+00:00
 - TTS.V (TINTINA MINES LTD): +6.8% today at 1.88, last 30m +5.0%, volume pace 1.78x, rising since 2026-12-31T21:00:00+00:00

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T14:01-07:00",
+ "generated": "2026-12-31T14:06-07:00",
  "last_close_day": "2026-12-30",
  "tracked": 760,
  "tracked_by_market": {
@@ -447,9 +447,9 @@
    "ticker": "FAN.V",
    "name": "FIRST ATLANTIC NICKEL AND COBAL",
    "as_of": "2026-12-31T21:00:00+00:00",
-   "last": 0.4,
-   "pct_day": 19.4,
-   "pct_30m": 3.9,
+   "last": 0.395,
+   "pct_day": 17.91,
+   "pct_30m": 2.6,
    "volume_pace": 2.13,
    "rising": true,
    "rising_since": "2026-12-31T21:00:00+00:00"
