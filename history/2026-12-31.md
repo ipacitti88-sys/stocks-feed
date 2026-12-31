@@ -1,9 +1,9 @@
-# Stock feed — 2026-12-31T09:01-07:00
+# Stock feed — 2026-12-31T09:31-07:00
 
-Tracking 760 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-30. Intraday data as of: 2026-12-31T16:05:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 760 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-30. Intraday data as of: 2026-12-31T16:35:00+00:00 (Yahoo, ~15 min delayed).
 
-Market: S&P/TSX Venture Composite 728.39 on 2026-12-30 (day -1.0%, month -1.2%, year -26.0%, downtrend); live +0.7% at 16:05
-Market: S&P/TSX Composite 35,318.87 on 2026-12-30 (day -0.6%, month +1.4%, year +10.7%, uptrend); live -0.4% at 16:05
+Market: S&P/TSX Venture Composite 728.39 on 2026-12-30 (day -1.0%, month -1.2%, year -26.0%, downtrend); live +0.8% at 16:35
+Market: S&P/TSX Composite 35,318.87 on 2026-12-30 (day -0.6%, month +1.4%, year +10.7%, uptrend); live -0.5% at 16:35
 
 # TSX Venture
 
@@ -40,14 +40,14 @@ Market: S&P/TSX Composite 35,318.87 on 2026-12-30 (day -0.6%, month +1.4%, year 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
 - PML.V (PANORO MINERALS LTD): +13.3% today at 0.85, last 30m +1.2%, volume pace 2.01x, rising since 2026-12-31T15:45:00+00:00
-- GRSL.V (GR SILVER MINING LTD): +10.8% today at 0.205, last 30m +1.2%, volume pace 2.05x, rising since 2026-12-31T15:35:00+00:00
+- LUCA.V (LUCA MINING CORP): +11.7% today at 0.86, last 30m +2.4%, volume pace 3.02x, rising since 2026-12-31T16:30:00+00:00
+- CGNT.V (COPPER GIANT RESOURCES CORP): +10.6% today at 0.73, last 30m +2.8%, volume pace 2.25x, rising since 2026-12-31T16:25:00+00:00
 - MOG.V (MOGOTES METALS INC): +7.7% today at 0.35, last 30m +2.9%, volume pace 2.82x, rising since 2026-12-31T15:25:00+00:00
-- CGNT.V (COPPER GIANT RESOURCES CORP): +7.6% today at 0.71, last 30m +1.4%, volume pace 3.1x, rising since 2026-12-31T15:10:00+00:00
-- AAG.V (AFTERMATH SILVER LTD): +6.2% today at 0.3825, last 30m +0.7%, volume pace 2.06x, rising since 2026-12-31T15:25:00+00:00
+- HHH.V (HELIUS MINERALS LIMITED): +7.2% today at 3.44, last 30m +4.2%, volume pace 1.51x, rising since 2026-12-31T16:05:00+00:00
+- NCX.V (NORTHISLE COPPER AND GOLD INC): +6.1% today at 2.875, last 30m +0.2%, volume pace 2.23x, rising since 2026-12-31T16:30:00+00:00
 - PCU.V (PECOY COPPER CORP): +5.1% today at 1.87, last 30m +5.7%, volume pace 2.27x, rising since 2026-12-31T15:40:00+00:00
-- TTS.V (TINTINA MINES LTD): +4.5% today at 1.84, last 30m +2.2%, volume pace 5.75x, rising since 2026-12-31T15:55:00+00:00
-- MFG.V (MAYFAIR GOLD CORP): +4.3% today at 2.66, last 30m +1.5%, volume pace 1.71x, rising since 2026-12-31T15:50:00+00:00
-- LGC.V (LAVRAS GOLD CORP): +3.6% today at 1.43, last 30m +2.9%, volume pace 4.97x, rising since 2026-12-31T14:55:00+00:00
+- LGC.V (LAVRAS GOLD CORP): +4.3% today at 1.44, last 30m +0.7%, volume pace 2.53x, rising since 2026-12-31T14:55:00+00:00
+- MFG.V (MAYFAIR GOLD CORP): +4.3% today at 2.66, last 30m +1.5%, volume pace 1.74x, rising since 2026-12-31T15:50:00+00:00
 
 ## TSX Venture: top by relative volume at last close
 
@@ -64,16 +64,16 @@ Market: S&P/TSX Composite 35,318.87 on 2026-12-30 (day -0.6%, month +1.4%, year 
 
 ## TSX Venture: top gainers in latest intraday pass
 
-- RSMX.V (REGENCY SILVER CORP): +33.3% at 0.08, volume pace 0.02x
-- AUX.V (GOLDEN CROSS RESOURCES INC): +30.8% at 0.085, volume pace 3.79x
+- AUX.V (GOLDEN CROSS RESOURCES INC): +30.8% at 0.085, volume pace 2.12x
 - TORC.V (TINONE RESOURCES INC): +23.8% at 0.13, volume pace 0.0x
 - NSU.V (NORTH SHORE URANIUM LTD): +23.8% at 0.13, volume pace 0.0x
-- NAIA.V (NAIA RELIEF INC): +22.7% at 0.27, volume pace 1.59x
-- SURG.V (SURGE COPPER CORP): +18.8% at 0.285, volume pace 8.83x
+- VZZ.V (VAL DOR MINING CORPORATION): +21.7% at 0.14, volume pace 0.0x
+- USCU.V (US COPPER CORP): +21.4% at 0.085, volume pace 2.05x
+- SURG.V (SURGE COPPER CORP): +18.8% at 0.285, volume pace 8.49x
+- MTAU.V (Monteoro Minerals Ltd.): +17.9% at 0.46, volume pace 0.81x
 - PER.V (PERUVIAN METALS CORP): +17.6% at 0.1, volume pace 9.14x
-- MMG.V (METALLIC MINERALS CORP): +16.1% at 0.18, volume pace 3.13x
-- RYO.V (RIO SILVER INC): +15.0% at 0.23, volume pace 0.75x
-- NTH.V (NORD PRECIOUS METALS MINING INC): +14.3% at 0.08, volume pace 0.04x
+- RSMX.V (REGENCY SILVER CORP): +16.7% at 0.07, volume pace 0.3x
+- CEQ.V (CRITERIUM ENERGY LTD): +16.7% at 0.14, volume pace 6.48x
 
 # TSX
 
@@ -98,7 +98,13 @@ Market: S&P/TSX Composite 35,318.87 on 2026-12-30 (day -0.6%, month +1.4%, year 
 
 ## TSX: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
-- CHLT.TO (CUSTOM HEALTH HOLDINGS INC): +6.2% today at 4.3, last 30m +4.9%, volume pace 2.28x, rising since 2026-12-31T15:40:00+00:00
+- FDY.TO (FARADAY COPPER CORP): +11.8% today at 3.5, last 30m +1.2%, volume pace 1.78x, rising since 2026-12-31T16:35:00+00:00
+- TMQ.TO (TRILOGY METALS INC): +11.8% today at 2.035, last 30m +2.3%, volume pace 5.8x, rising since 2026-12-31T16:05:00+00:00
+- OM.TO (OSISKO METALS INCORPORATED): +10.8% today at 1.13, last 30m +2.7%, volume pace 1.83x, rising since 2026-12-31T16:10:00+00:00
+- ORIO.TO (ORION DIGITAL CORP): +8.6% today at 1.65, last 30m +5.1%, volume pace 2.48x, rising since 2026-12-31T16:10:00+00:00
+- CHLT.TO (CUSTOM HEALTH HOLDINGS INC): +7.9% today at 4.37, last 30m +4.0%, volume pace 1.85x, rising since 2026-12-31T15:40:00+00:00
+- BNKR.TO (BUNKER HILL MINING CORP): +6.8% today at 0.94, last 30m +1.1%, volume pace 1.54x, rising since 2026-12-31T16:30:00+00:00
+- ERD.TO (ERDENE RESOURCE DEVELOPMENT COR): +5.2% today at 4.45, last 30m +0.8%, volume pace 3.43x, rising since 2026-12-31T16:20:00+00:00
 
 ## TSX: top by relative volume at last close
 
@@ -115,13 +121,13 @@ Market: S&P/TSX Composite 35,318.87 on 2026-12-30 (day -0.6%, month +1.4%, year 
 
 ## TSX: top gainers in latest intraday pass
 
-- GCU.TO (GUNNISON COPPER CORP): +21.1% at 0.345, volume pace 7.49x
-- NDM.TO (NORTHERN DYNASTY MINERALS LTD.): +16.2% at 0.43, volume pace 1.25x
+- GCU.TO (GUNNISON COPPER CORP): +21.1% at 0.345, volume pace 5.43x
+- HOT-U.TO (AMERICAN HOTEL INCOME PROPERTIE): +17.7% at 0.365, volume pace 0.0x
+- NDM.TO (NORTHERN DYNASTY MINERALS LTD.): +16.2% at 0.43, volume pace 1.02x
 - ELR.TO (EASTERN PLATINUM LIMITED): +14.3% at 0.12, volume pace 14.77x
-- ATX.TO (ATEX RESOURCES INC): +12.3% at 1.55, volume pace 2.5x
-- FDY.TO (FARADAY COPPER CORP): +11.8% at 3.5, volume pace 2.02x
-- EDCU.TO (EDGE COPPER CORPORATION): +11.1% at 0.4, volume pace 4.3x
-- SNDY.TO (Sunday Lake Gold Corp.): +9.8% at 1.46, volume pace 1.28x
-- COPR.TO (COPPERNICO METALS INC): +9.5% at 0.23, volume pace 4.66x
-- OM.TO (OSISKO METALS INCORPORATED): +8.8% at 1.11, volume pace 1.44x
-- SAM.TO (STARCORE INTERNATIONAL MINES LT): +8.7% at 0.25, volume pace 0.32x
+- ATX.TO (ATEX RESOURCES INC): +12.3% at 1.55, volume pace 2.02x
+- FDY.TO (FARADAY COPPER CORP): +11.8% at 3.5, volume pace 1.78x
+- TMQ.TO (TRILOGY METALS INC): +11.8% at 2.035, volume pace 5.8x
+- MTEK.TO (METATEK GROUP LTD): +11.5% at 3.3, volume pace 4.89x
+- EDCU.TO (EDGE COPPER CORPORATION): +11.1% at 0.4, volume pace 3.52x
+- OM.TO (OSISKO METALS INCORPORATED): +10.8% at 1.13, volume pace 1.83x
