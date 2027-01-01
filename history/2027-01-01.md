@@ -1,9 +1,9 @@
-# Stock feed — 2027-01-01T14:06-07:00
+# Stock feed — 2027-01-01T15:29-07:00
 
-Tracking 763 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-31. Intraday data as of: 2026-12-31T21:00:00+00:00 (Yahoo, ~15 min delayed).
+Tracking 765 stocks (TSX Venture and TSX, kept in separate sections below). Last full trading day: 2026-12-31. Intraday data as of: 2026-12-31T21:00:00+00:00 (Yahoo, ~15 min delayed).
 
 Market: S&P/TSX Venture Composite 738.21 on 2026-12-31 (day +1.4%, month +0.2%, year -25.8%, downtrend)
-Market: S&P/TSX Composite 35,173.12 on 2026-12-31 (day -0.4%, month +0.6%, year +10.4%, uptrend)
+Market: S&P/TSX Composite 35,173.10 on 2026-12-31 (day -0.4%, month +0.6%, year +10.4%, uptrend)
 
 # TSX Venture
 
@@ -25,11 +25,11 @@ Market: S&P/TSX Composite 35,173.12 on 2026-12-31 (day -0.4%, month +0.6%, year 
 
 ## TSX Venture: flagged at last close (2+ of: above 50-day avg, volume spike >2x, new 52-week high)
 
-- WOLF.V (GREY WOLF HEALTH CORP): 3/3, close 1.84, rel vol 5.92x, 20d +5.1%, +0.0% vs 52w high
 - BUFF.V (BUFFALO POTASH CORPORATION): 3/3, close 1.3, rel vol 2.53x, 20d +40.5%, +0.0% vs 52w high
 - SEI.V (SINTANA ENERGY INC): 2/3, close 0.365, rel vol 3.61x, 20d +9.0%, -40.2% vs 52w high
-- HHH.V (HELIUS MINERALS LIMITED): 2/3, close 3.88, rel vol 2.35x, 20d +21.6%, -42.5% vs 52w high
+- HHH.V (HELIUS MINERALS LIMITED): 2/3, close 3.88, rel vol 2.36x, 20d +21.6%, -42.5% vs 52w high
 - WI.V (THE WESTERN INVESTMENT CO OF CD): 2/3, close 1.59, rel vol 1.29x, 20d +12.8%, +0.0% vs 52w high
+- WOLF.V (GREY WOLF HEALTH CORP): 2/3, close 1.84, rel vol 0.0x, 20d +2.2%, +0.0% vs 52w high
 
 ## TSX Venture: rising (latest intraday pass: up 3%+, still climbing, volume pace 1.5x+)
 
@@ -42,16 +42,16 @@ Market: S&P/TSX Composite 35,173.12 on 2026-12-31 (day -0.4%, month +0.6%, year 
 
 ## TSX Venture: top by relative volume at last close
 
-- WOLF.V (GREY WOLF HEALTH CORP): rel vol 5.92x, close 1.84, 20d +5.1%
 - KTN.V (KOOTENAY SILVER INC): rel vol 5.06x, close 0.62, 20d -26.2%
-- NSE.V (NEW STRATUS ENERGY INC): rel vol 4.42x, close 0.425, 20d -25.4%
+- NSE.V (NEW STRATUS ENERGY INC): rel vol 4.42x, close 0.43, 20d -24.6%
 - SEI.V (SINTANA ENERGY INC): rel vol 3.61x, close 0.365, 20d +9.0%
 - SURG.V (SURGE COPPER CORP): rel vol 3.21x, close 0.29, 20d -12.1%
 - GMG.V (GRAPHENE MANUFACTURING GROUP LT): rel vol 3.04x, close 1.33, 20d -6.3%
 - MMA.V (MIDNIGHT SUN MINING CORP): rel vol 2.54x, close 0.345, 20d -11.5%
 - BUFF.V (BUFFALO POTASH CORPORATION): rel vol 2.53x, close 1.3, 20d +40.5%
-- HHH.V (HELIUS MINERALS LIMITED): rel vol 2.35x, close 3.88, 20d +21.6%
+- HHH.V (HELIUS MINERALS LIMITED): rel vol 2.36x, close 3.88, 20d +21.6%
 - FAN.V (FIRST ATLANTIC NICKEL AND COBAL): rel vol 2.31x, close 0.395, 20d -17.7%
+- PLSR.V (PULSAR HELIUM INC): rel vol 2.22x, close 0.73, 20d -25.5%
 
 ## TSX Venture: top gainers in latest intraday pass
 
@@ -100,7 +100,7 @@ Market: S&P/TSX Composite 35,173.12 on 2026-12-31 (day -0.4%, month +0.6%, year 
 
 ## TSX: top by relative volume at last close
 
-- FLT.TO (VOLATUS AEROSPACE INC): rel vol 8.95x, close 0.37, 20d -7.5%
+- FLT.TO (VOLATUS AEROSPACE INC): rel vol 9.05x, close 0.37, 20d -7.5%
 - SXP.TO (SUPREMEX INC.): rel vol 8.12x, close 2.21, 20d -29.4%
 - FAP.TO (abrdn ASIA PACIFIC INCOME FUND ): rel vol 7.69x, close 2.6, 20d -1.1%
 - HAI.TO (HAIVISION SYSTEMS INC): rel vol 4.19x, close 3.94, 20d +3.7%

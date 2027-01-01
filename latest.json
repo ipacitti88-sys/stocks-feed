@@ -1,27 +1,12 @@
 {
- "generated": "2027-01-01T14:06-07:00",
+ "generated": "2027-01-01T15:29-07:00",
  "last_close_day": "2026-12-31",
- "tracked": 763,
+ "tracked": 765,
  "tracked_by_market": {
-  "tsxv": 561,
+  "tsxv": 563,
   "tsx": 202
  },
  "flagged": [
-  {
-   "ticker": "WOLF.V",
-   "name": "GREY WOLF HEALTH CORP",
-   "date": "2026-12-30",
-   "close": 1.84,
-   "rel_vol": 5.92,
-   "pct_20d": 5.1,
-   "from_52w_high": 0.0,
-   "avg_vol": 41053.0,
-   "signals": 3,
-   "above_ma50": true,
-   "vol_spike": true,
-   "new_high": true,
-   "added": "2026-12-31"
-  },
   {
    "ticker": "BUFF.V",
    "name": "BUFFALO POTASH CORPORATION",
@@ -117,7 +102,7 @@
    "name": "HELIUS MINERALS LIMITED",
    "date": "2026-12-31",
    "close": 3.88,
-   "rel_vol": 2.35,
+   "rel_vol": 2.36,
    "pct_20d": 21.6,
    "from_52w_high": -42.5,
    "avg_vol": 17945.0,
@@ -171,24 +156,24 @@
    "vol_spike": false,
    "new_high": true,
    "added": "2026-10-28"
-  }
- ],
- "top_rel_volume": [
+  },
   {
    "ticker": "WOLF.V",
    "name": "GREY WOLF HEALTH CORP",
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "close": 1.84,
-   "rel_vol": 5.92,
-   "pct_20d": 5.1,
+   "rel_vol": 0.0,
+   "pct_20d": 2.2,
    "from_52w_high": 0.0,
-   "avg_vol": 41053.0,
-   "signals": 3,
+   "avg_vol": 53024.0,
+   "signals": 2,
    "above_ma50": true,
-   "vol_spike": true,
+   "vol_spike": false,
    "new_high": true,
    "added": "2026-12-31"
-  },
+  }
+ ],
+ "top_rel_volume": [
   {
    "ticker": "KTN.V",
    "name": "KOOTENAY SILVER INC",
@@ -208,10 +193,10 @@
    "ticker": "NSE.V",
    "name": "NEW STRATUS ENERGY INC",
    "date": "2026-12-31",
-   "close": 0.425,
+   "close": 0.43,
    "rel_vol": 4.42,
-   "pct_20d": -25.4,
-   "from_52w_high": -49.4,
+   "pct_20d": -24.6,
+   "from_52w_high": -48.8,
    "avg_vol": 144775.0,
    "signals": 1,
    "above_ma50": false,
@@ -299,7 +284,7 @@
    "name": "HELIUS MINERALS LIMITED",
    "date": "2026-12-31",
    "close": 3.88,
-   "rel_vol": 2.35,
+   "rel_vol": 2.36,
    "pct_20d": 21.6,
    "from_52w_high": -42.5,
    "avg_vol": 17945.0,
@@ -325,11 +310,26 @@
    "added": "2026-10-11"
   },
   {
+   "ticker": "PLSR.V",
+   "name": "PULSAR HELIUM INC",
+   "date": "2026-12-31",
+   "close": 0.73,
+   "rel_vol": 2.22,
+   "pct_20d": -25.5,
+   "from_52w_high": -68.5,
+   "avg_vol": 87975.0,
+   "signals": 1,
+   "above_ma50": false,
+   "vol_spike": true,
+   "new_high": false,
+   "added": "2026-10-11"
+  },
+  {
    "ticker": "FLT.TO",
    "name": "VOLATUS AEROSPACE INC",
    "date": "2026-12-31",
    "close": 0.37,
-   "rel_vol": 8.95,
+   "rel_vol": 9.05,
    "pct_20d": -7.5,
    "from_52w_high": -58.0,
    "avg_vol": 889675.0,
@@ -1419,7 +1419,7 @@
   "^GSPTSE": {
    "name": "S&P/TSX Composite",
    "date": "2026-12-31",
-   "last": 35173.12,
+   "last": 35173.1,
    "prev": 35318.9,
    "chg_1d": -0.41,
    "chg_5d": 0.63,
@@ -2005,7 +2005,7 @@
     35460.3,
     35533.2,
     35318.9,
-    35173.12
+    35173.1
    ],
    "ma200": 34993.93,
    "above_ma200": true
